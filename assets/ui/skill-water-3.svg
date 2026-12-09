@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 물 기술 3 "살얼음 고리": 정화 고리 안쪽 가장자리에 얼음 가시가 돋고, 안은 살얼음. 테두리 구슬 4개(레벨 6). 기준점: 가운데 (48, 48) -->
+  <circle cx="48" cy="51" r="42" fill="#2b2233" opacity=".18"/>
+  <circle cx="48" cy="48" r="42" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="3"/>
+  <circle cx="48" cy="48" r="35" fill="#a8e0ff" opacity=".35"/>
+  <path d="M14 44A34 34 0 0 1 40 14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <g fill="#c3b0f5" stroke="#2a3a5c" stroke-width="2">
+    <circle cx="48" cy="6" r="4.500"/><circle cx="90" cy="48" r="4.500"/><circle cx="48" cy="90" r="4.500"/><circle cx="6" cy="48" r="4.500"/>
+  </g>
+  <!-- 살얼음 바닥 -->
+  <circle cx="48" cy="48" r="24" fill="#dff4ff" opacity=".7"/>
+  <path d="M34 54L44 44M52 60L60 52" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 고리 -->
+  <circle cx="48" cy="48" r="25" fill="none" stroke="#2a3a5c" stroke-width="8"/>
+  <circle cx="48" cy="48" r="25" fill="none" stroke="#fff" stroke-width="4"/>
+  <!-- 안쪽 얼음 가시 -->
+  <g fill="#fff" stroke="#2a3a5c" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M44.200 26.300L51.800 26.300L48 35Z"/>
+    <path d="M64.900 33.900L68.700 40.500L59.300 41.500Z"/>
+    <path d="M68.700 55.500L64.900 62.100L59.300 54.500Z"/>
+    <path d="M51.800 69.700L44.200 69.700L48 61Z"/>
+    <path d="M31.100 62.100L27.300 55.500L36.700 54.500Z"/>
+    <path d="M27.300 40.500L31.100 33.900L36.700 41.500Z"/>
+  </g>
+  <!-- 가운데 눈송이 -->
+  <path d="M41 48H55M44.500 42L51.500 54M51.500 42L44.500 54" fill="none" stroke="#4f9fe8" stroke-width="2.800" stroke-linecap="round"/>
+</svg>

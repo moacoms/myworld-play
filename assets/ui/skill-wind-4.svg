@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 바람 기술 4 "되돌아오는 바람": 1번 "큰 바람" 위로 되돌아오는 화살표. 정화 힘이 바로 돌아온다. 금빛 테와 별(레벨 10). 기준점: 가운데 (48, 48) -->
+  <circle cx="48" cy="51" r="42" fill="#2b2233" opacity=".18"/>
+  <circle cx="48" cy="48" r="45" fill="none" stroke="#ffd34d" stroke-width="2.500"/>
+  <circle cx="48" cy="48" r="42" fill="#4fc9a0" stroke="#2f4a4a" stroke-width="3"/>
+  <circle cx="48" cy="48" r="35" fill="#c9f5e3" opacity=".35"/>
+  <path d="M14 44A34 34 0 0 1 40 14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+  <g fill="#fff" stroke="#2f4a4a" stroke-width="2">
+    <circle cx="48" cy="90" r="4.500"/><circle cx="6" cy="48" r="4.500"/><circle cx="90" cy="48" r="4.500"/>
+  </g>
+  <!-- 되돌아오는 화살표 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 30C55 17 36 16 29 27M29 27L27.500 18.500M29 27L37.500 26.500" stroke="#2f4a4a" stroke-width="7.500"/>
+    <path d="M60 30C55 17 36 16 29 27M29 27L27.500 18.500M29 27L37.500 26.500" stroke="#ffd34d" stroke-width="3.800"/>
+  </g>
+  <!-- 바람 줄 (1번과 같은 모양, 조금 아래) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 46H54C62 46 66 40 62 35C58 31 52 34 54 39M14 60H66C76 60 79 69 73 73C68 76 63 71 67 67M22 74H46" stroke="#2f4a4a" stroke-width="8.500"/>
+    <path d="M18 46H54C62 46 66 40 62 35C58 31 52 34 54 39M14 60H66C76 60 79 69 73 73C68 76 63 71 67 67M22 74H46" stroke="#fff" stroke-width="4.500"/>
+  </g>
+  <!-- 날리는 잎 -->
+  <g stroke="#2f4a4a" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M70 46C70 40 77 37 84 39C82 46 76 49 70 46Z" fill="#7dbb4f"/>
+    <path d="M52 80C54 75 61 74 66 77C62 82 56 84 52 80Z" fill="#9bd65f"/>
+  </g>
+  <!-- 별 -->
+  <path d="M76 6L79.800 13.700L88.300 14.900L82.100 20.800L83.600 29.200L76 25.200L68.400 29.200L69.900 20.800L63.700 14.900L72.200 13.700Z" fill="#ffd34d" stroke="#2f4a4a" stroke-width="2.200" stroke-linejoin="round"/>
+  <circle cx="74" cy="15" r="1.600" fill="#fff"/>
+</svg>

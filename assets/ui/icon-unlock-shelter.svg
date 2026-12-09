@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 레벨 길: 쉼터 자리. 잎 지붕의 둥근 친구 쉼터(icon-house-full과 같은 모양)와 위 화살표(자리가 는다). 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="21" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="21" fill="#fff7e0" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M8 22A16 16 0 0 1 20 8.500" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".7"/>
+  <g stroke="#3d3558" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9 37C8 26 14 18 22 18C30 18 36 26 35 37Z" fill="#c98a55"/>
+    <path d="M22 16C16 10 8.500 12 7 17C12.500 20.500 18.500 19.500 22 16ZM22 16C28 10 35.500 12 37 17C31.500 20.500 25.500 19.500 22 16Z" fill="#7dcc6c"/>
+    <path d="M17 37V31A5 5 0 0 1 27 31V37" fill="#6b4a33"/>
+  </g>
+  <path d="M12 31Q12 26 15 23" fill="none" stroke="#e8b98a" stroke-width="2" stroke-linecap="round"/>
+  <!-- 문 안의 쿠션 자리 -->
+  <ellipse cx="22" cy="35" rx="3.500" ry="1.800" fill="#ff9ec4"/>
+  <!-- 위 화살표 배지 -->
+  <circle cx="36" cy="35" r="7.500" fill="#63b956" stroke="#3d3558" stroke-width="2"/>
+  <path d="M36 39V31.500M32.700 34.500L36 31.200L39.300 34.500" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

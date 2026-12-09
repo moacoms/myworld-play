@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 레벨 길: 물약 가방. 끈 묶은 주머니 위로 초록 물약 둘이 보이고, 위 화살표(칸이 는다). 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="21" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="21" fill="#fff7e0" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M8 22A16 16 0 0 1 20 8.500" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".7"/>
+  <!-- 물약 둘 -->
+  <g stroke="#3d3558" stroke-width="1.800" stroke-linejoin="round">
+    <rect x="15.500" y="8" width="4" height="4" rx="1" fill="#c98a55"/>
+    <circle cx="17.500" cy="15.500" r="4.500" fill="#7dcc6c"/>
+    <rect x="25" y="7" width="4" height="4" rx="1" fill="#c98a55"/>
+    <circle cx="27" cy="14.500" r="4.500" fill="#94d87c"/>
+  </g>
+  <!-- 주머니 -->
+  <g stroke="#3d3558" stroke-width="2" stroke-linejoin="round">
+    <path d="M13 21C8.500 27 9.500 38 22 38C34.500 38 35.500 27 31 21Z" fill="#c98a55"/>
+    <rect x="12" y="18" width="20" height="4.500" rx="2.200" fill="#9a6238"/>
+  </g>
+  <path d="M14.500 27Q14.500 33 19 35" fill="none" stroke="#e8b98a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22 26L23.200 28.800L26 30L23.200 31.200L22 34L20.800 31.200L18 30L20.800 28.800Z" fill="#ffd34d"/>
+  <!-- 위 화살표 배지 -->
+  <circle cx="36" cy="35" r="7.500" fill="#63b956" stroke="#3d3558" stroke-width="2"/>
+  <path d="M36 39V31.500M32.700 34.500L36 31.200L39.300 34.500" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

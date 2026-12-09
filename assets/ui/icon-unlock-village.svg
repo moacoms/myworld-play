@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 레벨 길: 마을 넓히기. 양옆으로 구름이 걷히고 그 사이에 새 집이 보인다. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="21" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="21" fill="#cfdcff" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M8 22A16 16 0 0 1 20 8.500" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".7"/>
+  <!-- 땅 -->
+  <path d="M7 34Q24 29 41 34A18 18 0 0 1 7 34Z" fill="#86d16c" stroke="#3d3558" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 집 -->
+  <g stroke="#3d3558" stroke-width="2" stroke-linejoin="round">
+    <rect x="16.500" y="22" width="15" height="11" rx="1.500" fill="#fff"/>
+    <path d="M13.500 23.500L24 14L34.500 23.500Z" fill="#f0527a"/>
+    <rect x="21.500" y="26.500" width="5" height="6.500" rx="2" fill="#c98a55"/>
+  </g>
+  <path d="M17.500 21.500L24 15.800" fill="none" stroke="#ffb3c6" stroke-width="1.600" stroke-linecap="round"/>
+  <!-- 걷히는 구름 -->
+  <g fill="#f4f7ff" stroke="#3d3558" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M6.500 22C5 22 5 18 7.500 18C7.500 13.500 13.500 12.500 14.500 16.500C17.500 15.500 19.500 19 17.500 22Z"/>
+    <path d="M30.500 18C28.500 18 28.500 14 31.500 14C31.500 10 37.500 9 38.500 13C41.500 12.500 43.500 15.500 41.500 18Z"/>
+  </g>
+  <path d="M24 5Q24.500 7.500 27 8Q24.500 8.500 24 11Q23.500 8.500 21 8Q23.500 7.500 24 5Z" fill="#ffd34d" stroke="#3d3558" stroke-width="1" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 레벨 길: 펫 한도. 분홍 펫 발자국과 위 화살표(한도가 오른다). 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="21" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="21" fill="#fff7e0" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M8 22A16 16 0 0 1 20 8.500" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".7"/>
+  <!-- 발자국 -->
+  <g fill="#ff9ec4" stroke="#3d3558" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M21 21C26.500 21 29.500 26.500 28.500 29.500C27.500 32.500 24 31.500 21 31.500C18 31.500 14.500 32.500 13.500 29.500C12.500 26.500 15.500 21 21 21Z"/>
+    <ellipse cx="12.500" cy="18" rx="2.800" ry="3.300"/><ellipse cx="17.500" cy="12.500" rx="3" ry="3.500"/><ellipse cx="24.500" cy="12.500" rx="3" ry="3.500"/><ellipse cx="29.500" cy="18" rx="2.800" ry="3.300"/>
+  </g>
+  <path d="M17 25.500Q19 23.500 22 23.500" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/>
+  <!-- 위 화살표 배지 -->
+  <circle cx="36" cy="35" r="7.500" fill="#63b956" stroke="#3d3558" stroke-width="2"/>
+  <path d="M36 39V31.500M32.700 34.500L36 31.200L39.300 34.500" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

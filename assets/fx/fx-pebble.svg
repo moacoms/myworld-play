@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- 땅: 돌 껍질의 작은 돌. 몸 둘레를 3개가 돈다. 기준점: 가운데 (12, 12) -->
+  <path d="M3 11C3 5.500 7.500 3 12.500 3.500C17.500 4 21 7.500 20.500 12.500C20 17.500 16 21 11 20.500C6 20 3 16.500 3 11Z" fill="#d9c6a5" stroke="#4a3526" stroke-width="1.600" stroke-linejoin="round"/>
+  <path d="M6 15C8 18 12 18.500 15.500 17" fill="none" stroke="#b89c74" stroke-width="2" stroke-linecap="round"/>
+  <path d="M7 9C8 7 10.500 6 13 6.300" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/>
+  <circle cx="15.500" cy="9.500" r="1" fill="#fff" opacity=".8"/>
+</svg>

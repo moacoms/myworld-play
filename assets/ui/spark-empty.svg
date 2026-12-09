@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- 반짝 칸 (빈 것): 강화가 안 되면 하나씩 찬다. 흐린 별 자리. 기준점: 가운데 (16, 16) -->
+  <path d="M16 3Q17.500 14.500 29 16Q17.500 17.500 16 29Q14.500 17.500 3 16Q14.500 14.500 16 3Z" fill="#eef1f6" stroke="#9aa4b8" stroke-width="2.200" stroke-linejoin="round" stroke-dasharray="3 2.500"/>
+  <circle cx="16" cy="16" r="2" fill="#c8cfdc"/>
+</svg>

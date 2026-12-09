@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 대장 방 바닥 2 (가끔): 바닥 1에 얼룩이 스며든 자국. 땅의 작은 얼룩보다 옅고 납작해 밟는 얼룩과 헷갈리지 않는다.
+       가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#5f6b52"/>
+  <ellipse cx="18" cy="16" rx="9" ry="5" fill="#67735a"/>
+  <ellipse cx="48" cy="50" rx="9" ry="5" fill="#67735a"/>
+  <!-- 스며든 얼룩 -->
+  <path d="M16 34C14 26 22 22 30 24C38 20 48 24 48 31C54 35 50 44 42 43C36 48 26 47 22 42C16 42 12 38 16 34Z" fill="#665a6e" opacity=".8"/>
+  <path d="M22 34C22 30 27 28 32 29C37 27 42 30 41 33C44 36 40 39 36 38C32 41 26 40 25 37C22 37 21 36 22 34Z" fill="#5b4f66" opacity=".8"/>
+  <circle cx="51" cy="22" r="2.500" fill="#665a6e"/>
+  <circle cx="12" cy="48" r="2" fill="#665a6e"/>
+  <g fill="none" stroke="#4b5642" stroke-width="2" stroke-linecap="round">
+    <path d="M40 16l1.500-5M44 16l-.500-6"/>
+    <path d="M20 56l1-4M23 56l-1-5"/>
+  </g>
+</svg>

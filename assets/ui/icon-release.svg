@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- "숲으로" 버튼 그림: 숲 나무 앞에서 손을 흔드는 펫. 기준점: 가운데 (32, 32) -->
+  <defs>
+    <clipPath id="releaseInner"><circle cx="32" cy="32" r="25.500"/></clipPath>
+  </defs>
+  <circle cx="32" cy="34" r="27" fill="#2b2233" opacity=".2"/>
+  <circle cx="32" cy="32" r="27" fill="#fff7e0" stroke="#3d3558" stroke-width="3"/>
+  <g clip-path="url(#releaseInner)">
+    <path d="M4 46Q32 40 60 46V60H4Z" fill="#9bd65f" stroke="#3d3558" stroke-width="2.200" stroke-linejoin="round"/>
+    <g stroke="#3d3558" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M20 45V33" fill="none" stroke-width="7"/>
+      <path d="M20 45V33" fill="none" stroke="#a86c3e" stroke-width="3"/>
+      <circle cx="20" cy="22" r="8" fill="#56b05c"/>
+      <circle cx="14" cy="28" r="5.500" fill="#7dcc6c"/>
+      <circle cx="26" cy="28" r="5.500" fill="#7dcc6c"/>
+    </g>
+  </g>
+  <path d="M10.500 32A21.500 21.500 0 0 1 32 10.500" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <!-- 손 흔드는 도토리콩 -->
+  <g stroke="#5a3a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M36 32C31 30 29 26 30 23C34 24 37 27 38 30Z" fill="#7dbb4f"/>
+    <path d="M46 32C51 30 53 26 52 23C48 24 45 27 44 30Z" fill="#9bd65f"/>
+    <ellipse cx="41" cy="41" rx="9.500" ry="8.500" fill="#ffb45e"/>
+    <path d="M32.500 37C32 32 36.500 29.500 41 29.500C45.500 29.500 50 32 49.500 37C45.500 35 36.500 35 32.500 37Z" fill="#9a6238"/>
+    <ellipse cx="51.500" cy="35" rx="2.600" ry="3" fill="#ffb45e"/>
+  </g>
+  <path d="M54 30.500q1.800 1.800 1 4.500M50 30q1-1.800 3-2" fill="none" stroke="#3d3558" stroke-width="1.400" stroke-linecap="round"/>
+  <ellipse cx="38" cy="41" rx="1.500" ry="2" fill="#3a2a1e"/>
+  <ellipse cx="44" cy="41" rx="1.500" ry="2" fill="#3a2a1e"/>
+  <path d="M39.500 44.500q1.500 1.500 3 0" fill="none" stroke="#5a3a26" stroke-width="1.300" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="27" fill="none" stroke="#3d3558" stroke-width="3"/>
+</svg>

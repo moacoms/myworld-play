@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 파비콘: 구름 바다 위에 떠 있는 땅 조각과 새싹 -->
+  <defs>
+    <linearGradient id="faviconSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fb0ff"/><stop offset="1" stop-color="#dfe8ff"/>
+    </linearGradient>
+    <linearGradient id="faviconRock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b79a86"/><stop offset="1" stop-color="#9a80a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#faviconSky)"/>
+  <g fill="#fff">
+    <circle cx="10" cy="56" r="9"/><circle cx="24" cy="59" r="8"/><circle cx="40" cy="58" r="9"/><circle cx="54" cy="56" r="9"/>
+  </g>
+  <path d="M10 33L20 46L32 56L44 46L54 33Z" fill="url(#faviconRock)" stroke="#4a3558" stroke-width="2.500" stroke-linejoin="round"/>
+  <ellipse cx="32" cy="32" rx="24" ry="8" fill="#86d16c" stroke="#3f7a3c" stroke-width="2.500"/>
+  <g stroke="#3f7a3c" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M32 32V20" fill="none"/>
+    <path d="M32 21C25 22 20 17 20 10C27 9 32 14 32 21Z" fill="#7dbb4f"/>
+    <path d="M32 21C39 22 44 17 44 10C37 9 32 14 32 21Z" fill="#9bd65f"/>
+  </g>
+  <path d="M51 8Q51.800 13.200 57 14Q51.800 14.800 51 20Q50.200 14.800 45 14Q50.200 13.200 51 8Z" fill="#fff"/>
+</svg>

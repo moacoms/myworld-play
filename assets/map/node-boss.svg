@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- 숲 지도의 대장 칸: 탁한 보라 얼룩 웅덩이에서 마쿨라의 네모 눈 두 개가 내다본다. 기준점: 가운데 (80, 80) -->
+  <defs>
+    <radialGradient id="nodeBossPool" cx=".45" cy=".4" r=".65">
+      <stop offset="0" stop-color="#8a6aa0"/><stop offset=".7" stop-color="#6b4f7d"/><stop offset="1" stop-color="#55406a"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="80" cy="84" rx="70" ry="70" fill="#2b2233" opacity=".18"/>
+  <!-- 울퉁불퉁한 얼룩 테 -->
+  <path d="M80 10C96 10 104 18 116 20C134 24 146 40 146 56C152 70 152 90 146 104C142 124 126 140 108 144C96 152 64 152 52 144C32 140 18 124 14 104C8 90 8 70 14 56C14 40 28 24 46 20C58 18 64 10 80 10Z" fill="#7a6a5e" stroke="#463a52" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="80" cy="80" r="56" fill="url(#nodeBossPool)" stroke="#463a52" stroke-width="3.500"/>
+  <path d="M38 64Q46 42 70 34" fill="none" stroke="#b79ad0" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <!-- 내다보는 네모 눈과 심술 눈썹 -->
+  <g stroke="#463a52" stroke-width="3.500" stroke-linejoin="round">
+    <rect x="48" y="72" width="26" height="24" rx="5" fill="#f6efd6"/>
+    <rect x="86" y="72" width="26" height="24" rx="5" fill="#f6efd6"/>
+  </g>
+  <rect x="61" y="81" width="12" height="12" rx="3" fill="#3a2f45"/>
+  <rect x="87" y="81" width="12" height="12" rx="3" fill="#3a2f45"/>
+  <rect x="63" y="83" width="3.500" height="3.500" rx="1" fill="#fff"/>
+  <rect x="89" y="83" width="3.500" height="3.500" rx="1" fill="#fff"/>
+  <path d="M44 64L72 72M116 64L88 72" fill="none" stroke="#463a52" stroke-width="6" stroke-linecap="round"/>
+  <!-- 웅덩이 물결과 방울 -->
+  <path d="M46 112Q62 118 80 112Q98 106 114 112" fill="none" stroke="#9a80b0" stroke-width="3.500" stroke-linecap="round"/>
+  <g fill="#8a6aa0" stroke="#b79ad0" stroke-width="2">
+    <circle cx="112" cy="54" r="6"/><circle cx="54" cy="122" r="4"/><circle cx="124" cy="96" r="3.500"/>
+  </g>
+</svg>

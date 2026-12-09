@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 특성: 막아 주기 (솔방울이). 몸을 동그랗게 만 솔방울과 막아 낸 반달 빛. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="21" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="21" fill="#fbead6" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M8 22A16 16 0 0 1 20 8.500" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".7"/>
+  <path d="M7 15Q4 24 7 33" fill="none" stroke="#fff3a8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M7 15Q4 24 7 33" fill="none" stroke="#e89a1e" stroke-width="1.500" stroke-linecap="round"/>
+  <g stroke="#5a3a26" stroke-width="2" stroke-linejoin="round">
+    <circle cx="26" cy="25" r="13" fill="#c48550"/>
+    <path d="M15 22q4 4.500 8 0M23 21q4 4.500 8 0M31 22q3.500 4 6.500 0M17 30q4 4.500 8 0M25 30q4 4.500 8 0M20 14.500q3.500 3.500 7 0M28 14.500q3 3 6 0" fill="#d99a5e" stroke-width="1.500"/>
+  </g>
+  <path d="M17 16C19 13.500 22 12.300 25 12.200" fill="none" stroke="#ffd49a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M23 9C22 6 24 3.500 26 3C27.500 5 27 8 25 9.500Z" fill="#7dbb4f" stroke="#2f5a3a" stroke-width="1.300" stroke-linejoin="round"/>
+</svg>

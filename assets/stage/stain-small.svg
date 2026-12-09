@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 땅의 얼룩(작은 것). 기준점: 가운데 (32, 32). 바탕 투명 -->
+  <g stroke="#463a52" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M13 30C10 20 21 11 31 14C40 9 53 16 51 27C59 33 55 47 44 47C40 55 26 56 22 49C11 49 7 38 13 30Z" fill="#7a6488"/>
+    <circle cx="55" cy="52" r="3.5" fill="#7a6488" stroke-width="2"/>
+    <circle cx="9" cy="17" r="2.5" fill="#7a6488" stroke-width="2"/>
+  </g>
+  <!-- 탁한 속 무늬 -->
+  <path d="M19 32C18 24 26 19 33 21C40 18 47 23 45 30C49 36 44 42 38 41C33 46 24 44 23 39C19 38 18 35 19 32Z" fill="#5f4d70"/>
+  <ellipse cx="26" cy="40" rx="7" ry="4" fill="#8a7468"/>
+  <ellipse cx="41" cy="24" rx="5" ry="3" fill="#8a7468"/>
+  <!-- 번들거림과 방울 -->
+  <path d="M17 26Q20 18 28 17" fill="none" stroke="#a894b8" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="35" cy="31" r="3.5" fill="#7a6488" stroke="#a894b8" stroke-width="1.5"/>
+  <circle cx="44" cy="38" r="2" fill="#a894b8"/>
+</svg>

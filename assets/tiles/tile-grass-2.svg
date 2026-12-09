@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 풀밭 2: 작은 꽃 -->
+  <defs>
+    <g id="grassFlower">
+      <circle cx="0" cy="-3" r="2.200"/>
+      <circle cx="2.900" cy="-.900" r="2.200"/>
+      <circle cx="1.800" cy="2.400" r="2.200"/>
+      <circle cx="-1.800" cy="2.400" r="2.200"/>
+      <circle cx="-2.900" cy="-.900" r="2.200"/>
+      <circle cx="0" cy="0" r="1.700" fill="#ffd34d"/>
+    </g>
+  </defs>
+  <rect width="64" height="64" fill="#86d16c"/>
+  <ellipse cx="42" cy="20" rx="12" ry="6" fill="#8ed774"/>
+  <ellipse cx="22" cy="46" rx="11" ry="6" fill="#8ed774"/>
+  <g fill="none" stroke="#63b956" stroke-width="2" stroke-linecap="round">
+    <path d="M12 24l1.500-5M16 24l-.500-6M20 24l-2-4"/>
+    <path d="M44 52l1.500-5M48 52l-.500-6"/>
+  </g>
+  <use href="#grassFlower" transform="translate(40 18)" fill="#fff"/>
+  <use href="#grassFlower" transform="translate(22 44) scale(.85)" fill="#ffc2dc"/>
+  <use href="#grassFlower" transform="translate(50 36) scale(.7)" fill="#fff"/>
+</svg>

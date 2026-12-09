@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- 머리 위 하트 칸(찬 모습). 기준점: 가운데 (12, 12) -->
+  <path d="M12 21C6 16.800 2 13 2 8.600C2 5.400 4.400 3 7.300 3C9.300 3 11 4.100 12 5.800C13 4.100 14.700 3 16.700 3C19.600 3 22 5.400 22 8.600C22 13 18 16.800 12 21Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" opacity=".55"/>
+  <path d="M12 21C6 16.800 2 13 2 8.600C2 5.400 4.400 3 7.300 3C9.300 3 11 4.100 12 5.800C13 4.100 14.700 3 16.700 3C19.600 3 22 5.400 22 8.600C22 13 18 16.800 12 21Z" fill="#ff6b96" stroke="#3d3558" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M5.500 9C5.500 7.200 6.600 6.200 8 6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 13.500Q14.500 16 12.500 17.300" fill="none" stroke="#e0436f" stroke-width="1.600" stroke-linecap="round"/>
+</svg>

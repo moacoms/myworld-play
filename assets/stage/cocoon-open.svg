@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 덩굴 고치(열림): 꽃잎처럼 벌어졌다. 가운데는 비어 있다. 기준점: 아래쪽 가운데 (64, 122) -->
+  <defs>
+    <g id="cocoonOpenPetal">
+      <path d="M0 0C-18-10-24-40 0-62C24-40 18-10 0 0Z" fill="#56b05c" stroke="#2f5a3a" stroke-width="3.500" stroke-linejoin="round"/>
+      <path d="M0-6C-11-14-14-34 0-50C14-34 11-14 0-6Z" fill="#ffc2dc"/>
+      <path d="M0-8V-44" fill="none" stroke="#ff9ec4" stroke-width="2.500" stroke-linecap="round"/>
+    </g>
+    <path id="cocoonOpenStar" d="M0-6Q1-1 6 0Q1 1 0 6Q-1 1-6 0Q-1-1 0-6Z"/>
+  </defs>
+  <ellipse cx="64" cy="118" rx="52" ry="7" fill="#2b2233" opacity=".2"/>
+  <!-- 뒤쪽 꽃잎 -->
+  <use href="#cocoonOpenPetal" transform="translate(64 104) rotate(-42) scale(1.050)"/>
+  <use href="#cocoonOpenPetal" transform="translate(64 104) rotate(42) scale(1.050)"/>
+  <use href="#cocoonOpenPetal" transform="translate(64 102) scale(1.100)"/>
+  <!-- 꽃 속 자리 -->
+  <ellipse cx="64" cy="104" rx="34" ry="13" fill="#fff0f6" stroke="#2f5a3a" stroke-width="3"/>
+  <ellipse cx="64" cy="103" rx="22" ry="7" fill="#fff3a8"/>
+  <!-- 앞쪽 꽃잎 -->
+  <use href="#cocoonOpenPetal" transform="translate(52 108) rotate(-100) scale(.850)"/>
+  <use href="#cocoonOpenPetal" transform="translate(76 108) rotate(100) scale(.850)"/>
+  <g stroke="#2f5a3a" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M64 120C52 124 40 120 36 112C46 106 58 110 64 120Z" fill="#7dcc6c"/>
+    <path d="M64 120C76 124 88 120 92 112C82 106 70 110 64 120Z" fill="#9bd65f"/>
+  </g>
+  <g fill="#fff" stroke="#ffd34d" stroke-width=".800">
+    <use href="#cocoonOpenStar" transform="translate(30 36)"/><use href="#cocoonOpenStar" transform="translate(100 30) scale(1.200)"/><use href="#cocoonOpenStar" transform="translate(64 26) scale(.700)"/>
+  </g>
+</svg>

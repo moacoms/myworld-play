@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 꽃 3: 하늘색 별꽃 두 송이. 기준점: 줄기 밑 (24, 44) -->
+  <defs>
+    <g id="flower3Bloom">
+      <path d="M0-8.500Q2.200-3 8.100-2.600Q3.500 1.200 5 7Q0 3.800-5 7Q-3.500 1.200-8.100-2.600Q-2.200-3 0-8.500Z" fill="#8fd0ff" stroke="#3f84c9" stroke-width="1.600" stroke-linejoin="round"/>
+      <circle r="2.400" fill="#fff6c8" stroke="#e2a52a" stroke-width="1"/>
+    </g>
+  </defs>
+  <g stroke="#3f7a3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M24 44C24 34 20 26 17 20M24 40C26 34 30 30 33 27" stroke-width="2.500"/>
+    <path d="M24 42C19 43 14 40 12 36C18 34 23 37 24 42Z" fill="#7dbb4f"/>
+  </g>
+  <use href="#flower3Bloom" transform="translate(16 14) scale(1.250)"/>
+  <use href="#flower3Bloom" transform="translate(34 23) rotate(20) scale(.950)"/>
+</svg>

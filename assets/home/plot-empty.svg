@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- 빈터: 고른 흙 자리와 줄 친 말뚝. 위에서 살짝 내려다본 모습. 기준점: 아래쪽 가운데 (96, 188) -->
+  <path d="M30 70H162C172 70 179 77 180 87L184 166C185 178 177 186 166 186H26C15 186 7 178 8 166L12 87C13 77 20 70 30 70Z" fill="#e3bd82" stroke="#a8845a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M34 80H158C165 80 170 84 171 91L174 160C175 170 169 176 160 176H32C23 176 17 170 18 160L21 91C22 84 27 80 34 80Z" fill="#edcb95"/>
+  <!-- 고른 흙 자국과 조약돌 -->
+  <g fill="none" stroke="#d9b47a" stroke-width="3" stroke-linecap="round">
+    <path d="M40 100H88M104 100H150M34 122H70M86 122H156M38 144H112M128 144H158M52 164H138"/>
+  </g>
+  <g fill="#c99f66">
+    <ellipse cx="46" cy="134" rx="4" ry="2.500"/><ellipse cx="146" cy="112" rx="3.500" ry="2.200"/><ellipse cx="120" cy="158" rx="3" ry="2"/><circle cx="76" cy="92" r="1.800"/>
+  </g>
+  <!-- 말뚝과 줄 -->
+  <path d="M26 82H166L172 172H20Z" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 6" stroke-linecap="round" opacity=".85"/>
+  <g stroke="#4a3526" stroke-width="2.500" stroke-linejoin="round">
+    <rect x="22" y="68" width="8" height="18" rx="3" fill="#c98a55"/>
+    <rect x="162" y="68" width="8" height="18" rx="3" fill="#c98a55"/>
+    <rect x="15" y="156" width="9" height="22" rx="3" fill="#c98a55"/>
+    <rect x="168" y="156" width="9" height="22" rx="3" fill="#c98a55"/>
+    <path d="M30 70L44 74L30 79Z" fill="#ff9ec4" stroke-width="2"/>
+  </g>
+  <!-- 가장자리 풀 -->
+  <g fill="#7dcc6c" stroke="#3f8a3c" stroke-width="2" stroke-linejoin="round">
+    <path d="M40 186Q44 176 48 186Q52 178 56 186Z"/><path d="M132 186Q136 177 140 186Q144 179 148 186Z"/>
+  </g>
+</svg>

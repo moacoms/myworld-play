@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- 튼튼 갑옷: 잎 무늬가 있는 둥근 조끼 갑옷. 기준점: 가운데 (40, 40) -->
+  <path d="M26 8L34 16Q40 20 46 16L54 8L68 16Q74 20 72 28L66 34V62Q66 74 54 74H26Q14 74 14 62V34L8 28Q6 20 12 16Z" fill="#7dcc6c" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 목둘레와 단 -->
+  <path d="M30 12Q40 26 50 12" fill="none" stroke="#3f8a3c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M15 64Q40 72 65 64" fill="none" stroke="#3f8a3c" stroke-width="3" stroke-linecap="round"/>
+  <!-- 가운데 큰 잎 무늬 -->
+  <path d="M40 30C52 36 52 54 40 62C28 54 28 36 40 30Z" fill="#c9f5a0" stroke="#3f8a3c" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M40 34V60M40 44L46 40M40 50L34 46M40 54L46 50" fill="none" stroke="#3f8a3c" stroke-width="2" stroke-linecap="round"/>
+  <!-- 작은 잎 -->
+  <g fill="#a8e08a" stroke="#3f8a3c" stroke-width="2" stroke-linejoin="round">
+    <path d="M22 40Q20 32 26 28Q28 36 22 40Z"/><path d="M58 40Q60 32 54 28Q52 36 58 40Z"/>
+  </g>
+  <path d="M20 54V42" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</svg>

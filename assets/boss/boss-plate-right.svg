@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 마쿨라 나무 갑옷: 오른 어깨 (보는 쪽 오른쪽). 마쿨라 그림(256)의 왼쪽 위 (146, 66)에 96 크기로 겹친다.
+       판은 상자의 바깥쪽(오른쪽)에 있다. 판 가운데 (64, 50) = 마쿨라 그림 (210, 116), 몸 오른쪽 모서리와 팔이 붙는 곳. -->
+  <g transform="matrix(-1 0 0 1 96 0)">
+  <path d="M4 60Q2 26 34 22Q64 22 66 54Q68 76 54 78H16Q4 76 4 60Z" fill="#9a7650" stroke="#4a3526" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 나이테 -->
+  <g fill="none" stroke="#6e5034" stroke-width="2.500" stroke-linecap="round">
+    <path d="M14 68Q12 36 34 34Q56 36 56 66"/>
+    <path d="M24 68Q22 48 34 46Q46 48 46 66"/>
+  </g>
+  <circle cx="34" cy="62" r="3.500" fill="#6e5034"/>
+  <!-- 판을 묶은 덩굴 -->
+  <path d="M6 46Q34 58 64 40" fill="none" stroke="#2f4a2a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M6 46Q34 58 64 40" fill="none" stroke="#6f9a4a" stroke-width="4" stroke-linecap="round"/>
+  <!-- 잎 두 장 -->
+  <g stroke="#2f4a2a" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M12 46Q0 36 2 20Q16 28 12 46Z" fill="#7fae52"/>
+    <path d="M14 44Q22 28 36 30Q30 44 14 44Z" fill="#94c262"/>
+  </g>
+  <path d="M40 28Q50 28 58 36" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+  </g>
+</svg>

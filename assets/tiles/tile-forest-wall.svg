@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 큰 숲 나무 벽: 위에서 본 빽빽한 나무. 네 방향 모두 이어진다.
+       가장자리를 넘는 나무는 반대편에 같은 것을 두고, 맨 위에 그린다 -->
+  <defs>
+    <g id="forestWallTree">
+      <circle cx="2" cy="3" r="15" fill="#245c44"/>
+      <circle r="15" fill="#3a8a58"/>
+      <circle cx="-3" cy="-3" r="10" fill="#469a62"/>
+      <circle cx="-5" cy="-6" r="5" fill="#57ab6e"/>
+      <circle cx="7" cy="6" r="2" fill="#2f7a4f"/><circle cx="-9" cy="6" r="1.500" fill="#2f7a4f"/>
+    </g>
+  </defs>
+  <rect width="64" height="64" fill="#2a6648"/>
+  <!-- 안쪽 나무 -->
+  <use href="#forestWallTree" transform="translate(17 17)"/>
+  <use href="#forestWallTree" transform="translate(47 46) scale(.950)"/>
+  <use href="#forestWallTree" transform="translate(46 15) scale(.800)"/>
+  <use href="#forestWallTree" transform="translate(17 47) scale(.800)"/>
+  <use href="#forestWallTree" transform="translate(32 32) scale(.700)"/>
+  <!-- 가장자리를 넘는 나무(좌우, 위아래 짝) -->
+  <use href="#forestWallTree" transform="translate(0 33) scale(.750)"/>
+  <use href="#forestWallTree" transform="translate(64 33) scale(.750)"/>
+  <use href="#forestWallTree" transform="translate(32 0) scale(.750)"/>
+  <use href="#forestWallTree" transform="translate(32 64) scale(.750)"/>
+  <use href="#forestWallTree" transform="translate(0 0) scale(.600)"/>
+  <use href="#forestWallTree" transform="translate(64 0) scale(.600)"/>
+  <use href="#forestWallTree" transform="translate(0 64) scale(.600)"/>
+  <use href="#forestWallTree" transform="translate(64 64) scale(.600)"/>
+</svg>

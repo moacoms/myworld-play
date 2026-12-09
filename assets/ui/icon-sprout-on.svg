@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 숨은 빈터 표시(열었음)와 덩굴 싹 말풍선: 초록 새싹. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="24" r="21" fill="#fff7e0" stroke="#2f5a3a" stroke-width="2.500"/>
+  <g stroke="#2f5a3a" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M24 39V23" fill="none" stroke-width="3"/>
+    <path d="M24 26C14 28 9 21 9 12C18 10 24 16 24 26Z" fill="#7dbb4f"/>
+    <path d="M24 26C34 28 39 21 39 12C30 10 24 16 24 26Z" fill="#9bd65f"/>
+  </g>
+  <path d="M13 15Q17 16 20 20" fill="none" stroke="#c9f0b0" stroke-width="1.800" stroke-linecap="round"/>
+</svg>

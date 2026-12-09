@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 재료 자리: 맑은 돌. 기준점: 가운데 (32, 36) -->
+  <ellipse cx="32" cy="55" rx="26" ry="5" fill="#2b2233" opacity=".2"/>
+  <g stroke="#3d6a78" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M34 54L32 32L42 20L54 26L58 42L52 54Z" fill="#9ed8dc"/>
+    <path d="M32 32L42 20L54 26L46 34Z" fill="#e8fbfa" stroke-width="1.500"/>
+    <path d="M8 54L6 36L18 14L32 20L38 40L34 54Z" fill="#c9eeee"/>
+    <path d="M6 36L18 14L32 20L22 34Z" fill="#fafffe" stroke-width="1.500"/>
+    <path d="M22 34L32 20L38 40L34 54L26 54Z" fill="#9ed8dc" stroke-width="1.500"/>
+    <path d="M8 54L6 36L18 14L32 20L38 40L34 54Z" fill="none"/>
+  </g>
+  <path d="M11 40L13 49" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/>
+  <path d="M2 56Q6 47 10 56Q13 50 16 56ZM46 57Q50 49 54 57Q57 52 60 57Z" fill="#7dcc6c" stroke="#3f8a3c" stroke-width="1.800" stroke-linejoin="round"/>
+  <path d="M46 4Q47 9 52 10Q47 11 46 16Q45 11 40 10Q45 9 46 4Z" fill="#fff" stroke="#7fc8d8" stroke-width=".800"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- 큰 등불: 돌 받침 위 덩굴 등불. 기준점: 아래쪽 가운데 (96, 188) -->
+  <defs>
+    <radialGradient id="lanternGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6b8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6b8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lanternLight" cx=".5" cy=".6" r=".6">
+      <stop offset="0" stop-color="#fffef0"/><stop offset=".5" stop-color="#ffe98a"/><stop offset="1" stop-color="#ffb52e"/>
+    </radialGradient>
+    <path id="lanternLeaf" d="M0 0C3-5 9-6 13-3C10 2 4 3 0 0Z"/>
+    <path id="lanternStar" d="M0-6Q1-1 6 0Q1 1 0 6Q-1 1-6 0Q-1-1 0-6Z"/>
+  </defs>
+  <ellipse cx="96" cy="180" rx="62" ry="9" fill="#2b2233" opacity=".2"/>
+  <circle cx="96" cy="64" r="64" fill="url(#lanternGlow)"/>
+  <!-- 돌 받침 -->
+  <g stroke="#5a4a3e" stroke-width="3.500" stroke-linejoin="round">
+    <path d="M44 162C44 156 48 154 54 154H138C144 154 148 156 148 162V174C148 180 144 182 138 182H54C48 182 44 180 44 174Z" fill="#d4c8b4"/>
+    <path d="M60 132C60 127 63 124 68 124H124C129 124 132 127 132 132V156H60Z" fill="#e6dccb"/>
+    <path d="M70 124C70 114 122 114 122 124Z" fill="#f2ecdf"/>
+  </g>
+  <path d="M52 160H96M66 132H88" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M106 154V170M78 168V182M118 124V140" fill="none" stroke="#b8a890" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 돌 무늬: 반짝임 -->
+  <path d="M96 130Q97.500 138.500 106 140Q97.500 141.500 96 150Q94.500 141.500 86 140Q94.500 138.500 96 130Z" fill="#ffd34d" stroke="#5a4a3e" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 덩굴 기둥 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M90 120C84 110 104 106 96 94M102 120C108 110 88 106 96 94" stroke="#2f5a3a" stroke-width="10"/>
+    <path d="M90 120C84 110 104 106 96 94M102 120C108 110 88 106 96 94" stroke="#7dbb4f" stroke-width="5"/>
+  </g>
+  <!-- 등불 -->
+  <path d="M96 16C124 34 132 66 116 86C106 97 86 97 76 86C60 66 68 34 96 16Z" fill="url(#lanternLight)" stroke="#8a5a1e" stroke-width="3.500" stroke-linejoin="round"/>
+  <ellipse cx="96" cy="62" rx="12" ry="16" fill="#fff" opacity=".8"/>
+  <!-- 덩굴 살 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M96 16C80 40 78 68 86 93M96 16C112 40 114 68 106 93M72 60Q96 70 120 60" stroke="#2f5a3a" stroke-width="7"/>
+    <path d="M96 16C80 40 78 68 86 93M96 16C112 40 114 68 106 93M72 60Q96 70 120 60" stroke="#7dbb4f" stroke-width="3.500"/>
+    <path d="M96 18C96 8 106 4 110 10C112 15 106 17 105 13" stroke="#2f5a3a" stroke-width="6.500"/>
+    <path d="M96 18C96 8 106 4 110 10C112 15 106 17 105 13" stroke="#7dbb4f" stroke-width="3"/>
+  </g>
+  <!-- 꽃받침 잎 -->
+  <g stroke="#2f5a3a" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M96 96C82 104 66 100 60 88C72 82 88 84 96 96Z" fill="#56b05c"/>
+    <path d="M96 96C110 104 126 100 132 88C120 82 104 84 96 96Z" fill="#7dcc6c"/>
+    <path d="M96 98C88 108 76 110 68 106C74 98 86 94 96 98Z" fill="#7dcc6c"/>
+    <path d="M96 98C104 108 116 110 124 106C118 98 106 94 96 98Z" fill="#9bd65f"/>
+  </g>
+  <g stroke="#c7527f" stroke-width="1.300" fill="#ff9ec4">
+    <circle cx="96" cy="94.500" r="3.200"/><circle cx="100.500" cy="98" r="3.200"/><circle cx="98.800" cy="103" r="3.200"/><circle cx="93.200" cy="103" r="3.200"/><circle cx="91.500" cy="98" r="3.200"/>
+  </g>
+  <circle cx="96" cy="99" r="2.600" fill="#ffd34d"/>
+  <!-- 받침을 타고 오른 덩굴 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M50 182C52 168 66 166 64 152C63 144 70 140 72 134" stroke="#2f5a3a" stroke-width="7"/>
+    <path d="M50 182C52 168 66 166 64 152C63 144 70 140 72 134" stroke="#7dbb4f" stroke-width="3.500"/>
+  </g>
+  <g fill="#9bd65f" stroke="#2f5a3a" stroke-width="1.800" stroke-linejoin="round">
+    <use href="#lanternLeaf" transform="translate(56 170) rotate(-150)"/><use href="#lanternLeaf" transform="translate(64 158) rotate(-30)"/><use href="#lanternLeaf" transform="translate(66 144) rotate(-160)"/>
+  </g>
+  <g stroke="#c7527f" stroke-width="1.300"><circle cx="140" cy="178" r="4.500" fill="#ff9ec4"/></g>
+  <circle cx="140" cy="178" r="1.700" fill="#ffd34d"/>
+  <path d="M146 184Q150 173 154 184Q158 176 162 184Z" fill="#7dcc6c" stroke="#3f8a3c" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="#fff" stroke="#ffd34d" stroke-width=".800">
+    <use href="#lanternStar" transform="translate(42 40)"/><use href="#lanternStar" transform="translate(150 30) scale(1.200)"/><use href="#lanternStar" transform="translate(146 84) scale(.800)"/><use href="#lanternStar" transform="translate(48 86) scale(.700)"/>
+  </g>
+</svg>

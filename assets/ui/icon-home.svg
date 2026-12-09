@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- "마을로" 버튼 그림: 둥근 틀 안의 집. 기준점: 가운데 (48, 48) -->
+  <circle cx="48" cy="51" r="42" fill="#2b2233" opacity=".2"/>
+  <circle cx="48" cy="48" r="42" fill="#fff7e0" stroke="#3d3558" stroke-width="3.500"/>
+  <path d="M13 48A35 35 0 0 1 48 13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#3d3558" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="58" y="24" width="8" height="14" rx="2" fill="#e0a870"/>
+    <path d="M30 46H66V68C66 70 64 72 62 72H34C32 72 30 70 30 68Z" fill="#ffe9b8"/>
+    <path d="M22 49L48 24L74 49Q61 44 48 49Q35 44 22 49Z" fill="#f0785a"/>
+    <path d="M42 72V60C42 56 45 54 48 54C51 54 54 56 54 60V72Z" fill="#a86c3e"/>
+  </g>
+  <path d="M32 44L48 29" fill="none" stroke="#ffb09a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="51" cy="64" r="1.500" fill="#ffd34d"/>
+  <path d="M26 72Q30 66 34 72M62 72Q66 66 70 72" fill="#7dcc6c" stroke="#2f5a3a" stroke-width="2" stroke-linejoin="round"/>
+</svg>

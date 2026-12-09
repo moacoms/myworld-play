@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- 친구 쉼터: 나뭇가지로 엮은 둥근 둥지 집. 기준점: 아래쪽 가운데 (96, 188) -->
+  <defs>
+    <path id="friendHouseLeaf" d="M0 0C-13-6-17-26 0-44C17-26 13-6 0 0Z"/>
+    <g id="friendHouseFlower"><circle cy="-4" r="3"/><circle cx="3.800" cy="-1.200" r="3"/><circle cx="2.400" cy="3.200" r="3"/><circle cx="-2.400" cy="3.200" r="3"/><circle cx="-3.800" cy="-1.200" r="3"/><circle r="2.200" fill="#ffd34d"/></g>
+  </defs>
+  <ellipse cx="96" cy="180" rx="82" ry="10" fill="#2b2233" opacity=".2"/>
+  <g stroke="#4a3526" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 삐져나온 가지 -->
+    <path d="M24 150L10 144M28 124L15 114M168 150L182 144M164 124L177 114M22 168L9 170M170 168L183 170" fill="none" stroke-width="5"/>
+    <!-- 둥근 몸 -->
+    <path d="M22 180C14 122 46 66 96 66C146 66 178 122 170 180Z" fill="#c98a55"/>
+  </g>
+  <!-- 엮은 무늬 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M24 158Q96 142 168 158M27 134Q96 116 165 134M38 110Q96 92 154 110M56 88Q96 76 136 88" stroke="#9a6238" stroke-width="3"/>
+    <path d="M40 168L52 148M64 144L76 124M52 122L62 104M120 144L132 124M134 122L142 106M140 168L152 148M84 100L92 86M108 100L114 86" stroke="#e8b47e" stroke-width="3"/>
+    <path d="M60 170L70 152M128 170L122 152M150 136L158 150M34 138L42 150M100 110L110 96" stroke="#9a6238" stroke-width="2.500"/>
+  </g>
+  <g stroke="#4a3526" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 문 -->
+    <path d="M74 180V146C74 130 83 122 96 122C109 122 118 130 118 146V180Z" fill="#5a3a26"/>
+    <path d="M74 180V146C74 130 83 122 96 122C109 122 118 130 118 146V180" fill="none" stroke="#f3d9a8" stroke-width="7"/>
+    <path d="M70 180V146C70 127 81 118 96 118C111 118 122 127 122 146V180M78 180V146C78 133 85 126 96 126C107 126 114 133 114 146V180" fill="none" stroke-width="2.500"/>
+    <!-- 문 안에서 내다보는 숲 친구 -->
+    <path d="M82 180C82 160 110 160 110 180Z" fill="#ffb45e" stroke-width="2.500"/>
+    <path d="M83 168C84 158 108 158 109 168C102 164 90 164 83 168Z" fill="#9a6238" stroke-width="2.500"/>
+    <!-- 둥근 창 -->
+    <circle cx="142" cy="136" r="10" fill="#fff3a8"/>
+    <path d="M142 126V146M132 136H152" fill="none" stroke-width="2"/>
+  </g>
+  <circle cx="91" cy="173" r="1.900" fill="#3a2a1e"/><circle cx="101" cy="173" r="1.900" fill="#3a2a1e"/>
+  <!-- 잎 지붕 -->
+  <g stroke="#2f5a3a" stroke-width="3" stroke-linejoin="round">
+    <use href="#friendHouseLeaf" transform="translate(96 62) rotate(118) scale(1.250)" fill="#56b05c"/>
+    <use href="#friendHouseLeaf" transform="translate(96 62) rotate(-118) scale(1.250)" fill="#56b05c"/>
+    <use href="#friendHouseLeaf" transform="translate(96 60) rotate(80) scale(1.150)" fill="#7dcc6c"/>
+    <use href="#friendHouseLeaf" transform="translate(96 60) rotate(-80) scale(1.150)" fill="#7dcc6c"/>
+    <use href="#friendHouseLeaf" transform="translate(96 64) rotate(150)" fill="#7dcc6c"/>
+    <use href="#friendHouseLeaf" transform="translate(96 64) rotate(-150)" fill="#9bd65f"/>
+    <use href="#friendHouseLeaf" transform="translate(96 66) rotate(180) scale(.900)" fill="#9bd65f"/>
+  </g>
+  <g fill="none" stroke="#2f5a3a" stroke-width="1.800" stroke-linecap="round" opacity=".6">
+    <path d="M96 62L52 52M96 62L140 52M96 62L60 90M96 62L132 90"/>
+  </g>
+  <!-- 꼭대기 도토리와 꽃 -->
+  <g stroke="#4a3526" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M96 40V30" fill="none" stroke-width="4"/>
+    <path d="M84 60C84 46 108 46 108 60C108 72 100 76 96 78C92 76 84 72 84 60Z" fill="#e8b47e"/>
+    <path d="M80 58C80 42 112 42 112 58C104 53 88 53 80 58Z" fill="#9a6238"/>
+  </g>
+  <use href="#friendHouseFlower" transform="translate(120 70)" fill="#ff9ec4" stroke="#c7527f" stroke-width="1.200"/>
+  <use href="#friendHouseFlower" transform="translate(66 78) scale(.800)" fill="#fff" stroke="#b9a8d6" stroke-width="1.200"/>
+  <!-- 발치의 풀과 꽃 -->
+  <g fill="#7dcc6c" stroke="#3f8a3c" stroke-width="2" stroke-linejoin="round">
+    <path d="M16 182Q20 170 25 182Q29 173 33 182Z"/><path d="M150 182Q155 170 160 182Q164 174 169 182Z"/><path d="M122 182Q126 174 130 182Z"/>
+  </g>
+  <use href="#friendHouseFlower" transform="translate(40 178) scale(.900)" fill="#ff9ec4" stroke="#c7527f" stroke-width="1.200"/>
+  <use href="#friendHouseFlower" transform="translate(142 178) scale(.800)" fill="#fff" stroke="#b9a8d6" stroke-width="1.200"/>
+</svg>

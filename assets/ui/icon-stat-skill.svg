@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- 능력치 아이콘: 재주 (반짝 별). 기준점: 가운데 (20, 20) -->
+  <path d="M18 3Q19.500 16.500 33 18Q19.500 19.500 18 33Q16.500 19.500 3 18Q16.500 16.500 18 3Z" fill="#ffd34d" stroke="#3d3558" stroke-width="2.200" stroke-linejoin="round"/>
+  <path d="M18 9Q18.600 13 20.500 15" fill="none" stroke="#fff6c0" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 26Q32.600 30.400 37 31Q32.600 31.600 32 36Q31.400 31.600 27 31Q31.400 30.400 32 26Z" fill="#c3b0f5" stroke="#3d3558" stroke-width="1.600" stroke-linejoin="round"/>
+  <circle cx="32" cy="8" r="2.200" fill="#ff9ec4" stroke="#3d3558" stroke-width="1.400"/>
+</svg>

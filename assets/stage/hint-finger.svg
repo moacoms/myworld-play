@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 누르고 끄는 손가락. 기준점: 손끝이 누르는 곳 (34, 30). 왼쪽 점들은 끌고 온 자국(오른쪽으로 끄는 모습) -->
+  <!-- 끌고 온 자국 -->
+  <circle cx="5" cy="30" r="2.500" fill="#fff" opacity=".5"/>
+  <circle cx="13" cy="30" r="3.200" fill="#fff" opacity=".75"/>
+  <!-- 누른 곳 동그라미 -->
+  <circle cx="34" cy="30" r="15" fill="#ffd34d" opacity=".35"/>
+  <circle cx="34" cy="30" r="15" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="34" cy="30" r="9" fill="none" stroke="#ffd34d" stroke-width="2.500"/>
+  <!-- 손 -->
+  <g transform="rotate(-20 34 30)">
+    <g id="hintFingerHand" stroke="#3d3558" stroke-width="3" stroke-linejoin="round" fill="#fff">
+      <rect x="27" y="25" width="14" height="44" rx="7"/>
+      <rect x="40" y="46" width="11" height="24" rx="5.500"/>
+      <rect x="50" y="48" width="11" height="24" rx="5.500"/>
+      <rect x="60" y="51" width="10" height="22" rx="5"/>
+      <path d="M27 60L19 53C15 50 11 55 14 59L25 74V60Z"/>
+      <path d="M27 58H70V72C70 82 62 88 52 88H44C34 88 27 82 25 74Z"/>
+    </g>
+    <!-- 겹친 테두리 지우기 -->
+    <g fill="#fff">
+      <rect x="28.500" y="50" width="11" height="20"/>
+      <path d="M28.500 60H68.500V72C68.500 81 61 86.500 52 86.500H44C35 86.500 28.500 81 26.500 73L22 62Z"/>
+    </g>
+    <path d="M40.500 60V52M50.500 62V54M60.500 63V56" fill="none" stroke="#3d3558" stroke-width="2.500" stroke-linecap="round"/>
+    <path d="M31 31V44" fill="none" stroke="#dfe6ff" stroke-width="2.500" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 재료: 나뭇가지. 기준점: 가운데 (24, 24) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 13L39 35" stroke="#4a3526" stroke-width="11.500"/>
+    <path d="M9 13L39 35" stroke="#9a6238" stroke-width="6.500"/>
+    <path d="M12 13.500L30 26.500" stroke="#b98250" stroke-width="2"/>
+    <path d="M9 38L38 12M26 23L21 11" stroke="#4a3526" stroke-width="11.500"/>
+    <path d="M26 23L21 11" stroke="#c98a55" stroke-width="6.500"/>
+    <path d="M9 38L38 12" stroke="#c98a55" stroke-width="6.500"/>
+    <path d="M12 33.500L31 16.500" stroke="#e8b47e" stroke-width="2"/>
+  </g>
+  <circle cx="38.500" cy="11.500" r="3" fill="#f3d9a8"/>
+  <circle cx="39.500" cy="35.300" r="3" fill="#e8c890"/>
+  <path d="M20 9C14 9 9 5 8 1C14 0 19 3 20 9Z" fill="#7dbb4f" stroke="#2f5a3a" stroke-width="2" stroke-linejoin="round"/>
+</svg>

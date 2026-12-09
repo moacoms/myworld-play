@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 64" width="128" height="64">
+  <!-- 얼룩 칼날: 긋기의 앞머리. 오른쪽(+x)으로 날아가는 반달 모양 보라 물보라. 쇠붙이 느낌 없이 물처럼 둥글다.
+       기준점: 가운데 (64, 32). 코드가 날아가는 방향으로 돌린다 -->
+  <!-- 뒤로 흩어지는 물방울 꼬리 -->
+  <g fill="#b79ad0" opacity=".75">
+    <ellipse cx="34" cy="32" rx="18" ry="7"/>
+    <circle cx="14" cy="24" r="4"/><circle cx="8" cy="36" r="3"/><circle cx="22" cy="44" r="3.500"/>
+  </g>
+  <!-- 반달 물보라 -->
+  <path d="M74 4C104 6 122 18 122 32C122 46 104 58 74 60C88 50 94 42 94 32C94 22 88 14 74 4Z" fill="#7a5a8f" stroke="#463a52" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M48 12C70 14 84 22 84 32C84 42 70 50 48 52C58 44 62 38 62 32C62 26 58 20 48 12Z" fill="#8d6aa8" stroke="#463a52" stroke-width="3" stroke-linejoin="round" opacity=".9"/>
+  <!-- 번들거림 -->
+  <path d="M100 16Q112 22 114 30" fill="none" stroke="#e6d6f7" stroke-width="3.500" stroke-linecap="round"/>
+  <path d="M66 22Q74 26 76 30" fill="none" stroke="#e6d6f7" stroke-width="2.500" stroke-linecap="round" opacity=".8"/>
+  <!-- 앞에 튀는 방울 -->
+  <circle cx="124" cy="14" r="3" fill="#7a5a8f"/>
+  <circle cx="124" cy="50" r="2.500" fill="#7a5a8f"/>
+</svg>

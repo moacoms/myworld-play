@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 큰 정화 버튼 바탕. 가운데 (64, 64), 안쪽 빈 원의 반지름 44. 차오르는 것은 코드가 이 원 안에 그린다 -->
+  <circle cx="64" cy="67" r="56" fill="#2b2233" opacity=".2"/>
+  <circle cx="64" cy="64" r="56" fill="#fff7e0" stroke="#3d3558" stroke-width="3"/>
+  <path d="M15 64A49 49 0 0 1 64 15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M113 64A49 49 0 0 1 64 113" fill="none" stroke="#f0dfb8" stroke-width="4" stroke-linecap="round"/>
+  <!-- 테두리 장식: 네 방향의 작은 방울 -->
+  <g fill="#ffd34d" stroke="#3d3558" stroke-width="2">
+    <circle cx="64" cy="14" r="4.500"/><circle cx="114" cy="64" r="4.500"/><circle cx="64" cy="114" r="4.500"/><circle cx="14" cy="64" r="4.500"/>
+  </g>
+  <!-- 빈 안쪽 -->
+  <circle cx="64" cy="64" r="44" fill="#3d3558" fill-opacity=".55" stroke="#3d3558" stroke-width="3"/>
+  <path d="M64 40Q66.500 61.500 88 64Q66.500 66.500 64 88Q61.500 66.500 40 64Q61.500 61.500 64 40Z" fill="#fff" opacity=".25"/>
+</svg>

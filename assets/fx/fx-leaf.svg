@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- 바람: 나뭇잎. 기준점: 가운데 (12, 12) -->
+  <path d="M3 20C3 9 10 3 21 3C21 14 14 20 3 20Z" fill="#4fc9a0" stroke="#2f8a70" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M5 18Q11 13 17 7M9.500 14.500V10M13 11.500H17" fill="none" stroke="#c9f5e3" stroke-width="1.600" stroke-linecap="round"/>
+</svg>

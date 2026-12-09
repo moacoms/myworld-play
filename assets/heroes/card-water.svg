@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320">
+  <!-- 물(얼음) 능력자, 캐릭터 카드용(어린이 모드 계열) -->
+  <defs>
+    <linearGradient id="waterBgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef8ff"/>
+      <stop offset="1" stop-color="#bcc9ff"/>
+    </linearGradient>
+    <clipPath id="waterSkirtC">
+      <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z"/>
+    </clipPath>
+    <path id="waterFlakeC" d="M-8 0H8M-4-6.900L4 6.900M-4 6.900L4-6.900" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round"/>
+    <g id="waterShardC">
+      <path d="M0-14L8-2L0 14L-8-2Z" fill="#9fd8ff" stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round"/>
+      <path d="M0-14L8-2L0 2L-8-2Z" fill="#eafaff"/>
+    </g>
+  </defs>
+  <!-- 카드 바탕 -->
+  <rect x="4" y="4" width="232" height="312" rx="18" fill="url(#waterBgC)" stroke="#3f86d8" stroke-width="4"/>
+  <rect x="11" y="11" width="218" height="298" rx="12" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="120" cy="128" r="88" fill="#fff" opacity=".4"/>
+  <!-- 눈꽃과 얼음 결정 -->
+  <use href="#waterFlakeC" transform="translate(40 52)"/>
+  <use href="#waterFlakeC" transform="translate(204 44) scale(.8)"/>
+  <use href="#waterFlakeC" transform="translate(30 262) scale(.9)"/>
+  <use href="#waterFlakeC" transform="translate(210 268) scale(1.100)"/>
+  <use href="#waterShardC" transform="translate(206 208) rotate(15) scale(.8)"/>
+  <use href="#waterShardC" transform="translate(28 120) rotate(-15) scale(.7)"/>
+  <circle cx="64" cy="30" r="2.500" fill="#fff"/>
+  <circle cx="214" cy="150" r="2.500" fill="#fff"/>
+  <!-- 발밑 땅 조각 -->
+  <path d="M58 284C68 298 96 303 120 303C144 303 172 298 182 284Z" fill="#b08a6a" stroke="#2a3a5c" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="284" rx="62" ry="10" fill="#86d16c" stroke="#2a3a5c" stroke-width="3"/>
+  <g stroke="#2a3a5c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 양 갈래 긴 머리 -->
+    <path id="waterTailC" d="M84 78C52 84 34 120 36 170C37 200 46 226 58 244C56 222 60 204 66 186C72 160 76 130 88 104Z" fill="#a8e0ff"/>
+    <use href="#waterTailC" transform="matrix(-1 0 0 1 240 0)"/>
+    <!-- 다리와 신발 -->
+    <path d="M110 256V278M130 256V278" stroke-width="12"/>
+    <path d="M110 256V278M130 256V278" stroke="#ffe0c8" stroke-width="6.500"/>
+    <ellipse cx="108" cy="281" rx="9" ry="5.500" fill="#3f5fa8"/>
+    <ellipse cx="132" cy="281" rx="9" ry="5.500" fill="#3f5fa8"/>
+    <!-- 팔: 오른손 위에 얼음 결정이 떠 있다 -->
+    <path d="M101 167Q88 182 84 198M139 167Q158 176 164 160" fill="none" stroke-width="13"/>
+    <path d="M101 167Q88 182 84 198M139 167Q158 176 164 160" fill="none" stroke="#ffe0c8" stroke-width="7.500"/>
+    <!-- 치마: 유리창 무늬 조각 -->
+    <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z" fill="#9fd4ff"/>
+    <g clip-path="url(#waterSkirtC)" stroke="none">
+      <path d="M104 190L112 190L106.400 210L90.800 218Z" fill="#5aa9f0"/>
+      <path d="M112 190L120 190L120 220L106.400 210Z" fill="#eafaff"/>
+      <path d="M120 190L128 190L133.600 210L120 220Z" fill="#c3b0f5"/>
+      <path d="M128 190L136 190L149.200 218L133.600 210Z" fill="#7cc4ff"/>
+      <path d="M90.800 218L106.400 210L99.800 234L80.500 240Z" fill="#c3b0f5"/>
+      <path d="M106.400 210L120 220L120 244L99.800 234Z" fill="#7cc4ff"/>
+      <path d="M120 220L133.600 210L140.200 234L120 244Z" fill="#5aa9f0"/>
+      <path d="M133.600 210L149.200 218L159.500 240L140.200 234Z" fill="#eafaff"/>
+      <path d="M80.500 240L99.800 234L92 270L60 270Z" fill="#7cc4ff"/>
+      <path d="M99.800 234L120 244L120 270L92 270Z" fill="#ffd0ea"/>
+      <path d="M120 244L140.200 234L148 270L120 270Z" fill="#eafaff"/>
+      <path d="M140.200 234L159.500 240L180 270L148 270Z" fill="#c3b0f5"/>
+      <g fill="none" stroke="#2a3a5c" stroke-width="2">
+        <path d="M112 190L92 262M120 190V268M128 190L148 262"/>
+        <path d="M90.800 218L106.400 210L120 220L133.600 210L149.200 218"/>
+        <path d="M80.500 240L99.800 234L120 244L140.200 234L159.500 240"/>
+      </g>
+    </g>
+    <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z" fill="none"/>
+    <!-- 목, 소매, 윗옷 -->
+    <rect x="113" y="146" width="14" height="14" fill="#ffe0c8"/>
+    <circle cx="100" cy="165" r="9" fill="#eafaff"/>
+    <circle cx="140" cy="165" r="9" fill="#eafaff"/>
+    <path d="M100 158Q120 152 140 158L136 190L104 190Z" fill="#4f8fe0"/>
+    <path d="M108 157Q120 153 132 157L120 170Z" fill="#eafaff" stroke-width="2.500"/>
+    <!-- 허리 리본 -->
+    <path d="M118 192L109 212L119 206ZM122 192L131 212L121 206Z" fill="#c3b0f5" stroke-width="2.500"/>
+    <path d="M120 190L102 180L102 200ZM120 190L138 180L138 200Z" fill="#d6c8ff" stroke-width="2.500"/>
+    <circle cx="120" cy="190" r="5" fill="#eafaff" stroke-width="2.500"/>
+    <!-- 머리 -->
+    <circle cx="120" cy="108" r="44" fill="#ffe0c8"/>
+    <!-- 가운데 가르마 앞머리 -->
+    <path d="M75.600 120A46 46 0 1 1 164.400 120L158 100Q134 100 120 76Q106 100 82 100Z" fill="#a8e0ff"/>
+    <!-- 수정 머리 장식 -->
+    <g id="waterGemC" transform="rotate(-20 84 62)">
+      <path d="M84 36L96 52L91 76L77 76L72 52Z" fill="#7cc4ff"/>
+      <path d="M84 36L96 52L84 59L72 52Z" fill="#eafaff" stroke-width="2"/>
+      <path d="M84 59V76" fill="none" stroke-width="2"/>
+    </g>
+    <use href="#waterGemC" transform="matrix(-1 0 0 1 240 0)"/>
+  </g>
+  <!-- 손 위의 얼음 결정 -->
+  <use href="#waterShardC" transform="translate(168 136)"/>
+  <use href="#waterFlakeC" transform="translate(186 124) scale(.6)"/>
+  <!-- 얼굴 -->
+  <ellipse cx="93" cy="138" rx="6.500" ry="4" fill="#ff9fb5" opacity=".6"/>
+  <ellipse cx="147" cy="138" rx="6.500" ry="4" fill="#ff9fb5" opacity=".6"/>
+  <g id="waterEyeC">
+    <ellipse cx="102" cy="125" rx="7.500" ry="9.500" fill="#24345a"/>
+    <ellipse cx="102" cy="127.500" rx="5" ry="6" fill="#4fb0f0"/>
+    <ellipse cx="102" cy="129" rx="2.600" ry="3.200" fill="#24345a"/>
+    <circle cx="104.800" cy="120.500" r="2.800" fill="#fff"/>
+    <circle cx="99" cy="130" r="1.300" fill="#fff"/>
+  </g>
+  <use href="#waterEyeC" x="36"/>
+  <path d="M114 141q6 5 12 0" fill="none" stroke="#2a3a5c" stroke-width="2.200" stroke-linecap="round"/>
+</svg>

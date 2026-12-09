@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 재료 자리: 열매 덤불. 기준점: 가운데 (32, 36) -->
+  <defs>
+    <g id="spotBerryBush"><circle cx="14" cy="40" r="11"/><circle cx="24" cy="24" r="13"/><circle cx="42" cy="26" r="12"/><circle cx="50" cy="41" r="11"/><circle cx="32" cy="42" r="14"/></g>
+    <g id="spotBerryOne"><circle r="5" fill="#f0527a" stroke="#7a2440" stroke-width="2"/><circle cx="-1.600" cy="-1.600" r="1.400" fill="#ffc2d6"/></g>
+  </defs>
+  <ellipse cx="32" cy="55" rx="27" ry="5" fill="#2b2233" opacity=".2"/>
+  <use href="#spotBerryBush" fill="#56b05c" stroke="#2f5a3a" stroke-width="5" stroke-linejoin="round"/>
+  <use href="#spotBerryBush" fill="#56b05c"/>
+  <circle cx="22" cy="20" r="7" fill="#7dcc6c"/><circle cx="40" cy="22" r="5" fill="#7dcc6c"/><circle cx="12" cy="38" r="4" fill="#7dcc6c"/>
+  <use href="#spotBerryOne" transform="translate(20 38)"/><use href="#spotBerryOne" transform="translate(34 28) scale(1.100)"/>
+  <use href="#spotBerryOne" transform="translate(46 40)"/><use href="#spotBerryOne" transform="translate(32 46) scale(.900)"/>
+</svg>

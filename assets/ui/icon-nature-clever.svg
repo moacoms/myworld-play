@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 성격 얼굴: 영리한. 반짝이는 눈. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="20" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="20" fill="#c3b0f5" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M9 22A15 15 0 0 1 20 9.500" fill="none" stroke="#efe8ff" stroke-width="2.500" stroke-linecap="round"/>
+  <circle cx="17.500" cy="23" r="4.300" fill="#3d3558"/>
+  <circle cx="30.500" cy="23" r="4.300" fill="#3d3558"/>
+  <path d="M17.500 19.600Q18 22.500 20.900 23Q18 23.500 17.500 26.400Q17 23.500 14.100 23Q17 22.500 17.500 19.600Z" fill="#fff"/>
+  <path d="M30.500 19.600Q31 22.500 33.900 23Q31 23.500 30.500 26.400Q30 23.500 27.100 23Q30 22.500 30.500 19.600Z" fill="#fff"/>
+  <ellipse cx="13" cy="29.500" rx="2.800" ry="1.800" fill="#ff8f8f" opacity=".6"/>
+  <ellipse cx="35" cy="29.500" rx="2.800" ry="1.800" fill="#ff8f8f" opacity=".6"/>
+  <path d="M21 31Q24 33.500 27 31" fill="none" stroke="#3d3558" stroke-width="2" stroke-linecap="round"/>
+  <!-- 번뜩이는 별 -->
+  <path d="M39 2.500Q40 7 44.500 8Q40 9 39 13.500Q38 9 33.500 8Q38 7 39 2.500Z" fill="#ffd34d" stroke="#3d3558" stroke-width="1.500" stroke-linejoin="round"/>
+</svg>

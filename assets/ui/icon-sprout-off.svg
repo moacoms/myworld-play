@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 숨은 빈터 표시(아직 못 열었음): 회색 새싹. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="24" r="21" fill="#e4e6e0" stroke="#6b7570" stroke-width="2.500" stroke-dasharray="5 4"/>
+  <g stroke="#6b7570" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M24 39V23" fill="none" stroke-width="3"/>
+    <path d="M24 26C14 28 9 21 9 12C18 10 24 16 24 26Z" fill="#b4bcb4"/>
+    <path d="M24 26C34 28 39 21 39 12C30 10 24 16 24 26Z" fill="#c8cfc8"/>
+  </g>
+</svg>

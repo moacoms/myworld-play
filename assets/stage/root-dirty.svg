@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- 얼룩 뿌리: 땅에서 솟은 크고 굵은 얼룩 뿌리. 기준점: 가운데 (80, 90) -->
+  <ellipse cx="80" cy="134" rx="66" ry="12" fill="#2b2233" opacity=".22"/>
+  <!-- 땅의 얼룩 -->
+  <path d="M14 128C8 114 24 104 40 108C56 98 104 98 120 108C138 104 154 116 146 130C150 144 126 150 110 144C94 152 62 152 48 144C30 150 8 144 14 128Z" fill="#7a6488" stroke="#463a52" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="44" cy="134" rx="14" ry="6" fill="#8a7468"/><ellipse cx="118" cy="130" rx="11" ry="5" fill="#5f4d70"/>
+  <!-- 뿌리 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 112C60 100 34 96 24 72C18 56 30 44 40 52M80 112C100 100 128 94 136 68C140 54 128 46 122 56M76 110C70 80 56 58 64 34C68 22 82 22 82 34" stroke="#463a52" stroke-width="23"/>
+    <path d="M80 112C60 100 34 96 24 72C18 56 30 44 40 52M80 112C100 100 128 94 136 68C140 54 128 46 122 56M76 110C70 80 56 58 64 34C68 22 82 22 82 34" stroke="#6b5a80" stroke-width="16"/>
+    <path d="M84 112C96 86 96 62 108 40C112 32 122 34 120 42" stroke="#463a52" stroke-width="19"/>
+    <path d="M84 112C96 86 96 62 108 40C112 32 122 34 120 42" stroke="#8d7a9c" stroke-width="12"/>
+    <path d="M34 86C26 76 24 66 28 58M62 64C60 52 62 42 68 34M100 70C102 60 106 50 112 42M124 84C130 76 134 68 132 60" stroke="#a894b8" stroke-width="3"/>
+  </g>
+  <!-- 뿌리 밑동 -->
+  <path d="M48 122C48 104 64 96 80 96C96 96 112 104 112 122C104 130 56 130 48 122Z" fill="#6b5a80" stroke="#463a52" stroke-width="3.500" stroke-linejoin="round"/>
+  <path d="M58 112Q64 104 74 102" fill="none" stroke="#a894b8" stroke-width="3" stroke-linecap="round"/>
+  <!-- 묻은 얼룩과 방울 -->
+  <g fill="#5b4a6b">
+    <path d="M70 116C70 110 80 108 84 113C90 114 90 123 83 123C79 128 69 124 70 116Z"/>
+    <circle cx="30" cy="68" r="5"/><circle cx="132" cy="72" r="4.500"/><circle cx="70" cy="52" r="4"/><circle cx="106" cy="56" r="3.500"/>
+  </g>
+  <ellipse cx="98" cy="116" rx="7" ry="4" fill="#8a7468"/>
+  <g fill="#7a6488" stroke="#463a52" stroke-width="2">
+    <circle cx="16" cy="40" r="5"/><circle cx="146" cy="38" r="4"/><circle cx="94" cy="16" r="3.500"/><circle cx="46" cy="24" r="3"/>
+  </g>
+  <circle cx="14.500" cy="38.500" r="1.500" fill="#d4c6e0"/><circle cx="145" cy="37" r="1.200" fill="#d4c6e0"/>
+</svg>

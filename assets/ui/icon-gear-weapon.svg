@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- 정화 붓 (무기): 나무 손잡이, 흰 붓털, 끝에 맺힌 빛. 붓털은 흰색으로 그리고 코드가 능력 색을 입힌다(setTint).
+       setTint는 그림 전체에 곱해지므로 손잡이도 능력 색을 띤 나무색이 된다. 기준점: 가운데 (40, 40). 비스듬히 오른쪽 위로 -->
+  <g transform="translate(40 40) rotate(40) scale(1.2) translate(-40 -40)">
+    <!-- 손잡이 -->
+    <rect x="35" y="38" width="10" height="38" rx="5" fill="#c98a55" stroke="#3d3558" stroke-width="2.200"/>
+    <path d="M38 44V70" stroke="#e8b47e" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="40" cy="72" r="2" fill="#9a6238"/>
+    <!-- 덩굴 고리 -->
+    <rect x="32" y="33" width="16" height="8" rx="3" fill="#7dcc6c" stroke="#3d3558" stroke-width="2.200"/>
+    <!-- 흰 붓털 -->
+    <path d="M32 34C26 26 28 14 40 4C52 14 54 26 48 34Z" fill="#fff" stroke="#3d3558" stroke-width="2.200" stroke-linejoin="round"/>
+    <path d="M36 30Q34 20 40 10M44 30Q46 22 42 14" fill="none" stroke="#dfe3ea" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- 끝에 맺힌 빛 -->
+  <circle cx="70" cy="9" r="7" fill="#fff6c0" opacity=".7"/>
+  <path d="M70 2Q71 8 77 9Q71 10 70 16Q69 10 63 9Q69 8 70 2Z" fill="#fff" stroke="#ffd34d" stroke-width="1.500" stroke-linejoin="round"/>
+  <circle cx="76" cy="22" r="2" fill="#ffd34d"/><circle cx="56" cy="4" r="1.600" fill="#ffd34d"/>
+</svg>

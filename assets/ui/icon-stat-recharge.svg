@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- 능력치 아이콘: 큰 정화 채우기. 큰 정화 버튼 모양 동그라미에 물이 반쯤 차 있고, 옆에 작은 모래시계. 기준점: 가운데 (20, 20) -->
+  <defs>
+    <clipPath id="statRechargeIn"><circle cx="17" cy="18" r="12"/></clipPath>
+  </defs>
+  <circle cx="17" cy="18" r="14" fill="#ffd34d" stroke="#3d3558" stroke-width="2.200"/>
+  <circle cx="17" cy="18" r="12" fill="#fff8d0"/>
+  <g clip-path="url(#statRechargeIn)">
+    <path d="M3 19Q10 16 17 19Q24 22 31 19V32H3Z" fill="#7cc6e8"/>
+    <path d="M3 19Q10 16 17 19Q24 22 31 19" fill="none" stroke="#fff" stroke-width="1.800"/>
+  </g>
+  <circle cx="17" cy="18" r="12" fill="none" stroke="#3d3558" stroke-width="1.600"/>
+  <path d="M9 13A9 9 0 0 1 14 8.500" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- 작은 모래시계 -->
+  <g stroke="#3d3558" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M27 24H37L33 30.500L37 37H27L31 30.500Z" fill="#fff"/>
+    <path d="M29.500 35.500H34.500L32 32Z" fill="#e2b04a" stroke-width="1"/>
+    <rect x="26" y="22.500" width="12" height="3" rx="1.200" fill="#c98a55"/>
+    <rect x="26" y="35.500" width="12" height="3" rx="1.200" fill="#c98a55"/>
+  </g>
+</svg>

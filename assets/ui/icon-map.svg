@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 마을의 지도 버튼: 펼친 숲 지도. 기준점: 가운데 (32, 32) -->
+  <circle cx="32" cy="34" r="27" fill="#2b2233" opacity=".2"/>
+  <circle cx="32" cy="32" r="27" fill="#fff7e0" stroke="#3d3558" stroke-width="3"/>
+  <path d="M10.500 32A21.500 21.500 0 0 1 32 10.500" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M13 20L24 16L40 20L51 16V44L40 48L24 44L13 48Z" fill="#f3e2b8" stroke="#3d3558" stroke-width="2.800" stroke-linejoin="round"/>
+  <path d="M24 16V44M40 20V48" fill="none" stroke="#3d3558" stroke-width="2" opacity=".5"/>
+  <path d="M24 16V44L40 48V20Z" fill="#e6cf98"/>
+  <path d="M13 20L24 16L40 20L51 16V44L40 48L24 44L13 48Z" fill="none" stroke="#3d3558" stroke-width="2.800" stroke-linejoin="round"/>
+  <path d="M17 40Q22 32 29 34Q36 36 38 28" fill="none" stroke="#c98a55" stroke-width="2" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <path d="M15 27L19 21L23 27Z" fill="#7dcc6c" stroke="#2f5a3a" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M28 25L32 19L36 25Z" fill="#56b05c" stroke="#2f5a3a" stroke-width="1.500" stroke-linejoin="round"/>
+  <circle cx="44" cy="25" r="4" fill="#9ad15a" stroke="#2f5a3a" stroke-width="1.500"/>
+  <path d="M38 28C38 24 44 24 44 28C44 31 41 33 41 35C41 33 38 31 38 28Z" transform="translate(4 4)" fill="#f0527a" stroke="#3d3558" stroke-width="1.800" stroke-linejoin="round"/>
+  <circle cx="45" cy="31.500" r="1.200" fill="#fff"/>
+</svg>

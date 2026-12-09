@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- 땅: 새싹. 기준점: 가운데 (12, 12) -->
+  <g stroke="#4a8a3a" stroke-width="1.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 22.500V12" fill="none" stroke-width="2.200"/>
+    <path d="M12 13C5 15 1.500 10 1.500 3.500C8 2 12 6 12 13Z" fill="#7dbb4f"/>
+    <path d="M12 13C19 15 22.500 10 22.500 3.500C16 2 12 6 12 13Z" fill="#9bd65f"/>
+  </g>
+</svg>

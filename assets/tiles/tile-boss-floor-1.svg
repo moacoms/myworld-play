@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 대장 방 바닥 1 (자주): 얼룩에 물들어 탁해진 숲 바닥. 큰 숲 바닥 1과 같은 무늬 자리에 빛만 바랬다.
+       가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#5f6b52"/>
+  <ellipse cx="22" cy="20" rx="12" ry="6" fill="#67735a"/>
+  <ellipse cx="42" cy="46" rx="12" ry="6" fill="#67735a"/>
+  <ellipse cx="46" cy="18" rx="7" ry="4" fill="#58634c"/>
+  <g fill="none" stroke="#4b5642" stroke-width="2" stroke-linecap="round">
+    <path d="M12 44l1.500-5M16 44l-.500-6M20 44l-2-4"/>
+    <path d="M44 24l1.500-5M48 24l-.500-6"/>
+    <path d="M30 56l1-4M33 56l-1-5"/>
+  </g>
+  <!-- 시든 잎과 작은 얼룩 점 -->
+  <path d="M26 32C29 29 34 29 36 31C33 35 29 35 26 32Z" fill="#8a8a55"/>
+  <circle cx="52" cy="34" r="2" fill="#6b5a80" opacity=".7"/>
+</svg>

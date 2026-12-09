@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 꼬마 마쿨라(얼룩진 모습). 딸의 그림 가운데 네모난 얼굴이 바탕. 기준점: 발밑 가운데 (48, 88) -->
+  <defs>
+    <clipPath id="minionDirtyBody"><rect x="22" y="26" width="52" height="52" rx="9"/></clipPath>
+  </defs>
+  <ellipse cx="48" cy="89" rx="22" ry="4" fill="#2b2233" opacity=".2"/>
+  <g stroke="#463a52" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 네모난 발 -->
+    <rect x="31" y="75" width="12" height="12" rx="2.5" fill="#6b5a80"/>
+    <rect x="53" y="75" width="12" height="12" rx="2.5" fill="#6b5a80"/>
+    <!-- 네모난 팔: 왼쪽은 아래로 꺾이고, 오른쪽은 위로 든다 (원작) -->
+    <path d="M24 48H9V68H20V59H24Z" fill="#8d7a9c"/>
+    <path d="M72 46H77V40H74V24H90V40H87V56H72Z" fill="#8d7a9c"/>
+    <!-- 머리 꼭지 -->
+    <path d="M42 28C40 19 45 13 54 12C50 17 53 22 54 28Z" fill="#6b5a80"/>
+    <!-- 네모난 얼굴 -->
+    <rect x="22" y="26" width="52" height="52" rx="9" fill="#8d7a9c"/>
+  </g>
+  <!-- 얼룩 -->
+  <g clip-path="url(#minionDirtyBody)">
+    <path d="M22 62H74V78H22Z" fill="#7a678c"/>
+    <path d="M22 26H74V31C71 31 71 37 67.500 37C64 37 64.500 31 60 31C56 31 56 34 52 34C48 34 48 30 43 30C39 30 39 36 35 36C31 36 31 31 22 32Z" fill="#5b4a6b"/>
+    <ellipse cx="27" cy="66" rx="8" ry="6" fill="#8a7468"/>
+    <ellipse cx="68" cy="70" rx="7" ry="5" fill="#5b4a6b"/>
+    <circle cx="66" cy="50" r="3" fill="#8a7468"/>
+    <circle cx="36" cy="72" r="2" fill="#5b4a6b"/>
+  </g>
+  <rect x="11" y="61" width="6" height="5" rx="1.500" fill="#5b4a6b"/>
+  <rect x="77" y="27" width="7" height="5" rx="1.500" fill="#5b4a6b"/>
+  <!-- 네모난 눈과 심술난 눈썹 -->
+  <g stroke="#463a52" stroke-width="2" stroke-linejoin="round">
+    <rect x="30" y="43" width="13" height="12" rx="2.500" fill="#f6efd6"/>
+    <rect x="53" y="43" width="13" height="12" rx="2.500" fill="#f6efd6"/>
+  </g>
+  <rect x="36" y="48" width="6" height="6" rx="1.200" fill="#3a2f45"/>
+  <rect x="54" y="48" width="6" height="6" rx="1.200" fill="#3a2f45"/>
+  <path d="M27 39L45 46M69 39L51 46" fill="none" stroke="#463a52" stroke-width="4" stroke-linecap="round"/>
+  <!-- 납작한 줄무늬 입 -->
+  <rect x="38" y="61" width="20" height="10" rx="2" fill="#3a2f45"/>
+  <path d="M40 64.500H56M40 68H56" fill="none" stroke="#c9bbd6" stroke-width="1.600" stroke-linecap="round"/>
+  <path d="M37 62l-3 3M59 62l3 3" fill="none" stroke="#463a52" stroke-width="2" stroke-linecap="round"/>
+  <!-- 풍기는 탁한 방울 -->
+  <circle cx="16" cy="32" r="3.500" fill="#7a6488" opacity=".8"/>
+  <circle cx="10" cy="24" r="2" fill="#7a6488" opacity=".6"/>
+  <circle cx="64" cy="14" r="2.500" fill="#7a6488" opacity=".7"/>
+</svg>

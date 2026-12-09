@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- 반짝 가게: 둥근 분홍 지붕, 빛 조각 간판, 병과 두루마리가 보이는 창. 기준점: 아래쪽 가운데 (96, 188).
+       부엉이 주인은 따로 그린다 (shopkeeper-owl, 가게 오른쪽 아래) -->
+  <defs>
+    <path id="shopShard" d="M0-11C3-5 8-1 8 4C8 9 4 12 0 12C-4 12-8 9-8 4C-8-1-3-5 0-11Z"/>
+    <g id="shopFlower"><circle cy="-4" r="3"/><circle cx="3.800" cy="-1.200" r="3"/><circle cx="2.400" cy="3.200" r="3"/><circle cx="-2.400" cy="3.200" r="3"/><circle cx="-3.800" cy="-1.200" r="3"/><circle r="2.200" fill="#ffd34d"/></g>
+    <clipPath id="shopWindowIn"><rect x="40" y="124" width="48" height="40" rx="8"/></clipPath>
+  </defs>
+  <ellipse cx="96" cy="180" rx="82" ry="10" fill="#2b2233" opacity=".2"/>
+  <g stroke="#4a3526" stroke-width="3.500" stroke-linejoin="round">
+    <!-- 벽 -->
+    <rect x="30" y="96" width="132" height="86" rx="10" fill="#fff4dc"/>
+    <!-- 돌 밑단 -->
+    <path d="M30 166H162V172Q162 182 152 182H40Q30 182 30 172Z" fill="#e6dccb"/>
+  </g>
+  <path d="M40 104V158" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <!-- 진열 창: 물약 병과 두루마리 -->
+  <rect x="40" y="124" width="48" height="40" rx="8" fill="#cfeef8" stroke="#4a3526" stroke-width="3"/>
+  <g clip-path="url(#shopWindowIn)">
+    <rect x="40" y="154" width="48" height="10" fill="#c98a55"/>
+    <g stroke="#2f4a3a" stroke-width="2" stroke-linejoin="round">
+      <path d="M50 134V140C45 142 44 146 44 149C44 153 47 155 51 155C55 155 58 153 58 149C58 146 57 142 52 140V134Z" fill="#7dcc6c"/>
+      <path d="M62 138V142C59 143 58 146 58 148C58 152 60 155 64 155C68 155 70 152 70 148C70 146 69 143 66 142V138Z" fill="#94d87c"/>
+    </g>
+    <rect x="47" y="131" width="8" height="4" rx="1.500" fill="#c98a55"/><rect x="60" y="135" width="8" height="4" rx="1.500" fill="#c98a55"/>
+    <g transform="rotate(-15 79 146)">
+      <rect x="70" y="140" width="18" height="12" rx="3" fill="#f2e2c0" stroke="#6a4a30" stroke-width="2"/>
+      <rect x="77" y="140" width="4" height="12" fill="#ff8fb8"/>
+    </g>
+    <path d="M44 128L54 128M44 132L48 132" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="40" y="124" width="48" height="40" rx="8" fill="none" stroke="#4a3526" stroke-width="3"/>
+  <!-- 창 아래 꽃 상자 -->
+  <rect x="36" y="164" width="56" height="10" rx="3" fill="#c98a55" stroke="#4a3526" stroke-width="2.500"/>
+  <use href="#shopFlower" transform="translate(48 162) scale(.9)" fill="#ff9ec4" stroke="#c7527f" stroke-width="1.200"/>
+  <use href="#shopFlower" transform="translate(64 161) scale(.8)" fill="#fff" stroke="#b9a8d6" stroke-width="1.200"/>
+  <use href="#shopFlower" transform="translate(80 162) scale(.9)" fill="#ffe066" stroke="#d4a020" stroke-width="1.200"/>
+  <!-- 문 -->
+  <g stroke="#4a3526" stroke-width="3" stroke-linejoin="round">
+    <path d="M106 182V140C106 126 114 118 126 118C138 118 146 126 146 140V182Z" fill="#9a6238"/>
+    <path d="M106 182V140C106 126 114 118 126 118C138 118 146 126 146 140V182" fill="none" stroke="#ffd34d" stroke-width="6"/>
+    <path d="M102 182V140C102 123 112 114 126 114C140 114 150 123 150 140V182" fill="none" stroke-width="2.500"/>
+    <circle cx="126" cy="138" r="7" fill="#fff1a8" stroke-width="2.500"/>
+  </g>
+  <circle cx="138" cy="158" r="2.500" fill="#ffd34d" stroke="#4a3526" stroke-width="1.500"/>
+  <!-- 둥근 분홍 지붕 -->
+  <path d="M18 104C18 54 52 28 96 28C140 28 174 54 174 104Q174 112 166 112H26Q18 112 18 104Z" fill="#ff9ec4" stroke="#4a3526" stroke-width="3.500" stroke-linejoin="round"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M52 108Q52 60 80 34M96 108V30M140 108Q140 60 112 34" stroke="#ffc2dc" stroke-width="7"/>
+    <path d="M30 86Q36 56 60 42" stroke="#fff" stroke-width="4" opacity=".8"/>
+  </g>
+  <!-- 처마 물결 -->
+  <path d="M18 104Q27 116 36 104Q45 116 54 104Q63 116 72 104Q81 116 90 104Q99 116 108 104Q117 116 126 104Q135 116 144 104Q153 116 162 104Q170 114 174 104" fill="#e56f9a" stroke="#4a3526" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 꼭대기 빛 조각 -->
+  <use href="#shopShard" transform="translate(96 18) scale(1.1)" fill="#fff1a8" stroke="#a86a10" stroke-width="2.200"/>
+  <!-- 빛 조각 간판 -->
+  <circle cx="96" cy="76" r="20" fill="#c98a55" stroke="#4a3526" stroke-width="3"/>
+  <circle cx="96" cy="76" r="15" fill="#fff4dc"/>
+  <use href="#shopShard" transform="translate(96 76)" fill="#ffd34d" stroke="#a86a10" stroke-width="2"/>
+  <path d="M92 74Q92 70 95 68" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M120 60Q121 64 125 65Q121 66 120 70Q119 66 115 65Q119 64 120 60Z" fill="#fff" stroke="#ffd34d" stroke-width="1"/>
+  <path d="M70 54Q71 57 74 58Q71 59 70 62Q69 59 66 58Q69 57 70 54Z" fill="#fff" stroke="#ffd34d" stroke-width="1"/>
+  <!-- 발치의 풀 -->
+  <g fill="#7dcc6c" stroke="#3f8a3c" stroke-width="2" stroke-linejoin="round">
+    <path d="M14 182Q18 170 23 182Q27 173 31 182Z"/><path d="M160 182Q165 170 170 182Q174 174 179 182Z"/>
+  </g>
+</svg>

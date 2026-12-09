@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 가게 버튼: 반짝 가게 문에서 부엉이가 내다본다. button-pet과 같은 빛나는 틀. 가운데 (64, 64) -->
+  <defs>
+    <radialGradient id="shopButtonGlow" cx=".5" cy=".5" r=".5">
+      <stop offset=".78" stop-color="#fff3a8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff3a8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="shopButtonInner"><circle cx="64" cy="64" r="42.500"/></clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="64" fill="url(#shopButtonGlow)"/>
+  <circle cx="64" cy="64" r="56" fill="#ffd34d" stroke="#3d3558" stroke-width="3"/>
+  <path d="M15 64A49 49 0 0 1 64 15" fill="none" stroke="#fff8d0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M113 64A49 49 0 0 1 64 113" fill="none" stroke="#f5b52e" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#ff9ec4" stroke="#3d3558" stroke-width="2">
+    <circle cx="64" cy="14" r="4.500"/><circle cx="114" cy="64" r="4.500"/><circle cx="64" cy="114" r="4.500"/><circle cx="14" cy="64" r="4.500"/>
+  </g>
+  <circle cx="64" cy="64" r="44" fill="#fff4dc"/>
+  <g clip-path="url(#shopButtonInner)">
+    <!-- 분홍 지붕 끝 -->
+    <path d="M10 34Q64 4 118 34V40H10Z" fill="#ff9ec4"/>
+    <path d="M10 40Q17 48 24 40Q31 48 38 40Q45 48 52 40Q59 48 66 40Q73 48 80 40Q87 48 94 40Q101 48 108 40Q115 48 120 40" fill="#e56f9a" stroke="#4a3526" stroke-width="2.500" stroke-linejoin="round"/>
+    <!-- 문 -->
+    <g stroke="#4a3526" stroke-linejoin="round">
+      <path d="M38 112V76C38 60 49 52 64 52C79 52 90 60 90 76V112Z" fill="#5a3a26" stroke-width="3"/>
+      <path d="M41.500 112V76C41.500 63 51 55.500 64 55.500C77 55.500 86.500 63 86.500 76V112" fill="none" stroke="#ffd34d" stroke-width="5"/>
+    </g>
+    <!-- 내다보는 부엉이 -->
+    <g stroke="#4a3526" stroke-width="2.500" stroke-linejoin="round">
+      <path d="M48 68L45 58L55 64Z" fill="#b98a55"/>
+      <path d="M80 68L83 58L73 64Z" fill="#b98a55"/>
+      <ellipse cx="64" cy="92" rx="22" ry="26" fill="#c98a55"/>
+      <circle cx="55" cy="82" r="9" fill="#f3d9a8"/><circle cx="73" cy="82" r="9" fill="#f3d9a8"/>
+      <circle cx="55" cy="82" r="6" fill="#fff" stroke-width="1.800"/><circle cx="73" cy="82" r="6" fill="#fff" stroke-width="1.800"/>
+      <path d="M61 88H67L64 93Z" fill="#ffb84d" stroke-width="1.800"/>
+      <!-- 문틀을 잡은 날개 끝 -->
+      <ellipse cx="43" cy="98" rx="5" ry="7" fill="#9a6238" stroke-width="2"/>
+      <ellipse cx="85" cy="98" rx="5" ry="7" fill="#9a6238" stroke-width="2"/>
+    </g>
+    <circle cx="56" cy="83" r="3.500" fill="#3a2a1e"/><circle cx="72" cy="83" r="3.500" fill="#3a2a1e"/>
+    <circle cx="57.300" cy="81.500" r="1.300" fill="#fff"/><circle cx="73.300" cy="81.500" r="1.300" fill="#fff"/>
+    <!-- 빛 조각 간판 -->
+    <path d="M64 20C66 24 70 27 70 31C70 34 67 36 64 36C61 36 58 34 58 31C58 27 62 24 64 20Z" fill="#fff1a8" stroke="#a86a10" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#3d3558" stroke-width="3"/>
+</svg>

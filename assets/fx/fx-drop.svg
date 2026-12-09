@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- 물: 물방울. 기준점: 가운데 (12, 12) -->
+  <path d="M12 2C12 2 4.500 10.500 4.500 15A7.500 7.500 0 0 0 19.500 15C19.500 10.500 12 2 12 2Z" fill="#a8e0ff" stroke="#4f9fe8" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M8 15C8 13 9.200 11 10.500 9.500" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 왕관: 대장을 씻긴 표시 (지도, 상 카드, 상태 창, 마을, +3 칩). 끝이 둥근 세 봉우리와 꽃 보석. 기준점: 가운데 (24, 24) -->
+  <path d="M6 36L4 16Q4 12 8 14L15 20L21 9Q24 5 27 9L33 20L40 14Q44 12 44 16L42 36Z" fill="#ffd34d" stroke="#3d3558" stroke-width="2.500" stroke-linejoin="round"/>
+  <rect x="5" y="34" width="38" height="8" rx="3" fill="#f5b52e" stroke="#3d3558" stroke-width="2.500"/>
+  <!-- 봉우리 끝 구슬 -->
+  <g stroke="#3d3558" stroke-width="2">
+    <circle cx="5" cy="13" r="3" fill="#fff6c0"/><circle cx="24" cy="6" r="3.500" fill="#fff6c0"/><circle cx="43" cy="13" r="3" fill="#fff6c0"/>
+  </g>
+  <!-- 꽃 보석 -->
+  <g fill="#ff9ec4" stroke="#c7527f" stroke-width="1.200">
+    <circle cx="24" cy="22.500" r="3"/><circle cx="27.500" cy="26" r="3"/><circle cx="24" cy="29.500" r="3"/><circle cx="20.500" cy="26" r="3"/>
+  </g>
+  <circle cx="24" cy="26" r="2" fill="#fff"/>
+  <circle cx="13" cy="38" r="2" fill="#7cc6e8"/><circle cx="35" cy="38" r="2" fill="#8fd46a"/>
+  <path d="M9 30L8 19" fill="none" stroke="#fff6c0" stroke-width="2" stroke-linecap="round"/>
+</svg>

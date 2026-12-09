@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- 잎 막대의 잎(찬 모습). 기준점: 가운데 (12, 12) -->
+  <path d="M4 21C2.500 12 8 4 21 3C21.500 15 14 21.500 4 21Z" fill="#7dcc6c" stroke="#2f5a3a" stroke-width="1.800" stroke-linejoin="round"/>
+  <path d="M5.500 19.500L17 7.500" fill="none" stroke="#2f5a3a" stroke-width="1.400" stroke-linecap="round"/>
+  <path d="M7 13C8 9.500 11 6.500 15 5.500" fill="none" stroke="#d4f5b0" stroke-width="1.800" stroke-linecap="round"/>
+</svg>

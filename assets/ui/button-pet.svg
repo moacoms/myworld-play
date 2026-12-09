@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 펫 버튼: 친구 쉼터 문에서 펫이 내다본다. button-build-ready와 같은 틀. 가운데 (64, 64) -->
+  <defs>
+    <radialGradient id="petButtonGlow" cx=".5" cy=".5" r=".5">
+      <stop offset=".78" stop-color="#fff3a8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff3a8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="petButtonInner"><circle cx="64" cy="64" r="42.500"/></clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="64" fill="url(#petButtonGlow)"/>
+  <circle cx="64" cy="64" r="56" fill="#ffd34d" stroke="#3d3558" stroke-width="3"/>
+  <path d="M15 64A49 49 0 0 1 64 15" fill="none" stroke="#fff8d0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M113 64A49 49 0 0 1 64 113" fill="none" stroke="#f5b52e" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#7dcc6c" stroke="#3d3558" stroke-width="2">
+    <circle cx="64" cy="14" r="4.500"/><circle cx="114" cy="64" r="4.500"/><circle cx="64" cy="114" r="4.500"/><circle cx="14" cy="64" r="4.500"/>
+  </g>
+  <circle cx="64" cy="64" r="44" fill="#c98a55"/>
+  <g clip-path="url(#petButtonInner)">
+    <!-- 엮은 가지 벽 -->
+    <path d="M18 92Q64 82 110 92M18 64Q64 52 110 64M26 40Q64 28 102 40" fill="none" stroke="#9a6238" stroke-width="3" stroke-linecap="round"/>
+    <path d="M28 80L34 70M96 80L102 70M30 54L36 46M92 54L98 46" fill="none" stroke="#e8b47e" stroke-width="3" stroke-linecap="round"/>
+    <!-- 문 -->
+    <g stroke="#4a3526" stroke-linejoin="round">
+      <path d="M38 112V70C38 52 49 43 64 43C79 43 90 52 90 70V112Z" fill="#5a3a26" stroke-width="3"/>
+      <path d="M41.500 112V70C41.500 55 51 46.500 64 46.500C77 46.500 86.500 55 86.500 70V112" fill="none" stroke="#f3d9a8" stroke-width="5"/>
+    </g>
+    <g transform="translate(0 -6)">
+      <!-- 내다보는 도토리콩 -->
+      <g stroke="#5a3a26" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M55 72C45 70 38 62 38 54C47 54 55 60 58 68Z" fill="#7dbb4f"/>
+        <path d="M73 72C83 70 90 62 90 54C81 54 73 60 70 68Z" fill="#9bd65f"/>
+        <ellipse cx="64" cy="92" rx="21" ry="19" fill="#ffb45e"/>
+        <path d="M45 83C44 73 53 67 64 67C75 67 84 73 83 83C76 78 52 78 45 83Z" fill="#9a6238"/>
+        <path d="M64 67V62" fill="none" stroke-width="3"/>
+        <path d="M53 74q3 2.500 6 0M63 72q3 2.500 6 0" fill="none" stroke="#c98a55" stroke-width="1.500"/>
+        <!-- 문틀을 잡은 앞발 -->
+        <ellipse cx="44" cy="100" rx="5" ry="4" fill="#ffb45e" stroke-width="2"/>
+        <ellipse cx="84" cy="100" rx="5" ry="4" fill="#ffb45e" stroke-width="2"/>
+      </g>
+      <ellipse cx="50" cy="95" rx="3" ry="2" fill="#ff8f8f" opacity=".6"/>
+      <ellipse cx="78" cy="95" rx="3" ry="2" fill="#ff8f8f" opacity=".6"/>
+      <ellipse cx="56.500" cy="90" rx="3" ry="3.800" fill="#3a2a1e"/>
+      <ellipse cx="71.500" cy="90" rx="3" ry="3.800" fill="#3a2a1e"/>
+      <circle cx="57.600" cy="88.500" r="1.200" fill="#fff"/><circle cx="72.600" cy="88.500" r="1.200" fill="#fff"/>
+      <path d="M60.500 96q1.750 2.200 3.500 0q1.750 2.200 3.500 0" fill="none" stroke="#5a3a26" stroke-width="1.500" stroke-linecap="round"/>
+    </g>
+  </g>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#3d3558" stroke-width="3"/>
+</svg>

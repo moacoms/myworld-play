@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- 스테이지 동그라미(잠김): 빛을 잃고 얼룩 덩굴에 감겼다. 숫자는 코드가 가운데 (80, 80)에 올린다 -->
+  <defs>
+    <g id="nodeLockedRing"><circle cx="80" cy="20" r="13" transform="rotate(0 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(30 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(60 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(90 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(120 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(150 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(180 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(210 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(240 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(270 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(300 80 80)"/><circle cx="80" cy="20" r="13" transform="rotate(330 80 80)"/><circle cx="80" cy="80" r="60"/></g>
+    <path id="nodeLockedLeaf" d="M0 0C3-5 9-6 13-3C10 2 4 3 0 0Z"/>
+  </defs>
+  <ellipse cx="80" cy="84" rx="70" ry="70" fill="#2b2233" opacity=".18"/>
+  <use href="#nodeLockedRing" fill="#4f7a62" stroke="#2f4a3a" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#nodeLockedRing" fill="#4f7a62"/>
+  <circle cx="80" cy="80" r="48" fill="#9fb5a6" stroke="#2f4a3a" stroke-width="3.500"/>
+  <path d="M40 80A40 40 0 0 1 80 40" fill="none" stroke="#b9cbbd" stroke-width="4" stroke-linecap="round"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 58C40 30 84 26 118 40C140 50 150 70 146 92M22 116C44 140 92 146 126 126C140 118 148 106 150 96" stroke="#2f4a3a" stroke-width="10"/>
+    <path d="M14 58C40 30 84 26 118 40C140 50 150 70 146 92M22 116C44 140 92 146 126 126C140 118 148 106 150 96" stroke="#6f9468" stroke-width="5"/>
+  </g>
+  <g fill="#86a878" stroke="#2f4a3a" stroke-width="1.800" stroke-linejoin="round">
+    <use href="#nodeLockedLeaf" transform="translate(40 40) rotate(-140) scale(1.300)"/><use href="#nodeLockedLeaf" transform="translate(84 31) rotate(40) scale(1.300)"/>
+    <use href="#nodeLockedLeaf" transform="translate(134 56) rotate(-30) scale(1.300)"/><use href="#nodeLockedLeaf" transform="translate(52 132) rotate(150) scale(1.300)"/>
+    <use href="#nodeLockedLeaf" transform="translate(108 134) rotate(30) scale(1.300)"/>
+  </g>
+  <g fill="#7a6488" stroke="#463a52" stroke-width="2">
+    <path d="M112 34C112 27 122 25 125 30C132 31 131 41 124 41C120 46 111 42 112 34Z"/><circle cx="30" cy="124" r="5"/><circle cx="146" cy="100" r="4"/>
+  </g>
+</svg>

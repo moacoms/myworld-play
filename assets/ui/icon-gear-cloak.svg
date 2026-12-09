@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- 지킴 망토: 앞에서 본 짧은 망토. 목의 별 단추에서 두 자락이 갈라져 안감이 보이고, 끝은 물결 모양으로 바람에 날린다.
+       기준점: 가운데 (40, 40) -->
+  <!-- 바깥 자락 -->
+  <path d="M30 14Q16 18 12 30Q6 48 4 66Q10 72 16 66Q22 74 28 66L36 20Z" fill="#b98ad8" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M50 14Q64 18 68 30Q74 46 78 60Q72 68 66 62Q60 70 54 62L44 20Z" fill="#b98ad8" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 갈라진 틈의 안감 -->
+  <path d="M36 20L28 66Q34 72 40 66Q46 70 54 62L44 20Z" fill="#ffd8ea" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 30V60" stroke="#f5b8d4" stroke-width="3" stroke-linecap="round"/>
+  <!-- 주름과 빛 -->
+  <path d="M22 26Q14 42 12 58" fill="none" stroke="#e2c8f5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 28Q66 42 70 56" fill="none" stroke="#9a6ac0" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 깃과 별 단추 -->
+  <path d="M24 16Q40 26 56 16Q56 8 50 8H30Q24 8 24 16Z" fill="#9a6ac0" stroke="#3d3558" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M40 9L42.600 14.300L48.400 15L44.200 19L45.200 24.700L40 22L34.800 24.700L35.800 19L31.600 15L37.400 14.300Z" fill="#ffd34d" stroke="#3d3558" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 바람 줄 -->
+  <path d="M68 12Q74 12 76 16M64 4Q72 2 78 6" fill="none" stroke="#c3b0f5" stroke-width="2.500" stroke-linecap="round"/>
+</svg>

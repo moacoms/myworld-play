@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 가장자리(구름 바다) 2: 떠 있는 작은 땅 조각. 가끔 섞어 쓴다. 네 방향 모두 tile-edge-cloud와 이어진다 -->
+  <rect width="64" height="64" fill="#cfdcff"/>
+  <g fill="#dde6ff">
+    <ellipse cx="0" cy="14" rx="14" ry="7"/>
+    <ellipse cx="64" cy="14" rx="14" ry="7"/>
+    <ellipse cx="34" cy="0" rx="12" ry="6"/>
+    <ellipse cx="34" cy="64" rx="12" ry="6"/>
+  </g>
+  <g fill="#f4f7ff">
+    <ellipse cx="20" cy="50" rx="10" ry="4"/>
+    <circle cx="18" cy="47" r="4.500"/>
+  </g>
+  <!-- 떠 있는 작은 땅 조각 -->
+  <path d="M20 30L26 42L34 46L42 40L46 30Z" fill="#a892b8"/>
+  <path d="M26 42L34 46L42 40L34 38Z" fill="#8f7aa0"/>
+  <path d="M18 30Q33 22 48 30Q33 36 18 30Z" fill="#86d16c"/>
+  <path d="M30 28l1-4M33 28l-.500-5" fill="none" stroke="#63b956" stroke-width="1.800" stroke-linecap="round"/>
+</svg>

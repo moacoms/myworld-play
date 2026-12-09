@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 풀밭 1: 기본. 가장자리 6px 안쪽에만 무늬를 둬서 어느 풀밭 타일과도 이어진다 -->
+  <rect width="64" height="64" fill="#86d16c"/>
+  <ellipse cx="20" cy="22" rx="11" ry="6" fill="#8ed774"/>
+  <ellipse cx="44" cy="46" rx="12" ry="6" fill="#8ed774"/>
+  <g fill="none" stroke="#63b956" stroke-width="2" stroke-linecap="round">
+    <path d="M14 42l1.500-5M18 42l-.500-6M22 42l-2-4"/>
+    <path d="M42 22l1.500-5M46 22l-.500-6M50 22l-2-4"/>
+    <path d="M34 54l1-4M37 54l-1-5"/>
+  </g>
+</svg>

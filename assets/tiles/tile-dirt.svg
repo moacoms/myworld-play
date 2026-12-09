@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 흙길: 가장자리 6px 안쪽에만 무늬를 둬서 흙길끼리 이어진다 -->
+  <rect width="64" height="64" fill="#e3bd82"/>
+  <ellipse cx="22" cy="20" rx="12" ry="6" fill="#edcb95"/>
+  <ellipse cx="42" cy="44" rx="13" ry="6" fill="#edcb95"/>
+  <g fill="#c99f66">
+    <ellipse cx="46" cy="18" rx="4" ry="2.500"/>
+    <ellipse cx="16" cy="42" rx="3.500" ry="2.200"/>
+    <ellipse cx="34" cy="32" rx="2.500" ry="1.600"/>
+    <circle cx="52" cy="54" r="1.500"/>
+    <circle cx="12" cy="12" r="1.500"/>
+    <circle cx="28" cy="54" r="1.200"/>
+  </g>
+  <ellipse cx="45" cy="17.200" rx="2" ry="1" fill="#dbb47c"/>
+</svg>

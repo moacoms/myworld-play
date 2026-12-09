@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- 능력치 아이콘: 닦기 (물방울과 솔). 기준점: 가운데 (20, 20) -->
+  <g stroke="#3d3558" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 솔 -->
+    <g transform="rotate(-30 18 26)">
+      <rect x="7" y="16" width="22" height="9" rx="4" fill="#c98a55"/>
+      <path d="M10 25V31M14 25V32M18 25V32M22 25V32M26 25V31" fill="none" stroke="#ffe9b8" stroke-width="3"/>
+      <path d="M10 25V31M14 25V32M18 25V32M22 25V32M26 25V31" fill="none" stroke-width="1" opacity=".5"/>
+      <path d="M11 19.500H25" fill="none" stroke="#e0a870" stroke-width="2"/>
+    </g>
+    <!-- 물방울 -->
+    <path d="M29 3C29 3 22.500 10.500 22.500 14.500A6.500 6.500 0 0 0 35.500 14.500C35.500 10.500 29 3 29 3Z" fill="#8fe0f2"/>
+  </g>
+  <path d="M26 14.500C26 12.800 27 11 28 9.800" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="35" cy="26" r="2" fill="#8fe0f2" stroke="#3d3558" stroke-width="1.400"/>
+</svg>

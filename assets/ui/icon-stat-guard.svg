@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- 능력치 아이콘: 지켜 주기. 망토가 반짝임을 감싸 안았다. 기준점: 가운데 (20, 20) -->
+  <!-- 감싼 망토 -->
+  <path d="M20 4Q8 10 6 26Q6 34 14 36Q18 30 20 30Q22 30 26 36Q34 34 34 26Q32 10 20 4Z" fill="#b98ad8" stroke="#3d3558" stroke-width="2.200" stroke-linejoin="round"/>
+  <path d="M11 26Q11 16 17 10" fill="none" stroke="#e2c8f5" stroke-width="2.200" stroke-linecap="round"/>
+  <!-- 안에 든 반짝임 -->
+  <circle cx="20" cy="20" r="7" fill="#fff6c0" opacity=".8"/>
+  <path d="M20 12Q20.800 19.200 28 20Q20.800 20.800 20 28Q19.200 20.800 12 20Q19.200 19.200 20 12Z" fill="#ffd34d" stroke="#3d3558" stroke-width="1.500" stroke-linejoin="round"/>
+  <circle cx="19" cy="19" r="1.200" fill="#fff"/>
+</svg>

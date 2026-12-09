@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 땅의 얼룩(큰 것). 기준점: 가운데 (64, 64). 바탕 투명 -->
+  <g stroke="#463a52" stroke-width="3" stroke-linejoin="round">
+    <path d="M22 58C14 40 30 22 48 28C58 12 86 14 92 32C110 30 122 50 110 66C120 82 106 102 88 96C82 114 54 116 46 100C26 108 8 90 18 74C14 68 16 62 22 58Z" fill="#7a6488"/>
+    <circle cx="112" cy="104" r="6" fill="#7a6488" stroke-width="2.5"/>
+    <circle cx="18" cy="26" r="5" fill="#7a6488" stroke-width="2.5"/>
+    <circle cx="104" cy="20" r="3.500" fill="#7a6488" stroke-width="2"/>
+    <circle cx="20" cy="108" r="3.500" fill="#7a6488" stroke-width="2"/>
+  </g>
+  <!-- 탁한 속 무늬 -->
+  <path d="M34 62C28 48 40 36 52 40C60 28 80 30 84 42C98 42 104 56 96 66C102 78 92 90 80 86C74 98 56 98 50 88C36 92 26 80 32 70C30 68 32 64 34 62Z" fill="#5f4d70"/>
+  <ellipse cx="50" cy="80" rx="15" ry="8" fill="#8a7468"/>
+  <ellipse cx="84" cy="50" rx="11" ry="6" fill="#8a7468"/>
+  <ellipse cx="42" cy="50" rx="6" ry="3.500" fill="#8a7468"/>
+  <path d="M58 58C62 52 72 54 72 62C72 70 60 70 58 64Z" fill="#4f3f5e"/>
+  <!-- 번들거림과 방울 -->
+  <g fill="none" stroke="#a894b8" stroke-linecap="round">
+    <path d="M26 54Q30 36 46 34" stroke-width="3.500"/>
+    <path d="M60 22Q72 18 82 26" stroke-width="3"/>
+    <circle cx="78" cy="72" r="6" fill="#7a6488" stroke-width="2"/>
+    <circle cx="38" cy="68" r="4" fill="#7a6488" stroke-width="2"/>
+  </g>
+  <circle cx="92" cy="80" r="3" fill="#a894b8"/>
+  <circle cx="66" cy="44" r="2.500" fill="#a894b8"/>
+  <circle cx="76" cy="70" r="1.500" fill="#d4c6e0"/>
+</svg>

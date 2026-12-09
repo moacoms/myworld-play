@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- 손 장갑: 둥근 벙어리장갑, 손등에 동그라미(정화 고리) 무늬. 기준점: 가운데 (40, 40) -->
+  <!-- 손목 단 -->
+  <rect x="20" y="58" width="36" height="16" rx="5" fill="#ffd0a0" stroke="#3d3558" stroke-width="3"/>
+  <path d="M26 62V70M33 62V70M40 62V70M47 62V70" stroke="#f2a65a" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 장갑 몸과 엄지 -->
+  <path d="M58 40Q70 34 72 42Q72 50 58 56Z" fill="#f2a65a" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 60V26Q20 8 38 8Q58 8 58 26V60Z" fill="#f2a65a" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M28 14Q24 20 24 30" fill="none" stroke="#ffd0a0" stroke-width="4" stroke-linecap="round"/>
+  <!-- 손등의 고리 무늬 -->
+  <circle cx="39" cy="36" r="11" fill="none" stroke="#fff" stroke-width="5"/>
+  <circle cx="39" cy="36" r="11" fill="none" stroke="#4a9e4a" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="39" cy="36" r="3" fill="#fff"/>
+</svg>

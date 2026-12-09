@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 기운 칸(빈 모습): energy-full과 같은 방울 모양의 빈 틀. 기준점: 가운데 (24, 24) -->
+  <path d="M24 5C24 5 10 21 10 30A14 14 0 0 0 38 30C38 21 24 5 24 5Z" fill="#3d3558" fill-opacity=".4" stroke="#3d3558" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M24 10.500C21 14.500 13.500 24.500 13.500 30A10.500 10.500 0 0 0 34.500 30C34.500 24.500 27 14.500 24 10.500Z" fill="none" stroke="#fff" stroke-width="1.500" stroke-dasharray="3 4" stroke-linecap="round" opacity=".7"/>
+</svg>

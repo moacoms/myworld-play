@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 소리 끄기: 스피커와 X. 기준점: 가운데 (32, 32) -->
+  <circle cx="32" cy="34" r="27" fill="#2b2233" opacity=".2"/>
+  <circle cx="32" cy="32" r="27" fill="#fff7e0" stroke="#3d3558" stroke-width="3"/>
+  <path d="M10.500 32A21.500 21.500 0 0 1 32 10.500" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M14 26H21L30 18.500C31.300 17.400 33 18.300 33 20V44C33 45.700 31.300 46.600 30 45.500L21 38H14C12.900 38 12 37.100 12 36V28C12 26.900 12.900 26 14 26Z" fill="#ffd34d" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M16 30V34" fill="none" stroke="#fff6c0" stroke-width="2.500" stroke-linecap="round"/>
+  <path d="M38 27L48 37M48 27L38 37" fill="none" stroke="#e8402a" stroke-width="3.500" stroke-linecap="round"/>
+</svg>

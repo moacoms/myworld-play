@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- 숲 지도 배경: 위에서 본 큰 숲. 동그라미 자리 (300,380) (600,380) (900,380), 봉인석 (1110,300), 얼룩터 자리 (1110,520)는 비워 둠 -->
+  <defs>
+    <g id="mapBgTree">
+      <circle cx="3" cy="5" r="30" fill="#245c44"/>
+      <circle r="30" fill="#3a8a58"/>
+      <circle cx="-6" cy="-6" r="20" fill="#469a62"/>
+      <circle cx="-10" cy="-12" r="10" fill="#57ab6e"/>
+      <circle cx="14" cy="12" r="4" fill="#2f7a4f"/><circle cx="-18" cy="12" r="3" fill="#2f7a4f"/>
+    </g>
+    <pattern id="mapBgForest" width="128" height="128" patternUnits="userSpaceOnUse">
+      <rect width="128" height="128" fill="#2a6648"/>
+      <use href="#mapBgTree" transform="translate(34 34)"/><use href="#mapBgTree" transform="translate(94 92) scale(.950)"/>
+      <use href="#mapBgTree" transform="translate(92 30) scale(.800)"/><use href="#mapBgTree" transform="translate(34 94) scale(.800)"/>
+      <use href="#mapBgTree" transform="translate(64 64) scale(.700)"/>
+      <use href="#mapBgTree" transform="translate(0 66) scale(.750)"/><use href="#mapBgTree" transform="translate(128 66) scale(.750)"/>
+      <use href="#mapBgTree" transform="translate(64 0) scale(.750)"/><use href="#mapBgTree" transform="translate(64 128) scale(.750)"/>
+      <use href="#mapBgTree" transform="scale(.600)"/><use href="#mapBgTree" transform="translate(128 0) scale(.600)"/>
+      <use href="#mapBgTree" transform="translate(0 128) scale(.600)"/><use href="#mapBgTree" transform="translate(128 128) scale(.600)"/>
+    </pattern>
+    <radialGradient id="mapBgShade" cx=".5" cy=".5" r=".75">
+      <stop offset=".55" stop-color="#16382e" stop-opacity="0"/><stop offset="1" stop-color="#16382e" stop-opacity=".55"/>
+    </radialGradient>
+    <path id="mapBgRoad" d="M-40 404C80 420 190 350 300 380C420 412 480 330 600 380C720 430 800 340 900 380C1000 416 1040 330 1110 300"/>
+    <g id="mapBgFlower"><circle cy="-5" r="4"/><circle cx="4.800" cy="-1.500" r="4"/><circle cx="3" cy="4" r="4"/><circle cx="-3" cy="4" r="4"/><circle cx="-4.800" cy="-1.500" r="4"/><circle r="3" fill="#ffd34d"/></g>
+  </defs>
+  <rect width="1280" height="720" fill="url(#mapBgForest)"/>
+  <!-- 숲 사이 풀밭 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#mapBgRoad" stroke="#245c44" stroke-width="236"/>
+    <circle cx="1110" cy="300" r="158" fill="#245c44"/>
+    <use href="#mapBgRoad" stroke="#5aa860" stroke-width="220"/>
+    <use href="#mapBgRoad" stroke="#63b268" stroke-width="150"/>
+  </g>
+  <circle cx="1110" cy="300" r="150" fill="#5aa860"/>
+  <circle cx="1110" cy="300" r="118" fill="#6fc070"/>
+  <g fill="#6fc070"><circle cx="300" cy="380" r="104"/><circle cx="600" cy="380" r="104"/><circle cx="900" cy="380" r="104"/></g>
+  <!-- 얼룩터 자리(빈 채로 둠): 어둑한 작은 빈터와 끊긴 길 -->
+  <path d="M1110 420V470" fill="none" stroke="#3a7a55" stroke-width="16" stroke-linecap="round" stroke-dasharray="2 26"/>
+  <circle cx="1110" cy="520" r="62" fill="#3a7a55" stroke="#245c44" stroke-width="6"/>
+  <!-- 길 -->
+  <g fill="none" stroke-linecap="round">
+    <use href="#mapBgRoad" stroke="#8a6a44" stroke-width="40"/>
+    <use href="#mapBgRoad" stroke="#c9a274" stroke-width="30"/>
+    <use href="#mapBgRoad" stroke="#d9b888" stroke-width="10" stroke-dasharray="26 34"/>
+  </g>
+  <!-- 연못 -->
+  <ellipse cx="452" cy="556" rx="92" ry="50" fill="#5aa860" stroke="#245c44" stroke-width="8"/>
+  <ellipse cx="452" cy="556" rx="64" ry="32" fill="#8fe0f2" stroke="#3d6a78" stroke-width="5"/>
+  <path d="M410 550Q420 534 446 532M470 574Q490 572 500 562" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+  <!-- 숲 문(왼쪽) -->
+  <g stroke="#4a3526" stroke-width="5" stroke-linejoin="round">
+    <path d="M22 440V372C22 340 44 326 66 326C88 326 110 340 110 372V440H86V374C86 358 78 350 66 350C54 350 46 358 46 374V440Z" fill="#a86c3e"/>
+  </g>
+  <path d="M46 440V374C46 358 54 350 66 350C78 350 86 358 86 374V440Z" fill="#fff3a8"/>
+  <g fill="#56b05c" stroke="#2f5a3a" stroke-width="5"><circle cx="30" cy="336" r="18"/><circle cx="102" cy="336" r="18"/><circle cx="66" cy="316" r="22"/></g>
+  <circle cx="60" cy="308" r="9" fill="#7dcc6c"/>
+  <!-- 풀밭 가장자리의 나무 -->
+  <use href="#mapBgTree" transform="translate(196 262) scale(.700)"/><use href="#mapBgTree" transform="translate(430 268) scale(.600)"/>
+  <use href="#mapBgTree" transform="translate(716 270) scale(.650)"/><use href="#mapBgTree" transform="translate(770 486) scale(.700)"/>
+  <use href="#mapBgTree" transform="translate(168 490) scale(.600)"/><use href="#mapBgTree" transform="translate(986 250) scale(.550)"/>
+  <use href="#mapBgTree" transform="translate(1010 470) scale(.600)"/><use href="#mapBgTree" transform="translate(1244 300) scale(.650)"/>
+  <!-- 꽃, 버섯, 풀 -->
+  <g stroke="#c7527f" stroke-width="1.500">
+    <use href="#mapBgFlower" transform="translate(182 330)" fill="#ff9ec4"/><use href="#mapBgFlower" transform="translate(452 440)" fill="#fff"/>
+    <use href="#mapBgFlower" transform="translate(720 330)" fill="#ffc2dc"/><use href="#mapBgFlower" transform="translate(1016 384)" fill="#fff"/>
+    <use href="#mapBgFlower" transform="translate(370 524) scale(.800)" fill="#ff9ec4"/><use href="#mapBgFlower" transform="translate(1196 232) scale(.900)" fill="#ff9ec4"/>
+    <use href="#mapBgFlower" transform="translate(1028 222) scale(.800)" fill="#fff"/><use href="#mapBgFlower" transform="translate(760 440) scale(.800)" fill="#fff"/>
+  </g>
+  <g stroke="#4a3526" stroke-width="3" stroke-linejoin="round">
+    <rect x="536" y="470" width="8" height="14" rx="3" fill="#fff0cc"/><path d="M526 472C526 456 554 456 554 472Z" fill="#e8754a"/>
+    <rect x="150" y="436" width="7" height="12" rx="3" fill="#fff0cc"/><path d="M142 438C142 425 165 425 165 438Z" fill="#e8754a"/>
+  </g>
+  <g fill="none" stroke="#3f8a50" stroke-width="4" stroke-linecap="round">
+    <path d="M236 452l3-10M246 452l-1-12M256 452l-4-8M660 300l3-10M670 300l-1-12M846 460l3-10M856 460l-1-12M1180 372l3-10M1190 372l-1-12M398 300l3-10M408 300l-1-12"/>
+  </g>
+  <rect width="1280" height="720" fill="url(#mapBgShade)"/>
+</svg>

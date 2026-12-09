@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- "함께 가기" 버튼 그림: 능력자의 손과 펫의 앞발이 손을 잡았다. 기준점: 가운데 (32, 32) -->
+  <defs>
+    <clipPath id="togetherInner"><circle cx="32" cy="32" r="25.500"/></clipPath>
+  </defs>
+  <circle cx="32" cy="34" r="27" fill="#2b2233" opacity=".2"/>
+  <circle cx="32" cy="32" r="27" fill="#fff7e0" stroke="#3d3558" stroke-width="3"/>
+  <path d="M10.500 32A21.500 21.500 0 0 1 32 10.500" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <g clip-path="url(#togetherInner)" stroke="#3d3558" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 펫의 팔과 앞발 (오른쪽에서) -->
+    <path d="M52 50L38 39" fill="none" stroke-width="10"/>
+    <path d="M52 50L38 39" fill="none" stroke="#ffb45e" stroke-width="6"/>
+    <circle cx="36" cy="37" r="7" fill="#ffb45e"/>
+    <!-- 능력자의 팔과 손 (왼쪽에서), 앞발을 감싼다 -->
+    <path d="M12 50L25 40" fill="none" stroke-width="10"/>
+    <path d="M12 50L25 40" fill="none" stroke="#ffe0c8" stroke-width="6"/>
+    <path d="M23 34C26 31 31 31 33 33.500C35 36 34 40 31 42C28 44 23 43 21.500 40C20.500 38 21 36 23 34Z" fill="#ffe0c8"/>
+    <path d="M30 34.500Q32.500 37 30.500 40" fill="none" stroke-width="1.600"/>
+  </g>
+  <circle cx="40.500" cy="40.500" r="1.400" fill="#e8954a"/>
+  <!-- 하트 -->
+  <path d="M32 26C27.500 22.800 24.500 20.300 24.500 17.300C24.500 15.300 26 13.800 27.800 13.800C29.600 13.800 31.100 14.900 32 16.400C32.900 14.900 34.400 13.800 36.200 13.800C38 13.800 39.500 15.300 39.500 17.300C39.500 20.300 36.500 22.800 32 26Z" fill="#ff6b96" stroke="#3d3558" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M27 17.500C27 16.500 27.700 16 28.500 16" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="27" fill="none" stroke="#3d3558" stroke-width="3"/>
+</svg>

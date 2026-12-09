@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 특성: 재료 덤 (버섯토끼). 잎 주머니에서 열매가 하나 더 톡 튀어나온다. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="21" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="21" fill="#ffe6ee" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M8 22A16 16 0 0 1 20 8.500" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".7"/>
+  <g stroke="#3d3558" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M11 30C11 24 17 22 23 24C29 26 32 32 29 38C25 44 14 43 11 37Z" fill="#7dbb4f"/>
+    <path d="M14 37Q20 33 26 27" fill="none" stroke="#b5e08a" stroke-width="1.600"/>
+    <circle cx="23" cy="29" r="1.800" fill="#ffd34d" stroke-width="1.200"/>
+    <circle cx="33" cy="15" r="6" fill="#f0527a"/>
+    <path d="M33 9V6" fill="none" stroke-width="1.800"/>
+    <path d="M33 7C30 7 28 5.500 28 4C30.500 3.500 32.500 4.500 33 7Z" fill="#9bd65f" stroke-width="1.300"/>
+  </g>
+  <path d="M30 13.500Q30.500 11.500 32 11" fill="none" stroke="#ffc2d6" stroke-width="1.600" stroke-linecap="round"/>
+  <path d="M26 22l2-2.500M38 24l-1.500-2.500M23.500 16l2.500.5" fill="none" stroke="#e89a1e" stroke-width="1.800" stroke-linecap="round"/>
+  <path d="M40 6Q40.500 9 43 9.500Q40.500 10 40 13Q39.500 10 37 9.500Q39.500 9 40 6Z" fill="#fff" stroke="#e89a1e" stroke-width="1" stroke-linejoin="round"/>
+</svg>

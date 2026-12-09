@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- 열매 밭: 낮은 울타리 안의 열매 덤불. 기준점: 아래쪽 가운데 (96, 188) -->
+  <defs>
+    <g id="berryGardenBush">
+      <circle cx="-17" cy="4" r="15"/><circle cx="-6" cy="-12" r="16"/><circle cx="12" cy="-10" r="15"/><circle cx="19" cy="6" r="14"/><circle cx="0" cy="8" r="17"/>
+    </g>
+    <g id="berryGardenBerry">
+      <circle r="5.500" fill="#f0527a" stroke="#7a2440" stroke-width="2"/>
+      <circle cx="-1.800" cy="-1.800" r="1.500" fill="#ffc2d6"/>
+    </g>
+    <g id="berryGardenPost" stroke="#4a3526" stroke-width="3" stroke-linejoin="round">
+      <path d="M-6 0V-26L0-33L6-26V0Z" fill="#e8b47e"/>
+      <path d="M-2-24V-4" fill="none" stroke="#f6d8ae" stroke-width="2.500" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <ellipse cx="96" cy="180" rx="86" ry="9" fill="#2b2233" opacity=".2"/>
+  <!-- 뒤쪽 울타리 -->
+  <g transform="translate(0 -72)">
+    <path d="M28 166H164M28 176H164" fill="none" stroke="#4a3526" stroke-width="7" stroke-linecap="round"/>
+    <path d="M28 166H164M28 176H164" fill="none" stroke="#c98a55" stroke-width="3" stroke-linecap="round"/>
+    <use href="#berryGardenPost" transform="translate(30 182) scale(.850)"/><use href="#berryGardenPost" transform="translate(63 182) scale(.850)"/>
+    <use href="#berryGardenPost" transform="translate(96 182) scale(.850)"/><use href="#berryGardenPost" transform="translate(129 182) scale(.850)"/>
+    <use href="#berryGardenPost" transform="translate(162 182) scale(.850)"/>
+  </g>
+  <!-- 밭 흙 -->
+  <path d="M26 108H166L180 178H12Z" fill="#c9a274" stroke="#4a3526" stroke-width="3.500" stroke-linejoin="round"/>
+  <path d="M30 124H162M24 144H168" fill="none" stroke="#a8845a" stroke-width="3" stroke-linecap="round"/>
+  <!-- 열매 덤불 -->
+  <g>
+    <use href="#berryGardenBush" transform="translate(96 108) scale(1.150)" fill="#3f9a52" stroke="#2f5a3a" stroke-width="6" stroke-linejoin="round"/>
+    <use href="#berryGardenBush" transform="translate(96 108) scale(1.150)" fill="#3f9a52"/>
+    <circle cx="88" cy="94" r="10" fill="#56b05c"/><circle cx="106" cy="100" r="7" fill="#56b05c"/>
+    <use href="#berryGardenBush" transform="translate(52 132)" fill="#56b05c" stroke="#2f5a3a" stroke-width="6" stroke-linejoin="round"/>
+    <use href="#berryGardenBush" transform="translate(52 132)" fill="#56b05c"/>
+    <circle cx="44" cy="120" r="9" fill="#7dcc6c"/><circle cx="62" cy="126" r="6" fill="#7dcc6c"/>
+    <use href="#berryGardenBush" transform="translate(140 132)" fill="#56b05c" stroke="#2f5a3a" stroke-width="6" stroke-linejoin="round"/>
+    <use href="#berryGardenBush" transform="translate(140 132)" fill="#56b05c"/>
+    <circle cx="132" cy="120" r="9" fill="#7dcc6c"/><circle cx="150" cy="126" r="6" fill="#7dcc6c"/>
+  </g>
+  <use href="#berryGardenBerry" transform="translate(80 110)"/><use href="#berryGardenBerry" transform="translate(98 90) scale(1.100)"/>
+  <use href="#berryGardenBerry" transform="translate(112 112)"/><use href="#berryGardenBerry" transform="translate(96 118) scale(.900)"/>
+  <use href="#berryGardenBerry" transform="translate(40 136)"/><use href="#berryGardenBerry" transform="translate(58 122) scale(1.100)"/><use href="#berryGardenBerry" transform="translate(64 142) scale(.900)"/>
+  <use href="#berryGardenBerry" transform="translate(128 138)"/><use href="#berryGardenBerry" transform="translate(142 120) scale(1.100)"/><use href="#berryGardenBerry" transform="translate(154 140) scale(.900)"/>
+  <!-- 앞쪽 울타리 -->
+  <path d="M14 162H178M14 174H178" fill="none" stroke="#4a3526" stroke-width="8" stroke-linecap="round"/>
+  <path d="M14 162H178M14 174H178" fill="none" stroke="#c98a55" stroke-width="3.500" stroke-linecap="round"/>
+  <use href="#berryGardenPost" transform="translate(16 182)"/><use href="#berryGardenPost" transform="translate(48 182)"/>
+  <use href="#berryGardenPost" transform="translate(80 182)"/><use href="#berryGardenPost" transform="translate(112 182)"/>
+  <use href="#berryGardenPost" transform="translate(144 182)"/><use href="#berryGardenPost" transform="translate(176 182)"/>
+  <!-- 울타리에 핀 꽃 -->
+  <g fill="#ff9ec4" stroke="#c7527f" stroke-width="1.200">
+    <circle cx="32" cy="160" r="3.500"/><circle cx="128" cy="172" r="3.500"/>
+  </g>
+  <circle cx="32" cy="160" r="1.400" fill="#ffd34d"/><circle cx="128" cy="172" r="1.400" fill="#ffd34d"/>
+</svg>

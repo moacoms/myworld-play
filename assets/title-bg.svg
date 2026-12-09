@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- 타이틀 배경: 구름 바다 위에 떠 있는 땅 조각들. 글자 없음.
+       가운데 위쪽(x 340~940, y 40~290)은 게임 이름이 올라갈 자리로 비워 둔다 -->
+  <defs>
+    <linearGradient id="titleSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fb0ff"/>
+      <stop offset=".55" stop-color="#cfdcff"/>
+      <stop offset=".85" stop-color="#fff1e6"/>
+    </linearGradient>
+    <radialGradient id="titleGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleRock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b79a86"/>
+      <stop offset="1" stop-color="#9a80a6"/>
+    </linearGradient>
+    <!-- 땅 조각: 폭 200. 윗면 가운데가 (0, 0). 윗면 색은 use의 fill을 따른다 -->
+    <g id="titleIsle">
+      <path d="M-98 2L-70 44L-38 70L-8 104L22 72L58 52L98 2Z" fill="url(#titleRock)"/>
+      <path d="M-38 70L-8 104L22 72L-6 38Z" fill="#8a7098" opacity=".5"/>
+      <path d="M-98 2L-70 44L-50 16ZM98 2L58 52L62 16Z" fill="#d4b8a2" opacity=".6"/>
+      <ellipse cy="5" rx="100" ry="20"/>
+      <ellipse cy="5" rx="100" ry="20" fill="#1e3a3a" opacity=".28"/>
+      <ellipse rx="100" ry="20"/>
+      <ellipse cx="-26" cy="-4" rx="44" ry="8" fill="#fff" opacity=".14"/>
+    </g>
+    <!-- 나무: 밑동 가운데가 (0, 0) -->
+    <g id="titleTree">
+      <rect x="-4" y="-26" width="8" height="28" rx="3" fill="#9a6238"/>
+      <circle cx="-13" cy="-34" r="14" fill="#3f9a56"/><circle cx="13" cy="-34" r="14" fill="#3f9a56"/>
+      <circle cy="-48" r="18" fill="#4fae5c"/>
+      <circle cx="-6" cy="-54" r="9" fill="#6cc56c"/>
+    </g>
+    <g id="titleCloud">
+      <ellipse rx="60" ry="16"/><circle cx="-22" cy="-12" r="20"/><circle cx="14" cy="-18" r="26"/><circle cx="42" cy="-6" r="14"/>
+    </g>
+    <path id="titleStar" d="M0-10Q1.500-1.500 10 0Q1.500 1.500 0 10Q-1.500 1.500-10 0Q-1.500-1.500 0-10Z"/>
+    <g id="titleFlower"><circle r="4" fill="#fff"/><circle r="1.600" fill="#ffd34d"/></g>
+  </defs>
+  <rect width="1280" height="720" fill="url(#titleSky)"/>
+  <ellipse cx="640" cy="190" rx="480" ry="210" fill="url(#titleGlow)"/>
+  <!-- 먼 구름 -->
+  <g fill="#fff" opacity=".55">
+    <use href="#titleCloud" transform="translate(250 110) scale(1.300)"/>
+    <use href="#titleCloud" transform="translate(1060 240) scale(1.100)"/>
+    <use href="#titleCloud" transform="translate(70 300) scale(.900)"/>
+    <use href="#titleCloud" transform="translate(480 470) scale(1.200)"/>
+    <use href="#titleCloud" transform="translate(860 500) scale(1.400)"/>
+  </g>
+  <!-- 뒤쪽 구름 바다 -->
+  <path d="M-40 580q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0q40-34 80 0V720H-40Z" fill="#e3eaff"/>
+  <!-- 먼 땅 조각들: 불, 바람 -->
+  <g>
+    <use href="#titleIsle" transform="translate(130 190) scale(.550)" fill="#f2b877"/>
+    <path d="M118 188L130 160L142 188Z" fill="#c9764a"/>
+    <path d="M130 150C134 156 138 158 136 164A6 6 0 0 1 124 164C123 159 128 157 130 150Z" fill="#ff8a2a"/>
+    <circle cx="130" cy="164" r="3" fill="#ffd34d"/>
+    <use href="#titleIsle" transform="translate(1175 150) scale(.500)" fill="#a9ecd2"/>
+    <path d="M1152 138q14-14 26-4q8 8-2 12M1170 128q16-10 28 0" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/>
+  </g>
+  <!-- 왼쪽: 얼음 땅 조각 -->
+  <use href="#titleIsle" transform="translate(215 395) scale(1.150)" fill="#dff3ff"/>
+  <g stroke="#7fb8e8" stroke-width="2" stroke-linejoin="round">
+    <path d="M190 392L200 340L214 392Z" fill="#a8e0ff"/>
+    <path d="M208 394L224 326L242 394Z" fill="#c9ecff"/>
+    <path d="M238 392L250 352L260 392Z" fill="#c3b0f5"/>
+    <path d="M160 392L168 368L176 392Z" fill="#c9ecff"/>
+  </g>
+  <path d="M224 326L228 394H242Z" fill="#a8e0ff" opacity=".7"/>
+  <!-- 오른쪽: 큰 숲 땅 조각 -->
+  <use href="#titleIsle" transform="translate(1050 370) scale(1.300)" fill="#5aa860"/>
+  <use href="#titleTree" transform="translate(985 368) scale(.900)"/>
+  <use href="#titleTree" transform="translate(1110 366) scale(.950)"/>
+  <use href="#titleTree" transform="translate(1022 376) scale(1.200)"/>
+  <use href="#titleTree" transform="translate(1076 380) scale(1.350)"/>
+  <!-- 오른쪽 아래: 얼룩진 작은 땅 조각 -->
+  <ellipse cx="1190" cy="520" rx="62" ry="30" fill="#7a6488" opacity=".22"/>
+  <use href="#titleIsle" transform="translate(1190 528) scale(.500)" fill="#a596b0"/>
+  <ellipse cx="1182" cy="526" rx="18" ry="4" fill="#7a6488"/>
+  <circle cx="1210" cy="530" r="3.500" fill="#7a6488"/>
+  <!-- 왼쪽 아래: 작은 풀밭 조각 -->
+  <use href="#titleIsle" transform="translate(70 525) scale(.450)" fill="#86d16c"/>
+  <use href="#titleTree" transform="translate(64 524) scale(.450)"/>
+  <!-- 가운데: 시작 땅 조각 -->
+  <use href="#titleIsle" transform="translate(640 440) scale(2.200)" fill="#86d16c"/>
+  <path d="M470 446C540 430 600 452 660 440C720 428 780 446 820 438L826 446C780 456 720 438 664 450C600 462 540 442 474 456Z" fill="#e3bd82"/>
+  <use href="#titleTree" transform="translate(520 436) scale(1.500)"/>
+  <use href="#titleTree" transform="translate(772 428) scale(1.100)"/>
+  <g>
+    <use href="#titleFlower" transform="translate(588 430)"/>
+    <use href="#titleFlower" transform="translate(706 462)"/>
+    <use href="#titleFlower" transform="translate(470 438) scale(.800)"/>
+    <use href="#titleFlower" transform="translate(812 452) scale(.800)"/>
+    <use href="#titleFlower" transform="translate(636 468) scale(1.100)"/>
+  </g>
+  <g fill="none" stroke="#63b956" stroke-width="3" stroke-linecap="round">
+    <path d="M610 426l2-8M616 426l-1-9M690 428l2-8M740 452l2-8M746 452l-1-9M560 464l2-8"/>
+  </g>
+  <!-- 네 능력의 빛 -->
+  <g stroke="#fff" stroke-width="2.500">
+    <circle cx="600" cy="392" r="8" fill="#ff8a2a"/>
+    <circle cx="628" cy="374" r="8" fill="#4f9fe8"/>
+    <circle cx="658" cy="374" r="8" fill="#e2b04a"/>
+    <circle cx="686" cy="392" r="8" fill="#4fc9a0"/>
+  </g>
+  <!-- 떠다니는 돌 조각 -->
+  <g fill="url(#titleRock)">
+    <path d="M388 520L398 536L412 522Z"/><path d="M880 540L892 560L908 542Z"/><path d="M330 300L338 312L348 302Z"/><path d="M940 420L948 432L960 422Z"/>
+  </g>
+  <g fill="#86d16c">
+    <ellipse cx="400" cy="520" rx="13" ry="4"/><ellipse cx="894" cy="540" rx="15" ry="4.500"/><ellipse cx="339" cy="300" rx="10" ry="3"/><ellipse cx="950" cy="420" rx="11" ry="3.500"/>
+  </g>
+  <!-- 앞쪽 구름 바다 -->
+  <path d="M-70 630q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0q50-42 100 0V720H-70Z" fill="#eef2ff"/>
+  <path d="M-30 680q60-46 120 0q60-46 120 0q60-46 120 0q60-46 120 0q60-46 120 0q60-46 120 0q60-46 120 0q60-46 120 0q60-46 120 0q60-46 120 0q60-46 120 0V720H-30Z" fill="#fff"/>
+  <!-- 반짝임 -->
+  <g fill="#fff">
+    <use href="#titleStar" transform="translate(300 230)"/>
+    <use href="#titleStar" transform="translate(980 110) scale(1.300)"/>
+    <use href="#titleStar" transform="translate(420 380) scale(.700)"/>
+    <use href="#titleStar" transform="translate(880 330) scale(.800)"/>
+    <use href="#titleStar" transform="translate(60 90) scale(.900)"/>
+    <use href="#titleStar" transform="translate(1230 330) scale(.700)"/>
+    <use href="#titleStar" transform="translate(745 360) scale(.600)"/>
+  </g>
+</svg>

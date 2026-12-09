@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 마을로 가는 문: 집 지붕을 얹은 나무 문, 안쪽에 마을의 풀밭과 하늘이 보인다. 기준점: 문턱 가운데 (64, 120) -->
+  <defs>
+    <linearGradient id="gateHomeSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfdcff"/><stop offset=".6" stop-color="#f4f7ff"/><stop offset=".61" stop-color="#8ed774"/><stop offset="1" stop-color="#86d16c"/>
+    </linearGradient>
+    <radialGradient id="gateHomeGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6b8" stop-opacity=".8"/><stop offset="1" stop-color="#fff6b8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="121" rx="52" ry="5" fill="#2b2233" opacity=".2"/>
+  <ellipse cx="64" cy="84" rx="60" ry="46" fill="url(#gateHomeGlow)"/>
+  <!-- 문 안쪽: 마을 -->
+  <path d="M36 120V70C36 56 48 50 64 50C80 50 92 56 92 70V120Z" fill="url(#gateHomeSky)"/>
+  <path d="M64 120C60 108 58 100 64 92C70 100 68 108 76 120Z" fill="#e3bd82"/>
+  <g stroke="#4a3526" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M56 92V83H72V92Z" fill="#ffe9b8"/><path d="M53 84L64 74L75 84Z" fill="#f0785a"/>
+  </g>
+  <ellipse cx="46" cy="72" rx="7" ry="3.500" fill="#fff"/><ellipse cx="82" cy="66" rx="6" ry="3" fill="#fff"/>
+  <!-- 기둥 -->
+  <g stroke="#4a3526" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M20 120V58H38V120ZM90 120V58H108V120Z" fill="#c98a55"/>
+    <path d="M26 66V112M96 66V112" fill="none" stroke="#e8b47e" stroke-width="2.500"/>
+    <path d="M32 74V108M102 74V108" fill="none" stroke="#9a6238" stroke-width="2"/>
+    <path d="M14 120H44M84 120H114" fill="none" stroke-width="5"/>
+    <!-- 지붕 -->
+    <path d="M6 62L64 14L122 62Q108 56 93 62Q79 56 64 62Q50 56 35 62Q20 56 6 62Z" fill="#f0785a"/>
+    <path d="M30 46Q47 40 64 46Q81 40 98 46" fill="none" stroke="#c7523a" stroke-width="2"/>
+    <rect x="84" y="18" width="12" height="18" rx="2" fill="#e0a870"/>
+  </g>
+  <path d="M22 52L62 20" fill="none" stroke="#ffb09a" stroke-width="3.500" stroke-linecap="round"/>
+  <!-- 지붕 아래 등불과 꽃 화분 -->
+  <circle cx="64" cy="50" r="6" fill="#ffe98a" stroke="#4a3526" stroke-width="2.200"/>
+  <circle cx="62.500" cy="48.500" r="1.800" fill="#fff"/>
+  <g stroke="#4a3526" stroke-width="2" stroke-linejoin="round">
+    <path d="M8 112H22L20 121H10Z" fill="#e8954a"/><path d="M106 112H120L118 121H108Z" fill="#e8954a"/>
+  </g>
+  <g fill="#7dcc6c" stroke="#3f8a3c" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M9 112Q11 104 15 112Q18 105 21 112Z"/><path d="M107 112Q109 104 113 112Q116 105 119 112Z"/>
+  </g>
+  <g stroke="#c7527f" stroke-width="1.300"><circle cx="13" cy="104" r="3.500" fill="#ff9ec4"/><circle cx="115" cy="104" r="3.500" fill="#ff9ec4"/></g>
+  <circle cx="13" cy="104" r="1.300" fill="#ffd34d"/><circle cx="115" cy="104" r="1.300" fill="#ffd34d"/>
+</svg>

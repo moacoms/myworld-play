@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 큰 숲 바닥 1: 기본. 시작 땅 풀밭보다 짙다. 가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#5aa860"/>
+  <ellipse cx="22" cy="20" rx="12" ry="6" fill="#63b268"/>
+  <ellipse cx="42" cy="46" rx="12" ry="6" fill="#63b268"/>
+  <ellipse cx="46" cy="18" rx="7" ry="4" fill="#529c5a"/>
+  <g fill="none" stroke="#3f8a50" stroke-width="2" stroke-linecap="round">
+    <path d="M12 44l1.500-5M16 44l-.500-6M20 44l-2-4"/>
+    <path d="M44 24l1.500-5M48 24l-.500-6"/>
+    <path d="M30 56l1-4M33 56l-1-5"/>
+  </g>
+  <!-- 떨어진 잎 -->
+  <path d="M26 32C29 29 34 29 36 31C33 35 29 35 26 32Z" fill="#7dbb4f"/>
+</svg>

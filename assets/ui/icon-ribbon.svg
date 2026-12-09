@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- 데려가는 아이 표시 리본. 기준점: 가운데 (16, 16) -->
+  <g stroke="#3d3558" stroke-width="1.800" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M14 17L9 29L12.500 27.500L14.500 30.500L17 19Z" fill="#e8457a"/>
+    <path d="M18 17L23 29L19.500 27.500L17.500 30.500L15 19Z" fill="#e8457a"/>
+    <path d="M16 14C12 8 3 6 3 12C3 18 11 18 16 16Z" fill="#ff6b96"/>
+    <path d="M16 14C20 8 29 6 29 12C29 18 21 18 16 16Z" fill="#ff6b96"/>
+    <ellipse cx="16" cy="15" rx="3.500" ry="3.800" fill="#ff8fb0"/>
+  </g>
+  <path d="M6 11C6.500 9.500 8 9 9.500 9.300M22.500 9.300C24 9 25.500 9.500 26 11" fill="none" stroke="#ffd0e0" stroke-width="1.600" stroke-linecap="round"/>
+  <path d="M9 14Q11.500 14.500 13 15M23 14Q20.500 14.500 19 15" fill="none" stroke="#c7305f" stroke-width="1.200" stroke-linecap="round"/>
+</svg>

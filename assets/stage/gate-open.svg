@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 숲으로 가는 문(열림): 덩굴이 걷히고 안쪽에서 빛이 난다. 기준점: 문턱 가운데 (64, 120) -->
+  <defs>
+    <g id="gateOpenCrown">
+      <circle cx="26" cy="36" r="12"/><circle cx="43" cy="24" r="13"/><circle cx="64" cy="19" r="14"/>
+      <circle cx="85" cy="24" r="13"/><circle cx="102" cy="36" r="12"/>
+    </g>
+    <radialGradient id="gateOpenLight" cx=".5" cy=".62" r=".65">
+      <stop offset="0" stop-color="#fffef0"/>
+      <stop offset=".55" stop-color="#fff3a8"/>
+      <stop offset="1" stop-color="#b8eb9a"/>
+    </radialGradient>
+    <radialGradient id="gateOpenGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6b8" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff6b8" stop-opacity="0"/>
+    </radialGradient>
+    <path id="gateOpenLeaf" d="M0 0C3-5 9-6 13-3C10 2 4 3 0 0Z"/>
+    <path id="gateOpenStar" d="M0-5Q.8-.8 5 0Q.8.8 0 5Q-.8.8-5 0Q-.8-.8 0-5Z"/>
+  </defs>
+  <ellipse cx="64" cy="121" rx="54" ry="5" fill="#2b2233" opacity=".2"/>
+  <ellipse cx="64" cy="78" rx="62" ry="50" fill="url(#gateOpenGlow)"/>
+  <!-- 문 안쪽(빛) -->
+  <path d="M38 120V62C38 46 48 38 64 38C80 38 90 46 90 62V120Z" fill="url(#gateOpenLight)"/>
+  <path d="M52 120L59 62H69L76 120Z" fill="#fff" opacity=".7"/>
+  <path d="M40 120L50 70M88 120L78 70" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+  <!-- 나무 기둥 아치 -->
+  <g stroke="#4a3526" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 120C17 112 18 104 18 96V60C18 34 38 22 64 22C90 22 110 34 110 60V96C110 104 111 112 116 120H86C89 112 90 106 90 98V62C90 46 80 38 64 38C48 38 38 46 38 62V98C38 106 39 112 42 120Z" fill="#a86c3e"/>
+    <path d="M26 104V66M31 58C33 44 42 34 56 31M102 104V70M98 56C95 44 86 35 74 31" fill="none" stroke="#7a4a2a" stroke-width="2.500"/>
+    <path d="M23 58C24 46 30 37 40 32" fill="none" stroke="#c9915c" stroke-width="2.500"/>
+  </g>
+  <path d="M36 62C36 46 46 36 64 36C82 36 92 46 92 62" fill="none" stroke="#fff3a8" stroke-width="2.500" stroke-linecap="round" opacity=".9"/>
+  <!-- 걷힌 덩굴과 꽃 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M30 44C24 60 34 70 26 88M98 44C104 60 94 70 102 88" stroke="#2f5a3a" stroke-width="7"/>
+    <path d="M30 44C24 60 34 70 26 88M98 44C104 60 94 70 102 88" stroke="#7dbb4f" stroke-width="3.500"/>
+  </g>
+  <g fill="#9bd65f" stroke="#2f5a3a" stroke-width="1.800" stroke-linejoin="round">
+    <use href="#gateOpenLeaf" transform="translate(28 60) rotate(-160)"/>
+    <use href="#gateOpenLeaf" transform="translate(30 76) rotate(-20)"/>
+    <use href="#gateOpenLeaf" transform="translate(100 60) rotate(-20)"/>
+    <use href="#gateOpenLeaf" transform="translate(98 76) rotate(-160)"/>
+  </g>
+  <g stroke="#c7527f" stroke-width="1.500">
+    <circle cx="26" cy="89" r="4.500" fill="#ff8fb8"/><circle cx="102" cy="89" r="4.500" fill="#ff8fb8"/>
+  </g>
+  <circle cx="26" cy="89" r="1.800" fill="#ffd34d"/><circle cx="102" cy="89" r="1.800" fill="#ffd34d"/>
+  <!-- 나무 꼭대기 잎 -->
+  <use href="#gateOpenCrown" fill="#56b05c" stroke="#2f5a3a" stroke-width="6" stroke-linejoin="round"/>
+  <use href="#gateOpenCrown" fill="#56b05c"/>
+  <g fill="#7dcc6c">
+    <circle cx="40" cy="20" r="7"/><circle cx="62" cy="14" r="8"/><circle cx="84" cy="20" r="6"/><circle cx="23" cy="33" r="5"/>
+  </g>
+  <g stroke="#c7527f" stroke-width="1.200">
+    <circle cx="52" cy="26" r="3" fill="#ffb8d2"/><circle cx="92" cy="30" r="2.500" fill="#fff"/><circle cx="74" cy="12" r="2.500" fill="#fff"/>
+  </g>
+  <!-- 반짝임 -->
+  <g fill="#fff" stroke="#ffd34d" stroke-width=".800">
+    <use href="#gateOpenStar" transform="translate(54 80) scale(1.400)"/>
+    <use href="#gateOpenStar" transform="translate(76 96)"/>
+    <use href="#gateOpenStar" transform="translate(70 56) scale(.800)"/>
+    <use href="#gateOpenStar" transform="translate(112 50) scale(1.100)"/>
+    <use href="#gateOpenStar" transform="translate(12 70) scale(.900)"/>
+  </g>
+  <!-- 뿌리 옆 버섯 -->
+  <g stroke="#4a3526" stroke-width="2" stroke-linejoin="round">
+    <rect x="14" y="112" width="4" height="8" rx="2" fill="#fff0cc"/>
+    <path d="M9 113C9 106 23 106 23 113Z" fill="#e8754a"/>
+  </g>
+</svg>

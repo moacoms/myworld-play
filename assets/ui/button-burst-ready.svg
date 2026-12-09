@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 큰 정화 버튼(다 찼을 때). button-burst와 같은 자리, 같은 크기 -->
+  <defs>
+    <radialGradient id="burstReadyGlow" cx=".5" cy=".5" r=".5">
+      <stop offset=".78" stop-color="#fff3a8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff3a8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="burstReadyFill" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fffef0"/>
+      <stop offset=".6" stop-color="#ffe98a"/>
+      <stop offset="1" stop-color="#ffc23d"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="64" fill="url(#burstReadyGlow)"/>
+  <circle cx="64" cy="64" r="56" fill="#ffd34d" stroke="#3d3558" stroke-width="3"/>
+  <path d="M15 64A49 49 0 0 1 64 15" fill="none" stroke="#fff8d0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M113 64A49 49 0 0 1 64 113" fill="none" stroke="#f5b52e" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#3d3558" stroke-width="2">
+    <circle cx="64" cy="14" r="4.500"/><circle cx="114" cy="64" r="4.500"/><circle cx="64" cy="114" r="4.500"/><circle cx="14" cy="64" r="4.500"/>
+  </g>
+  <circle cx="64" cy="64" r="44" fill="url(#burstReadyFill)" stroke="#3d3558" stroke-width="3"/>
+  <!-- 퍼지는 빛살 -->
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85">
+    <path d="M64 27V33M64 95V101M27 64H33M95 64H101M38 38l4 4M86 86l4 4M38 90l4-4M86 42l4-4"/>
+  </g>
+  <!-- 가운데 큰 반짝임 -->
+  <path d="M64 36Q67 61 92 64Q67 67 64 92Q61 67 36 64Q61 61 64 36Z" fill="#fff" stroke="#e89a1e" stroke-width="2.500" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="5" fill="#fff3a8"/>
+</svg>

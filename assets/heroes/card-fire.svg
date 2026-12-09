@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320">
+  <!-- 불 능력자, 캐릭터 카드용(어린이 모드 계열) -->
+  <defs>
+    <linearGradient id="fireBgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3d9"/>
+      <stop offset="1" stop-color="#ffb58c"/>
+    </linearGradient>
+    <linearGradient id="fireHairC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8402a"/>
+      <stop offset=".55" stop-color="#ff8a2a"/>
+      <stop offset="1" stop-color="#ffd34d"/>
+    </linearGradient>
+    <clipPath id="fireSkirtC">
+      <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z"/>
+    </clipPath>
+    <g id="fireFlameC">
+      <path d="M0-16C7-7 10 0 10 5A10 10 0 0 1-10 5C-10 0-7-7 0-16Z" fill="#ff8a2a" stroke="#4a2a33" stroke-width="2.500" stroke-linejoin="round"/>
+      <path d="M0-5C3-1 5 2 5 6A5 5 0 0 1-5 6C-5 2-3-1 0-5Z" fill="#ffe27a"/>
+    </g>
+    <path id="fireStarC" d="M0-7L1.800-1.800L7 0L1.800 1.800L0 7L-1.800 1.800L-7 0L-1.800-1.800Z" fill="#fff"/>
+  </defs>
+  <!-- 카드 바탕 -->
+  <rect x="4" y="4" width="232" height="312" rx="18" fill="url(#fireBgC)" stroke="#c8402a" stroke-width="4"/>
+  <rect x="11" y="11" width="218" height="298" rx="12" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="120" cy="128" r="88" fill="#fff" opacity=".35"/>
+  <!-- 떠다니는 불꽃과 불티 -->
+  <use href="#fireFlameC" transform="translate(38 236) scale(.9)"/>
+  <use href="#fireFlameC" transform="translate(202 240)"/>
+  <use href="#fireFlameC" transform="translate(42 76) scale(.7)"/>
+  <use href="#fireStarC" transform="translate(196 44)"/>
+  <use href="#fireStarC" transform="translate(30 150) scale(.8)"/>
+  <use href="#fireStarC" transform="translate(212 196) scale(.7)"/>
+  <circle cx="60" cy="40" r="3" fill="#ffd34d"/>
+  <circle cx="180" cy="290" r="2.500" fill="#ffd34d"/>
+  <circle cx="28" cy="196" r="2.500" fill="#ff8a2a"/>
+  <!-- 발밑 땅 조각 -->
+  <path d="M58 284C68 298 96 303 120 303C144 303 172 298 182 284Z" fill="#b08a6a" stroke="#4a2a33" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="284" rx="62" ry="10" fill="#86d16c" stroke="#4a2a33" stroke-width="3"/>
+  <g stroke="#4a2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 불꽃처럼 휘날리는 머리 -->
+    <path d="M140 70C170 56 198 62 216 84C204 84 197 90 192 98C204 104 213 118 216 136C204 127 196 127 188 130C196 142 199 156 197 172C187 154 172 142 156 138Z" fill="url(#fireHairC)"/>
+    <path d="M80 96C66 110 64 132 72 150C75 140 80 133 88 128Z" fill="#e8402a"/>
+    <!-- 다리와 신발 -->
+    <path d="M110 256V278M130 256V278" stroke-width="12"/>
+    <path d="M110 256V278M130 256V278" stroke="#ffe0c8" stroke-width="6.500"/>
+    <ellipse cx="108" cy="281" rx="9" ry="5.500" fill="#7a3b2e"/>
+    <ellipse cx="132" cy="281" rx="9" ry="5.500" fill="#7a3b2e"/>
+    <!-- 팔: 왼손에 불꽃을 들고 있다 -->
+    <path d="M101 167Q82 186 66 172M139 167Q152 182 156 198" fill="none" stroke-width="13"/>
+    <path d="M101 167Q82 186 66 172M139 167Q152 182 156 198" fill="none" stroke="#ffe0c8" stroke-width="7.500"/>
+    <!-- 치마: 불꽃 겹치마 -->
+    <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z" fill="#d93a2b"/>
+    <g clip-path="url(#fireSkirtC)" stroke="none">
+      <path d="M66 270L84 226L96 246L108 218L120 244L132 218L144 246L156 226L174 270Z" fill="#ff8a2a"/>
+      <path d="M76 270L90 246L100 258L112 240L120 256L128 240L140 258L150 246L164 270Z" fill="#ffd34d"/>
+    </g>
+    <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z" fill="none"/>
+    <!-- 목, 소매, 윗옷 -->
+    <rect x="113" y="146" width="14" height="14" fill="#ffe0c8"/>
+    <circle cx="100" cy="165" r="9" fill="#ff8a2a"/>
+    <circle cx="140" cy="165" r="9" fill="#ff8a2a"/>
+    <path d="M100 158Q120 152 140 158L136 190L104 190Z" fill="#b82e2a"/>
+    <rect x="103" y="185" width="34" height="8" rx="3" fill="#ffd34d" stroke-width="2.500"/>
+    <!-- 가슴 문양: 왕관 불꽃 -->
+    <path d="M110 181L110 167L115 173L120 162L125 173L130 167L130 181Z" fill="#ffd34d" stroke-width="2.500"/>
+    <!-- 머리 -->
+    <circle cx="120" cy="108" r="44" fill="#ffe0c8"/>
+    <!-- 삐죽삐죽 앞머리 -->
+    <path d="M75.600 120A46 46 0 1 1 164.400 120L156 98L146 110L134 96L120 109L106 96L94 110L84 98Z" fill="#e8402a"/>
+    <path d="M110 64C108 52 116 48 120 38C124 48 132 52 130 64Z" fill="#ff8a2a"/>
+  </g>
+  <!-- 손 위의 불꽃 -->
+  <use href="#fireFlameC" transform="translate(63 150) scale(1.300)"/>
+  <!-- 얼굴 -->
+  <ellipse cx="93" cy="138" rx="6.500" ry="4" fill="#ff8f8f" opacity=".6"/>
+  <ellipse cx="147" cy="138" rx="6.500" ry="4" fill="#ff8f8f" opacity=".6"/>
+  <g id="fireEyeC">
+    <ellipse cx="102" cy="125" rx="7.500" ry="9.500" fill="#3a2430"/>
+    <ellipse cx="102" cy="127.500" rx="5" ry="6" fill="#f2632d"/>
+    <ellipse cx="102" cy="129" rx="2.600" ry="3.200" fill="#3a2430"/>
+    <circle cx="104.800" cy="120.500" r="2.800" fill="#fff"/>
+    <circle cx="99" cy="130" r="1.300" fill="#fff"/>
+  </g>
+  <use href="#fireEyeC" x="36"/>
+  <path d="M113 140q7 9 14 0Z" fill="#c9453a" stroke="#4a2a33" stroke-width="2" stroke-linejoin="round"/>
+</svg>

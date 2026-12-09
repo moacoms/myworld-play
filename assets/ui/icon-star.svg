@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- 등급 별. 기준점: 가운데 (16, 16) -->
+  <path d="M16 2.500L19.900 10.600L28.800 11.700L22.300 17.900L23.900 26.700L16 22.400L8.100 26.700L9.700 17.900L3.200 11.700L12.100 10.600Z" fill="#ffd34d" stroke="#3d3558" stroke-width="2.200" stroke-linejoin="round"/>
+  <path d="M16 7.500L18.300 12.600L23.500 13.300" fill="none" stroke="#fff6c0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.500 24.200L11.600 18.400L16 20.600" fill="none" stroke="#f5a623" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+</svg>

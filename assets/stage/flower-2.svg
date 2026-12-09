@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 꽃 2: 분홍 종꽃. 기준점: 줄기 밑 (24, 44) -->
+  <g stroke="#3f7a3c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M24 44V24" fill="none" stroke-width="2.500"/>
+    <path d="M24 40C19 40 14 37 12 32C18 30 23 33 24 40Z" fill="#7dbb4f"/>
+    <path d="M24 40C29 40 34 37 36 32C30 30 25 33 24 40Z" fill="#9bd65f"/>
+  </g>
+  <g stroke="#c7527f" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M13 9C12 20 17 27 24 27C31 27 36 20 35 9L29.500 14L24 7L18.500 14Z" fill="#ff8fb8"/>
+    <path d="M18.500 14C18 20 20 25 24 27C28 25 30 20 29.500 14L24 7Z" fill="#ffb8d2"/>
+  </g>
+  <path d="M16 15Q16 20 18.500 23" fill="none" stroke="#ffd9e6" stroke-width="1.800" stroke-linecap="round"/>
+</svg>

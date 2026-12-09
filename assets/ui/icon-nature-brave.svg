@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 성격 얼굴: 씩씩한. 당찬 눈과 불끈 쥔 주먹. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="20" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="20" fill="#ffb36b" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M9 22A15 15 0 0 1 20 9.500" fill="none" stroke="#ffe0b8" stroke-width="2.500" stroke-linecap="round"/>
+  <path d="M13 16.500Q17 16 20.500 18M35 16.500Q31 16 27.500 18" fill="none" stroke="#3d3558" stroke-width="2.500" stroke-linecap="round"/>
+  <ellipse cx="18" cy="23" rx="2.600" ry="3.200" fill="#3d3558"/>
+  <ellipse cx="30" cy="23" rx="2.600" ry="3.200" fill="#3d3558"/>
+  <circle cx="18.900" cy="21.800" r="1" fill="#fff"/><circle cx="30.900" cy="21.800" r="1" fill="#fff"/>
+  <path d="M16.500 29Q24 37 31.500 29Z" fill="#fff" stroke="#3d3558" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 불끈 쥔 주먹 -->
+  <g stroke="#3d3558" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="33" y="31" width="12" height="11" rx="4" fill="#ffe0c8"/>
+    <path d="M36.500 31.500V35M40 31.500V35M33.500 38.500Q37 37.500 39 39.500" fill="none" stroke-width="1.500"/>
+  </g>
+  <path d="M8 34l-3 1.500M9.500 38.500L7 41" fill="none" stroke="#e8402a" stroke-width="2" stroke-linecap="round"/>
+</svg>

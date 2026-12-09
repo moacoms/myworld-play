@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- 대장 마쿨라, 서 있는 모습 (갑옷 없이 몸만). 꼬마 마쿨라를 크게 키운 네모난 얼굴 몸.
+       기준점: 발밑 가운데 (128, 248). 머리 꼭대기 (128, 60), 어깨 (62, 114)·(194, 114)는 모든 자세에서 같다. -->
+  <defs>
+    <clipPath id="maculaIdleBody"><rect x="54" y="60" width="148" height="168" rx="24"/></clipPath>
+  </defs>
+  <ellipse cx="128" cy="248" rx="84" ry="8" fill="#2b2233" opacity=".2"/>
+  <g stroke="#463a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 네모난 발 -->
+    <rect x="80" y="214" width="34" height="32" rx="7" fill="#6b5a80"/>
+    <rect x="142" y="214" width="34" height="32" rx="7" fill="#6b5a80"/>
+    <!-- 네모난 팔: 옆으로 나왔다가 아래로 꺾인다 -->
+    <path d="M58 104H28Q18 104 18 114V192Q18 202 28 202H44Q54 202 54 192V144H58Z" fill="#8d7a9c"/>
+    <path d="M198 104H228Q238 104 238 114V192Q238 202 228 202H212Q202 202 202 192V144H198Z" fill="#8d7a9c"/>
+    <!-- 머리 꼭지 -->
+    <path d="M114 64C110 50 118 40 136 38C130 46 134 54 138 64Z" fill="#6b5a80"/>
+    <!-- 네모난 얼굴 몸 -->
+    <rect x="54" y="60" width="148" height="168" rx="24" fill="#8d7a9c"/>
+  </g>
+  <!-- 얼룩 -->
+  <g clip-path="url(#maculaIdleBody)">
+    <path d="M54 198Q90 190 128 196Q166 202 202 194V228H54Z" fill="#7a678c"/>
+    <path d="M54 60H202V74C194 74 194 88 186 88C178 88 179 76 168 76C160 76 160 84 150 84C140 84 142 74 130 74C120 74 120 90 110 90C100 90 101 76 90 76C80 76 82 86 72 86C64 86 62 76 54 78Z" fill="#5b4a6b"/>
+    <ellipse cx="66" cy="196" rx="20" ry="14" fill="#8a7468"/>
+    <ellipse cx="188" cy="210" rx="16" ry="11" fill="#5b4a6b"/>
+    <circle cx="186" cy="148" r="7" fill="#8a7468"/>
+    <circle cx="92" cy="214" r="5" fill="#5b4a6b"/>
+    <circle cx="72" cy="128" r="4" fill="#5b4a6b"/>
+  </g>
+  <rect x="24" y="170" width="14" height="12" rx="3" fill="#5b4a6b"/>
+  <rect x="214" y="122" width="16" height="10" rx="3" fill="#8a7468"/>
+  <!-- 볼 -->
+  <ellipse cx="76" cy="164" rx="10" ry="6" fill="#c98aa0" opacity=".55"/>
+  <ellipse cx="180" cy="164" rx="10" ry="6" fill="#c98aa0" opacity=".55"/>
+  <!-- 네모난 눈과 심술난 눈썹 -->
+  <g stroke="#463a52" stroke-width="4" stroke-linejoin="round">
+    <rect x="84" y="104" width="34" height="32" rx="7" fill="#f6efd6"/>
+    <rect x="138" y="104" width="34" height="32" rx="7" fill="#f6efd6"/>
+  </g>
+  <rect x="99" y="116" width="17" height="17" rx="4" fill="#3a2f45"/>
+  <rect x="140" y="116" width="17" height="17" rx="4" fill="#3a2f45"/>
+  <rect x="102" y="119" width="5" height="5" rx="1.500" fill="#fff"/>
+  <rect x="143" y="119" width="5" height="5" rx="1.500" fill="#fff"/>
+  <path d="M80 95L118 106M176 95L138 106" fill="none" stroke="#463a52" stroke-width="9" stroke-linecap="round"/>
+  <!-- 납작한 줄무늬 입 -->
+  <rect x="100" y="160" width="56" height="26" rx="6" fill="#3a2f45"/>
+  <path d="M106 168.500H150M106 177.500H150" fill="none" stroke="#c9bbd6" stroke-width="3.500" stroke-linecap="round"/>
+  <path d="M98 162l-7 6M158 162l7 6" fill="none" stroke="#463a52" stroke-width="4" stroke-linecap="round"/>
+  <!-- 풍기는 탁한 방울 -->
+  <circle cx="34" cy="80" r="7" fill="#7a6488" opacity=".7"/>
+  <circle cx="22" cy="62" r="4" fill="#7a6488" opacity=".55"/>
+  <circle cx="226" cy="86" r="5" fill="#7a6488" opacity=".65"/>
+  <circle cx="238" cy="70" r="3" fill="#7a6488" opacity=".5"/>
+</svg>

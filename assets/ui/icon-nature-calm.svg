@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 성격 얼굴: 느긋한. 반쯤 감긴 눈과 미소. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="25.500" r="20" fill="#2b2233" opacity=".18"/>
+  <circle cx="24" cy="24" r="20" fill="#a8e6cf" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M9 22A15 15 0 0 1 20 9.500" fill="none" stroke="#e0fff2" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 반쯤 감긴 눈: 아래 반만 보이는 눈동자 위에 눈꺼풀 -->
+  <path d="M15 22.300A3 3 0 0 0 21 22.300Z" fill="#3d3558"/>
+  <path d="M27 22.300A3 3 0 0 0 33 22.300Z" fill="#3d3558"/>
+  <path d="M13.500 22.800Q18 20.300 22.500 22.800M25.500 22.800Q30 20.300 34.500 22.800" fill="none" stroke="#3d3558" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="14.500" cy="28.500" rx="2.800" ry="1.800" fill="#ff8f8f" opacity=".6"/>
+  <ellipse cx="33.500" cy="28.500" rx="2.800" ry="1.800" fill="#ff8f8f" opacity=".6"/>
+  <path d="M18.500 30Q24 35 29.500 30" fill="none" stroke="#3d3558" stroke-width="2" stroke-linecap="round"/>
+  <!-- 머리 위에 쉬는 잎 -->
+  <path d="M28 6C31 2 37 2 40 5C37 9 31 9 28 6Z" fill="#7dbb4f" stroke="#2f5a3a" stroke-width="1.600" stroke-linejoin="round"/>
+</svg>

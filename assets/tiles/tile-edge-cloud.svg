@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 가장자리(구름 바다): 네 방향 모두 이어진다. 땅 조각을 둘러싸는 벽으로 쓴다 -->
+  <rect width="64" height="64" fill="#cfdcff"/>
+  <!-- 먼 구름: 타일 경계를 넘는 것은 반대편에 같은 것을 둔다 -->
+  <g fill="#dde6ff">
+    <ellipse cx="0" cy="14" rx="14" ry="7"/>
+    <ellipse cx="64" cy="14" rx="14" ry="7"/>
+    <ellipse cx="34" cy="0" rx="12" ry="6"/>
+    <ellipse cx="34" cy="64" rx="12" ry="6"/>
+    <ellipse cx="30" cy="34" rx="16" ry="7"/>
+  </g>
+  <!-- 가까운 구름 -->
+  <g fill="#f4f7ff">
+    <ellipse cx="18" cy="46" rx="14" ry="6"/>
+    <circle cx="13" cy="42" r="6"/>
+    <circle cx="22" cy="40" r="7"/>
+    <ellipse cx="48" cy="22" rx="11" ry="5"/>
+    <circle cx="45" cy="18" r="5"/>
+    <circle cx="52" cy="18" r="4"/>
+  </g>
+</svg>

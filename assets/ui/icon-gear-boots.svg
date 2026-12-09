@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <!-- 날쌘 신발: 발목에 작은 흰 날개가 달린 하늘색 신발. 기준점: 가운데 (40, 40) -->
+  <!-- 날개 -->
+  <g stroke="#3d3558" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M30 26Q14 14 4 20Q10 24 8 28Q16 28 14 34Q24 34 30 34Z" fill="#fff"/>
+  </g>
+  <path d="M12 22Q20 24 26 28M14 30Q20 30 26 32" fill="none" stroke="#c9dcf0" stroke-width="2" stroke-linecap="round"/>
+  <!-- 신발 -->
+  <path d="M30 10H52V46Q66 46 72 54Q76 60 72 64H26Q24 64 24 60V18Q24 10 30 10Z" fill="#7cc6e8" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 바닥 -->
+  <path d="M22 62H74Q76 70 70 72H28Q22 72 22 66Z" fill="#fff" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 발목 테와 끈 -->
+  <rect x="26" y="8" width="28" height="9" rx="4" fill="#4f9fe8" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M50 30L58 34M50 38L60 42" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M30 24V52" stroke="#c9f0ff" stroke-width="3.500" stroke-linecap="round"/>
+  <!-- 바람 줄 -->
+  <path d="M8 46H18M4 56H16" stroke="#7cc6e8" stroke-width="3" stroke-linecap="round"/>
+</svg>

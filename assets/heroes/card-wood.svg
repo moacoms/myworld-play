@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320">
+  <!-- 나무 능력자, 캐릭터 카드용(어린이 모드 계열). 초안, 딸 확인 전 -->
+  <defs>
+    <linearGradient id="woodBgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0f6"/>
+      <stop offset="1" stop-color="#bfeaa6"/>
+    </linearGradient>
+    <clipPath id="woodSkirtC">
+      <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z"/>
+    </clipPath>
+    <path id="woodPetalC" d="M-8 9C-11 1-7-8 2-9.500C4-7 4.500-5.500 4-3C6.500-3.500 8-3 10-1C9 6 0 11-8 9Z" fill="#ff9ec4" stroke="#c7527f" stroke-width="2" stroke-linejoin="round"/>
+    <path id="woodLeafC" d="M0 0C4-8 14-10 20-5C16 3 6 5 0 0Z" stroke="#234a34" stroke-width="2.200" stroke-linejoin="round"/>
+    <g id="woodFlowerC" stroke="#c7527f" stroke-width="2">
+      <circle cy="-8" r="6.500"/><circle cx="7.600" cy="-2.500" r="6.500"/><circle cx="4.700" cy="6.500" r="6.500"/><circle cx="-4.700" cy="6.500" r="6.500"/><circle cx="-7.600" cy="-2.500" r="6.500"/>
+      <circle r="5" fill="#ffd34d" stroke="none"/>
+    </g>
+  </defs>
+  <!-- 카드 바탕 -->
+  <rect x="4" y="4" width="232" height="312" rx="18" fill="url(#woodBgC)" stroke="#2f8a55" stroke-width="4"/>
+  <rect x="11" y="11" width="218" height="298" rx="12" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="120" cy="128" r="88" fill="#fff" opacity=".4"/>
+  <!-- 날리는 꽃잎과 잎 -->
+  <use href="#woodPetalC" transform="translate(200 70) rotate(20)"/>
+  <use href="#woodPetalC" transform="translate(34 52) rotate(-60) scale(.900)"/>
+  <use href="#woodPetalC" transform="translate(208 214) rotate(100) scale(.800)"/>
+  <use href="#woodPetalC" transform="translate(30 232) rotate(-20) scale(.800)"/>
+  <use href="#woodLeafC" transform="translate(196 150) rotate(-30)" fill="#7dcc6c"/>
+  <use href="#woodLeafC" transform="translate(26 132) rotate(30) scale(.900)" fill="#9bd65f"/>
+  <use href="#woodLeafC" transform="translate(180 36) rotate(160) scale(.800)" fill="#9bd65f"/>
+  <circle cx="60" cy="30" r="2.500" fill="#ff9ec4"/><circle cx="214" cy="118" r="2.500" fill="#7dcc6c"/><circle cx="186" cy="284" r="2.500" fill="#ff9ec4"/>
+  <!-- 발밑 땅 조각 -->
+  <path d="M58 284C68 298 96 303 120 303C144 303 172 298 182 284Z" fill="#b08a6a" stroke="#4a3526" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="284" rx="62" ry="10" fill="#86d16c" stroke="#4a3526" stroke-width="3"/>
+  <g stroke="#234a34" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 양쪽 당고 머리 -->
+    <circle cx="72" cy="72" r="20" fill="#2f8a55"/>
+    <circle cx="168" cy="72" r="20" fill="#2f8a55"/>
+    <path d="M60 68Q63 58 74 57M156 68Q159 58 170 57" fill="none" stroke="#5cb87a" stroke-width="3"/>
+    <!-- 잎처럼 끝이 뻗친 뒷머리 -->
+    <path d="M69.600 112C65 78 91 57.600 120 57.600C149 57.600 175 78 170.400 112C174.600 131 181 146 191.400 156C174.600 165 158 161 149.400 150L90.600 150C82 161 65.400 165 48.600 156C59 146 65.400 131 69.600 112Z" fill="#2f8a55"/>
+    <!-- 다리와 신발 -->
+    <path d="M110 256V278M130 256V278" stroke-width="12"/>
+    <path d="M110 256V278M130 256V278" stroke="#ffe0c8" stroke-width="6.500"/>
+    <ellipse cx="108" cy="281" rx="9" ry="5.500" fill="#2f8a55"/>
+    <ellipse cx="132" cy="281" rx="9" ry="5.500" fill="#2f8a55"/>
+    <!-- 팔: 왼손 위에 꽃이 피어난다 -->
+    <path d="M101 167Q82 186 66 174M139 167Q152 182 156 198" fill="none" stroke-width="13"/>
+    <path d="M101 167Q82 186 66 174M139 167Q152 182 156 198" fill="none" stroke="#ffe0c8" stroke-width="7.500"/>
+    <!-- 치마: 꽃잎 무늬와 흰 치맛단 -->
+    <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z" fill="#ff9ec4"/>
+    <g clip-path="url(#woodSkirtC)" stroke="none">
+      <path d="M120 192C106 206 104 228 120 244C136 228 134 206 120 192Z" fill="#ffb8d6"/>
+      <path d="M96 196C82 214 80 234 90 250C104 240 106 214 96 196Z" fill="#ff86b4"/>
+      <path d="M144 196C158 214 160 234 150 250C136 240 134 214 144 196Z" fill="#ff86b4"/>
+      <path d="M60 252q10-7 20 0t20 0t20 0t20 0t20 0t20 0V274H60Z" fill="#fff0f6"/>
+      <path d="M60 252q10-7 20 0t20 0t20 0t20 0t20 0t20 0" fill="none" stroke="#234a34" stroke-width="2"/>
+    </g>
+    <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z" fill="none"/>
+    <!-- 목, 잎 소매, 윗옷 -->
+    <rect x="113" y="146" width="14" height="14" fill="#ffe0c8"/>
+    <path d="M108 160C98 154 88 158 86 168C94 176 106 172 108 160Z" fill="#7dcc6c"/>
+    <path d="M132 160C142 154 152 158 154 168C146 176 134 172 132 160Z" fill="#9bd65f"/>
+    <path d="M100 158Q120 152 140 158L136 190L104 190Z" fill="#4a9e4a"/>
+    <rect x="103" y="185" width="34" height="8" rx="3" fill="#2f8a55" stroke-width="2.500"/>
+    <!-- 머리 -->
+    <circle cx="120" cy="108" r="44" fill="#ffe0c8"/>
+    <!-- 가운데 가르마 앞머리 -->
+    <path d="M75.600 120A46 46 0 1 1 164.400 120L158 101Q138 106 120 90Q102 106 82 101Z" fill="#2f8a55"/>
+    <path d="M88 84Q100 68 118 66" fill="none" stroke="#5cb87a" stroke-width="3"/>
+    <!-- 머리 장식 잎 -->
+    <path d="M88 82C76 76 62 80 58 92C70 98 84 94 88 82Z" fill="#9bd65f" stroke-width="2.500"/>
+    <path d="M152 82C158 70 172 66 182 70C180 82 166 90 152 82Z" fill="#7dcc6c" stroke-width="2.500"/>
+  </g>
+  <!-- 가슴 문양과 머리 꽃 -->
+  <use href="#woodFlowerC" transform="translate(120 171) scale(.620)" fill="#fff"/>
+  <use href="#woodFlowerC" transform="translate(88 80) scale(1.050)" fill="#ff9ec4"/>
+  <!-- 손 위에 피어난 꽃 -->
+  <g stroke="#234a34" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M62 166V150" fill="none" stroke-width="3"/>
+    <path d="M62 160C56 160 50 156 49 150C55 149 61 153 62 160Z" fill="#7dcc6c"/>
+    <path d="M62 158C68 158 74 154 75 148C69 147 63 151 62 158Z" fill="#9bd65f"/>
+  </g>
+  <use href="#woodFlowerC" transform="translate(62 138) scale(1.150)" fill="#ffc2dc"/>
+  <path d="M40 120Q41.500 127.500 49 129Q41.500 130.500 40 138Q38.500 130.500 31 129Q38.500 127.500 40 120Z" fill="#fff" stroke="#ff9ec4" stroke-width="1"/>
+  <!-- 얼굴 -->
+  <ellipse cx="93" cy="138" rx="6.500" ry="4" fill="#ff8fb0" opacity=".6"/>
+  <ellipse cx="147" cy="138" rx="6.500" ry="4" fill="#ff8fb0" opacity=".6"/>
+  <g id="woodEyeC">
+    <ellipse cx="102" cy="125" rx="7.500" ry="9.500" fill="#1f3a2a"/>
+    <ellipse cx="102" cy="127.500" rx="5" ry="6" fill="#f06a9c"/>
+    <ellipse cx="102" cy="129" rx="2.600" ry="3.200" fill="#1f3a2a"/>
+    <circle cx="104.800" cy="120.500" r="2.800" fill="#fff"/>
+    <circle cx="99" cy="130" r="1.300" fill="#fff"/>
+  </g>
+  <use href="#woodEyeC" x="36"/>
+  <path d="M114.500 141q5.500 5.500 11 0" fill="none" stroke="#234a34" stroke-width="2.200" stroke-linecap="round"/>
+</svg>

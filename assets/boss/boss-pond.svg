@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" width="320" height="192">
+  <!-- 이긴 뒤 맑은 연못. boss-puddle과 같은 자리·모양에 꽃과 연잎. 기준점: 가운데 (160, 96). 바탕 투명 -->
+  <defs>
+    <radialGradient id="bossPondWater" cx=".45" cy=".4" r=".65">
+      <stop offset="0" stop-color="#e0fbff"/><stop offset=".6" stop-color="#8fe0f2"/><stop offset="1" stop-color="#5fc4e6"/>
+    </radialGradient>
+    <g id="bossPondFlower">
+      <circle cx="0" cy="-6" r="6"/><circle cx="6" cy="0" r="6"/><circle cx="0" cy="6" r="6"/><circle cx="-6" cy="0" r="6"/>
+    </g>
+  </defs>
+  <!-- 풀빛 가장자리 -->
+  <path d="M30 98C14 70 44 28 98 20C130 6 182 6 214 18C272 22 310 58 300 96C314 132 270 176 206 176C176 190 130 190 104 178C46 176 6 136 30 98Z" fill="#86d16c" stroke="#3f8a3c" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 맑은 물 -->
+  <path d="M42 98C30 74 58 38 104 32C134 20 180 20 208 30C258 34 290 64 284 96C294 126 258 162 204 162C176 174 134 174 108 164C60 162 22 130 42 98Z" fill="url(#bossPondWater)" stroke="#3d6a78" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85">
+    <path d="M70 72Q86 50 118 44M200 44Q224 46 240 58"/>
+    <ellipse cx="160" cy="104" rx="40" ry="12" opacity=".6"/>
+    <ellipse cx="160" cy="104" rx="70" ry="24" opacity=".35"/>
+  </g>
+  <!-- 연잎과 꽃 -->
+  <path d="M96 126A20 12 0 1 1 116 136L104 128Z" fill="#63b956" stroke="#3f8a3c" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M220 90A16 10 0 1 1 236 98L226 92Z" fill="#7dcc6c" stroke="#3f8a3c" stroke-width="2.500" stroke-linejoin="round"/>
+  <use href="#bossPondFlower" transform="translate(102 122)" fill="#ff9ec4" stroke="#c7527f" stroke-width="1.500"/>
+  <circle cx="102" cy="122" r="3.500" fill="#ffd34d"/>
+  <!-- 가장자리 꽃 -->
+  <g stroke="#c7527f" stroke-width="1.500">
+    <use href="#bossPondFlower" transform="translate(34 70) scale(.8)" fill="#ff9ec4"/>
+    <use href="#bossPondFlower" transform="translate(286 126) scale(.8)" fill="#ffe066" stroke="#d4a020"/>
+    <use href="#bossPondFlower" transform="translate(60 160) scale(.7)" fill="#fff" stroke="#b0a0c0"/>
+    <use href="#bossPondFlower" transform="translate(250 30) scale(.7)" fill="#ff9ec4"/>
+    <use href="#bossPondFlower" transform="translate(150 12) scale(.6)" fill="#ffe066" stroke="#d4a020"/>
+  </g>
+  <g fill="#ffd34d">
+    <circle cx="34" cy="70" r="2.500"/><circle cx="286" cy="126" r="2.500" fill="#ff9a3a"/><circle cx="60" cy="160" r="2"/><circle cx="250" cy="30" r="2"/><circle cx="150" cy="12" r="1.800" fill="#ff9a3a"/>
+  </g>
+</svg>

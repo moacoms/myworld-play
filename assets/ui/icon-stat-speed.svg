@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- 능력치 아이콘: 빠르기. 옆에서 본 낮은 신발에 작은 날개, 뒤로 바람 줄. 기준점: 가운데 (20, 20) -->
+  <path d="M2 18H8M1 25H7M3 32H8" fill="none" stroke="#7cc6e8" stroke-width="2.200" stroke-linecap="round"/>
+  <!-- 신발 -->
+  <path d="M12 16Q12 12 16 12H22Q24 12 24 15Q24 20 30 22Q38 24 38 29V31H12Z" fill="#7cc6e8" stroke="#3d3558" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M11 30H39Q39 35 35 35H14Q11 35 11 32Z" fill="#fff" stroke="#3d3558" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M25 21L28 18M28 23L31 20" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/>
+  <!-- 날개 -->
+  <path d="M15 15Q6 6 2 10Q6 12 5 14Q9 14 8 17Q12 17 15 19Z" fill="#fff" stroke="#3d3558" stroke-width="1.800" stroke-linejoin="round"/>
+</svg>

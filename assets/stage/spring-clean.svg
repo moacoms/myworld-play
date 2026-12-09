@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 맑은 샘(얼룩 샘을 닦은 모습). 기준점: 가운데 (64, 70) -->
+  <defs>
+    <radialGradient id="springCleanWater" cx=".5" cy=".4" r=".6">
+      <stop offset="0" stop-color="#e0fbff"/><stop offset=".6" stop-color="#8fe0f2"/><stop offset="1" stop-color="#5fc4e6"/>
+    </radialGradient>
+    <path id="springCleanStar" d="M0-6Q1-1 6 0Q1 1 0 6Q-1 1-6 0Q-1-1 0-6Z"/>
+    <g id="springCleanFlower"><circle cy="-4" r="3"/><circle cx="3.800" cy="-1.200" r="3"/><circle cx="2.400" cy="3.200" r="3"/><circle cx="-2.400" cy="3.200" r="3"/><circle cx="-3.800" cy="-1.200" r="3"/><circle r="2.200" fill="#ffd34d" stroke="none"/></g>
+  </defs>
+  <path d="M10 74C6 56 22 44 38 44C48 34 80 34 92 44C110 42 124 58 118 76C124 92 108 106 90 102C78 112 50 112 40 102C22 106 6 92 10 74Z" fill="#7dcc6c" stroke="#3f8a3c" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="64" cy="74" rx="42" ry="25" fill="#d4c8b4" stroke="#5a4a3e" stroke-width="3"/>
+  <ellipse cx="64" cy="74" rx="33" ry="18" fill="url(#springCleanWater)" stroke="#3d6a78" stroke-width="2.500"/>
+  <g fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".9">
+    <path d="M40 72Q44 64 54 62"/><ellipse cx="68" cy="78" rx="12" ry="5"/>
+  </g>
+  <!-- 돌 -->
+  <g stroke="#5a4a3e" stroke-width="2.500" stroke-linejoin="round">
+    <ellipse cx="30" cy="68" rx="9" ry="7" fill="#e6dccb"/><ellipse cx="98" cy="70" rx="9" ry="7" fill="#cfe6e4"/>
+    <ellipse cx="48" cy="54" rx="9" ry="6" fill="#cfe6e4"/><ellipse cx="80" cy="54" rx="10" ry="6" fill="#e6dccb"/>
+    <ellipse cx="42" cy="92" rx="11" ry="7" fill="#f2ecdf"/><ellipse cx="84" cy="93" rx="11" ry="7" fill="#e6dccb"/><ellipse cx="63" cy="98" rx="10" ry="6.500" fill="#cfe6e4"/>
+  </g>
+  <!-- 연잎과 둘레의 꽃 -->
+  <path d="M74 68A8 5 0 1 1 68 64L72 68Z" fill="#7dcc6c" stroke="#3f8a3c" stroke-width="1.800" stroke-linejoin="round"/>
+  <use href="#springCleanFlower" transform="translate(20 86)" fill="#ff9ec4" stroke="#c7527f" stroke-width="1.200"/>
+  <use href="#springCleanFlower" transform="translate(106 54) scale(.900)" fill="#fff" stroke="#b9a8d6" stroke-width="1.200"/>
+  <use href="#springCleanFlower" transform="translate(104 92) scale(.800)" fill="#ffc2dc" stroke="#c7527f" stroke-width="1.200"/>
+  <use href="#springCleanFlower" transform="translate(26 54) scale(.750)" fill="#fff" stroke="#b9a8d6" stroke-width="1.200"/>
+  <g fill="#fff" stroke="#7fc8d8" stroke-width=".800">
+    <use href="#springCleanStar" transform="translate(64 40)"/><use href="#springCleanStar" transform="translate(88 30) scale(.700)"/><use href="#springCleanStar" transform="translate(58 76) scale(.700)"/>
+  </g>
+</svg>

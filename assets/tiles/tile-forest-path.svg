@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 큰 숲 길: 시작 땅 흙길보다 짙은 숲 흙. 가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#c9a274"/>
+  <ellipse cx="22" cy="22" rx="12" ry="6" fill="#d4af82"/>
+  <ellipse cx="42" cy="46" rx="13" ry="6" fill="#d4af82"/>
+  <g fill="#a8845a">
+    <ellipse cx="46" cy="18" rx="4" ry="2.500"/>
+    <ellipse cx="16" cy="44" rx="3.500" ry="2.200"/>
+    <ellipse cx="33" cy="33" rx="2.500" ry="1.600"/>
+    <circle cx="54" cy="54" r="1.500"/>
+    <circle cx="12" cy="12" r="1.500"/>
+    <circle cx="28" cy="55" r="1.200"/>
+  </g>
+  <ellipse cx="45" cy="17.200" rx="2" ry="1" fill="#bd9668"/>
+  <!-- 떨어진 잎과 이끼 -->
+  <path d="M38 28C41 25 46 25 48 27C45 31 41 31 38 28Z" fill="#6ab868"/>
+  <path d="M14 26C16 23 20 23 22 25C19 28 16 28 14 26Z" fill="#5aa860"/>
+  <circle cx="24" cy="50" r="1.800" fill="#6ab868"/>
+</svg>

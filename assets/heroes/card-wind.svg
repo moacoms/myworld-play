@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320">
+  <!-- 바람 능력자, 캐릭터 카드용(어린이 모드 계열) -->
+  <defs>
+    <linearGradient id="windBgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6f9ff"/>
+      <stop offset="1" stop-color="#bfeed6"/>
+    </linearGradient>
+    <clipPath id="windSkirtC">
+      <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z"/>
+    </clipPath>
+    <g id="windCloudC" fill="#fff">
+      <ellipse cx="0" cy="0" rx="22" ry="9"/>
+      <circle cx="-8" cy="-6" r="9"/>
+      <circle cx="6" cy="-9" r="11"/>
+    </g>
+    <path id="windLeafC" d="M0 0C3-8 12-9 16-4C11 2 4 3 0 0Z" fill="#7dd67a" stroke="#2f4a4a" stroke-width="2" stroke-linejoin="round"/>
+  </defs>
+  <!-- 카드 바탕 -->
+  <rect x="4" y="4" width="232" height="312" rx="18" fill="url(#windBgC)" stroke="#3fae8a" stroke-width="4"/>
+  <rect x="11" y="11" width="218" height="298" rx="12" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="120" cy="128" r="88" fill="#fff" opacity=".4"/>
+  <!-- 구름, 바람결, 나뭇잎 -->
+  <use href="#windCloudC" transform="translate(48 46)" opacity=".9"/>
+  <use href="#windCloudC" transform="translate(196 268) scale(.9)" opacity=".9"/>
+  <g fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round">
+    <path d="M22 226C52 212 76 232 60 244C50 251 42 238 53 235"/>
+    <path d="M156 34C180 26 208 34 212 52C214 62 200 64 200 55"/>
+    <path d="M184 206C202 204 216 214 214 226"/>
+    <path d="M26 104C34 98 44 98 50 104"/>
+  </g>
+  <use href="#windLeafC" transform="translate(196 112) rotate(-20)"/>
+  <use href="#windLeafC" transform="translate(30 270) rotate(15) scale(.9)"/>
+  <use href="#windLeafC" transform="translate(70 28) rotate(30) scale(.7)"/>
+  <!-- 발밑 땅 조각 -->
+  <path d="M58 284C68 298 96 303 120 303C144 303 172 298 182 284Z" fill="#b08a6a" stroke="#2f4a4a" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="284" rx="62" ry="10" fill="#86d16c" stroke="#2f4a4a" stroke-width="3"/>
+  <g stroke="#2f4a4a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 날개처럼 뻗친 옆머리 -->
+    <path id="windTuftC" d="M86 114C62 114 40 100 30 78C44 86 54 86 62 84C50 74 46 62 46 50C60 64 76 72 92 74Z" fill="#c9f5e3"/>
+    <use href="#windTuftC" transform="matrix(-1 0 0 1 240 0)"/>
+    <!-- 휘날리는 목도리 -->
+    <path d="M102 158C82 148 64 162 44 150C36 146 28 148 22 156C30 160 36 168 46 170C64 174 82 164 102 172Z" fill="#fff"/>
+    <!-- 다리와 신발 -->
+    <path d="M110 256V278M130 256V278" stroke-width="12"/>
+    <path d="M110 256V278M130 256V278" stroke="#ffe0c8" stroke-width="6.500"/>
+    <ellipse cx="108" cy="281" rx="9" ry="5.500" fill="#2f7f73"/>
+    <ellipse cx="132" cy="281" rx="9" ry="5.500" fill="#2f7f73"/>
+    <!-- 팔: 오른손으로 바람을 일으킨다 -->
+    <path d="M101 170Q88 184 84 200M139 167Q158 176 166 160" fill="none" stroke-width="13"/>
+    <path d="M101 170Q88 184 84 200M139 167Q158 176 166 160" fill="none" stroke="#ffe0c8" stroke-width="7.500"/>
+    <!-- 치마: 깃털처럼 겹친 층 -->
+    <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z" fill="#eafff6"/>
+    <g clip-path="url(#windSkirtC)" stroke-width="2">
+      <path d="M50 186H190V240q-10 12-20 0q-10 12-20 0q-10 12-20 0q-10 12-20 0q-10 12-20 0q-10 12-20 0q-10 12-20 0Z" fill="#9be8c8"/>
+      <path d="M60 186H180V216q-10 12-20 0q-10 12-20 0q-10 12-20 0q-10 12-20 0q-10 12-20 0q-10 12-20 0Z" fill="#4fc9a0"/>
+    </g>
+    <path d="M104 190L136 190L168 258q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0q-8 10-16 0Z" fill="none"/>
+    <!-- 목, 소매, 윗옷 -->
+    <rect x="113" y="146" width="14" height="14" fill="#ffe0c8"/>
+    <circle cx="100" cy="167" r="9" fill="#9be8c8"/>
+    <circle cx="140" cy="167" r="9" fill="#9be8c8"/>
+    <path d="M100 160Q120 154 140 160L136 190L104 190Z" fill="#35b08a"/>
+    <rect x="103" y="185" width="34" height="8" rx="3" fill="#eafff6" stroke-width="2.500"/>
+    <!-- 가슴 문양: 소용돌이 -->
+    <path d="M118 174a2.500 2.500 0 0 1 5 0a5 5 0 0 1-10 0a7.500 7.500 0 0 1 15 0" fill="none" stroke="#fff" stroke-width="2.800"/>
+    <!-- 목도리 매듭 -->
+    <path d="M99 152Q120 164 141 152L141 162Q120 174 99 162Z" fill="#fff"/>
+    <!-- 머리 -->
+    <circle cx="120" cy="108" r="44" fill="#ffe0c8"/>
+    <!-- 옆으로 넘긴 앞머리 -->
+    <path d="M75.600 120A46 46 0 1 1 164.400 120L160 104Q126 106 102 80Q98 98 82 104Z" fill="#c9f5e3"/>
+    <!-- 머리 위 바람결 -->
+    <path d="M118 62C116 42 140 36 142 50C143 59 131 60 131 52" fill="none" stroke-width="11"/>
+    <path d="M118 62C116 42 140 36 142 50C143 59 131 60 131 52" fill="none" stroke="#8fe3c0" stroke-width="5"/>
+  </g>
+  <!-- 손끝의 바람결 -->
+  <path d="M176 150C190 140 204 150 198 160C194 166 186 160 191 156" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/>
+  <path d="M172 136C180 128 190 126 198 130" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/>
+  <!-- 얼굴 -->
+  <ellipse cx="93" cy="138" rx="6.500" ry="4" fill="#ff9fb5" opacity=".6"/>
+  <ellipse cx="147" cy="138" rx="6.500" ry="4" fill="#ff9fb5" opacity=".6"/>
+  <g id="windEyeC">
+    <ellipse cx="102" cy="125" rx="7.500" ry="9.500" fill="#24403c"/>
+    <ellipse cx="102" cy="127.500" rx="5" ry="6" fill="#3fc9a0"/>
+    <ellipse cx="102" cy="129" rx="2.600" ry="3.200" fill="#24403c"/>
+    <circle cx="104.800" cy="120.500" r="2.800" fill="#fff"/>
+    <circle cx="99" cy="130" r="1.300" fill="#fff"/>
+  </g>
+  <use href="#windEyeC" x="36"/>
+  <path d="M113 140q3.500 5 7 0q3.500 5 7 0" fill="none" stroke="#2f4a4a" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- 대장 마쿨라, 덩이: 두 손을 앞으로 모아 내밀고 얼룩 덩이를 만든다. 손 가운데 (128, 168) = 발밑에서 80 위.
+       머리·어깨 자리는 idle과 같다. 기준점: 발밑 가운데 (128, 248) -->
+  <defs>
+    <clipPath id="maculaPushBody"><rect x="54" y="60" width="148" height="168" rx="24"/></clipPath>
+    <radialGradient id="maculaPushGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e6d6f7"/><stop offset=".6" stop-color="#b79ad0" stop-opacity=".6"/><stop offset="1" stop-color="#b79ad0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="128" cy="248" rx="84" ry="8" fill="#2b2233" opacity=".2"/>
+  <g stroke="#463a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="76" y="214" width="34" height="32" rx="7" fill="#6b5a80"/>
+    <rect x="146" y="214" width="34" height="32" rx="7" fill="#6b5a80"/>
+    <path d="M114 64C110 50 118 40 136 38C130 46 134 54 138 64Z" fill="#6b5a80"/>
+    <rect x="54" y="60" width="148" height="168" rx="24" fill="#8d7a9c"/>
+  </g>
+  <g clip-path="url(#maculaPushBody)">
+    <path d="M54 198Q90 190 128 196Q166 202 202 194V228H54Z" fill="#7a678c"/>
+    <path d="M54 60H202V74C194 74 194 88 186 88C178 88 179 76 168 76C160 76 160 84 150 84C140 84 142 74 130 74C120 74 120 90 110 90C100 90 101 76 90 76C80 76 82 86 72 86C64 86 62 76 54 78Z" fill="#5b4a6b"/>
+    <ellipse cx="66" cy="206" rx="20" ry="14" fill="#8a7468"/>
+    <ellipse cx="190" cy="212" rx="16" ry="11" fill="#5b4a6b"/>
+    <circle cx="72" cy="128" r="4" fill="#5b4a6b"/>
+  </g>
+  <!-- 볼을 부풀리고 뾰족 내민 입 -->
+  <ellipse cx="74" cy="150" rx="13" ry="9" fill="#c98aa0" opacity=".6"/>
+  <ellipse cx="182" cy="150" rx="13" ry="9" fill="#c98aa0" opacity=".6"/>
+  <g stroke="#463a52" stroke-width="4" stroke-linejoin="round">
+    <rect x="84" y="104" width="34" height="32" rx="7" fill="#f6efd6"/>
+    <rect x="138" y="104" width="34" height="32" rx="7" fill="#f6efd6"/>
+  </g>
+  <rect x="103" y="118" width="15" height="15" rx="4" fill="#3a2f45"/>
+  <rect x="138" y="118" width="15" height="15" rx="4" fill="#3a2f45"/>
+  <rect x="106" y="121" width="4.500" height="4.500" rx="1.200" fill="#fff"/>
+  <rect x="141" y="121" width="4.500" height="4.500" rx="1.200" fill="#fff"/>
+  <path d="M80 95L118 106M176 95L138 106" fill="none" stroke="#463a52" stroke-width="9" stroke-linecap="round"/>
+  <rect x="119" y="140" width="18" height="12" rx="6" fill="#3a2f45"/>
+  <!-- 앞으로 내민 두 팔과 모은 손 -->
+  <g stroke="#463a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="#8d7a9c">
+    <path d="M58 106H32Q22 106 22 116V150Q22 162 34 164L94 180V156L60 144Z"/>
+    <path d="M198 106H224Q234 106 234 116V150Q234 162 222 164L162 180V156L196 144Z"/>
+    <rect x="86" y="150" width="42" height="40" rx="9"/>
+    <rect x="128" y="150" width="42" height="40" rx="9"/>
+  </g>
+  <rect x="28" y="124" width="12" height="10" rx="3" fill="#5b4a6b"/>
+  <!-- 손 앞에 모이는 얼룩 덩이 -->
+  <circle cx="128" cy="168" r="36" fill="url(#maculaPushGlow)"/>
+  <circle cx="128" cy="170" r="17" fill="#7a5a8f" stroke="#463a52" stroke-width="3.500"/>
+  <ellipse cx="122" cy="164" rx="5" ry="3.500" fill="#fff" opacity=".45"/>
+  <path d="M84 156l-12-6M172 156l12-6M128 128v-6" fill="none" stroke="#b79ad0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="34" cy="80" r="7" fill="#7a6488" opacity=".7"/>
+  <circle cx="226" cy="86" r="5" fill="#7a6488" opacity=".65"/>
+</svg>

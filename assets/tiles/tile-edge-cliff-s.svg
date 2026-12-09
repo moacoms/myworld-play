@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 가장자리(남쪽 낭떠러지): 땅의 아래쪽 끝에 둔다. 좌우로 이어지고, 아래는 투명하게 사라진다 -->
+  <defs>
+    <linearGradient id="cliffRock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b79a86"/>
+      <stop offset=".6" stop-color="#9a80a6"/>
+      <stop offset="1" stop-color="#9a80a6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- 바위 벽 -->
+  <rect y="8" width="64" height="52" fill="url(#cliffRock)"/>
+  <g fill="none" stroke="#7d6688" stroke-width="2" stroke-linecap="round" opacity=".7">
+    <path d="M0 28q8-4 16 0t16 0t16 0t16 0"/>
+    <path d="M12 28v8M40 26v9M26 18v8M54 17v9"/>
+  </g>
+  <g fill="#cdb39e" opacity=".8">
+    <path d="M6 20h10v4H6ZM34 19h12v4H34Z"/>
+  </g>
+  <!-- 풀 처마 -->
+  <path d="M0 0H64V15q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0Z" fill="#5fb552"/>
+  <path d="M0 0H64V11q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0q-4 6-8 0Z" fill="#86d16c"/>
+  <!-- 아래쪽 구름 -->
+  <g fill="#fff" opacity=".9">
+    <circle cx="0" cy="54" r="9"/>
+    <circle cx="16" cy="57" r="8"/>
+    <circle cx="32" cy="53" r="9"/>
+    <circle cx="48" cy="57" r="8"/>
+    <circle cx="64" cy="54" r="9"/>
+    <rect y="58" width="64" height="6"/>
+  </g>
+</svg>

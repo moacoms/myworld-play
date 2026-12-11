@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- 펫 놀이터: 낮은 울타리 안에 잎 지붕 미끄럼틀과 공, 울타리 기둥 위 눈꽃 수정 하나. building-berry-garden과 같은 정면 시점. 기준점: 아래쪽 가운데 (96, 188) -->
+  <defs>
+    <g id="playgroundPost" stroke="#4a3526" stroke-width="3" stroke-linejoin="round">
+      <path d="M-6 0V-26L0-33L6-26V0Z" fill="#e8b47e"/>
+      <path d="M-2-24V-4" fill="none" stroke="#f6d8ae" stroke-width="2.500" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <ellipse cx="96" cy="180" rx="86" ry="9" fill="#2b2233" opacity=".2"/>
+  <!-- 뒤쪽 울타리 -->
+  <g transform="translate(0 -72)">
+    <path d="M28 166H164M28 176H164" fill="none" stroke="#4a3526" stroke-width="7" stroke-linecap="round"/>
+    <path d="M28 166H164M28 176H164" fill="none" stroke="#c98a55" stroke-width="3" stroke-linecap="round"/>
+    <use href="#playgroundPost" transform="translate(30 182) scale(.850)"/><use href="#playgroundPost" transform="translate(63 182) scale(.850)"/>
+    <use href="#playgroundPost" transform="translate(96 182) scale(.850)"/><use href="#playgroundPost" transform="translate(129 182) scale(.850)"/>
+    <use href="#playgroundPost" transform="translate(162 182) scale(.850)"/>
+  </g>
+  <!-- 마당: 풀밭에 모래 자리 -->
+  <path d="M26 108H166L180 178H12Z" fill="#86d16c" stroke="#3f7a3c" stroke-width="3.500" stroke-linejoin="round"/>
+  <ellipse cx="96" cy="150" rx="52" ry="16" fill="#edcb95" stroke="#c99f66" stroke-width="2.500"/>
+  <path d="M44 130q6-3 12 0M138 126q6-3 12 0M36 164q5-2.500 10 0" fill="none" stroke="#63b956" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 미끄럼틀: 왼쪽 사다리 탑, 오른쪽으로 내려오는 하늘색 판 -->
+  <g stroke="#4a3526" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M52 150V90M68 150V90" stroke="#c98a55" stroke-width="7"/>
+    <path d="M52 150V90M68 150V90" stroke="#4a3526" stroke-width="3" fill="none"/>
+    <path d="M52 104H68M52 118H68M52 132H68" fill="none" stroke="#c98a55" stroke-width="4"/>
+    <!-- 미끄럼판 -->
+    <path d="M60 84H84C92 84 96 88 100 96L128 142C130 146 128 150 124 150H110C106 150 104 148 102 144L78 104C76 100 72 98 68 98H60Z" fill="#8fe0f2"/>
+    <path d="M66 92L84 92C90 92 92 94 94 98L118 140" fill="none" stroke="#fff" stroke-width="3"/>
+    <!-- 잎 지붕 -->
+    <path d="M40 86C44 70 76 70 80 86Z" fill="#56b05c" stroke="#2f5a3a"/>
+    <path d="M46 84C50 76 70 76 74 84" fill="none" stroke="#7dcc6c" stroke-width="2.500"/>
+    <circle cx="60" cy="70" r="4" fill="#ff9ec4" stroke="#c7527f" stroke-width="2"/>
+  </g>
+  <!-- 공 (분홍과 크림 줄무늬) -->
+  <g stroke="#3d3558" stroke-width="3">
+    <circle cx="146" cy="148" r="14" fill="#fff0cc"/>
+    <path d="M132 148A14 14 0 0 1 160 148" fill="#ff9ec4" stroke="none"/>
+    <path d="M132 148H160" stroke-width="2"/>
+    <circle cx="146" cy="148" r="14" fill="none"/>
+  </g>
+  <circle cx="140" cy="140" r="2.500" fill="#fff"/>
+  <!-- 기둥 위 수정 -->
+  <g stroke="#2a3a5c" stroke-width="2" stroke-linejoin="round">
+    <path d="M160 108L158 92L164 80L170 92L168 108Z" fill="#9ad8f2"/>
+    <path d="M164 80L170 92L168 108L164 106Z" fill="#c3b0f5"/>
+  </g>
+  <path d="M162 102L163 90" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/>
+  <!-- 앞쪽 울타리 -->
+  <path d="M14 162H178M14 174H178" fill="none" stroke="#4a3526" stroke-width="8" stroke-linecap="round"/>
+  <path d="M14 162H178M14 174H178" fill="none" stroke="#c98a55" stroke-width="3.500" stroke-linecap="round"/>
+  <use href="#playgroundPost" transform="translate(16 182)"/><use href="#playgroundPost" transform="translate(48 182)"/>
+  <use href="#playgroundPost" transform="translate(80 182)"/><use href="#playgroundPost" transform="translate(112 182)"/>
+  <use href="#playgroundPost" transform="translate(144 182)"/><use href="#playgroundPost" transform="translate(176 182)"/>
+  <!-- 울타리의 발자국 팻말 -->
+  <g stroke="#4a3526" stroke-width="2.500" stroke-linejoin="round">
+    <rect x="86" y="140" width="22" height="18" rx="4" fill="#fff7e0"/>
+  </g>
+  <g fill="#f08aa0">
+    <ellipse cx="97" cy="152" rx="3.500" ry="3"/><circle cx="92" cy="147" r="1.600"/><circle cx="96" cy="145" r="1.600"/><circle cx="100" cy="145.500" r="1.600"/><circle cx="103" cy="148" r="1.400"/>
+  </g>
+</svg>

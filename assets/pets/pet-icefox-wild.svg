@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 얼음여우 얼룩진 모습: pet-icefox와 같은 실루엣에 탁한 얼룩이 묻고 놀란 표정. 빛과 반짝임은 꺼지고 꼬리 결정도 흐리다. 기준점: 발밑 가운데 (48, 88) -->
+  <ellipse cx="48" cy="89" rx="19" ry="4" fill="#2b2233" opacity=".2"/>
+  <g stroke="#463a52" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 82C70 86 84 80 88 66C90 56 87 46 80 40C76 42 72 44 70 48C68 56 64 64 62 72C61 76 60 79 60 82Z" fill="#d2cad6"/>
+    <path d="M66 78C76 78 82 70 84 60" fill="none" stroke="#b8aec0" stroke-width="3.500"/>
+    <path d="M80 44L75 35L80 22L86 33L84 44Z" fill="#9aa6b0" stroke-width="2.200"/>
+    <path d="M80 22L86 33L84 44L80 43Z" fill="#7e8a96" stroke-width="2.200"/>
+    <path d="M73 40L70 33L74 28L77 35Z" fill="#a89cb8" stroke-width="1.800"/>
+  </g>
+  <g stroke="#463a52" stroke-width="2.500" stroke-linejoin="round">
+    <ellipse cx="40" cy="86" rx="6.500" ry="3.500" fill="#d2cad6"/>
+    <ellipse cx="56" cy="86" rx="6.500" ry="3.500" fill="#d2cad6"/>
+  </g>
+  <path d="M38 87.500v-2M40.500 87.500v-2M54 87.500v-2M56.500 87.500v-2" fill="none" stroke="#463a52" stroke-width="1.200" stroke-linecap="round"/>
+  <g stroke="#463a52" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M33 84C30 72 36 60 48 60C60 60 66 72 63 84Z" fill="#d2cad6"/>
+    <path d="M31 36L22 10L45 28Z" fill="#d2cad6"/>
+    <path d="M65 36L74 10L51 28Z" fill="#d2cad6"/>
+    <path d="M30 42C26 42 24 46 26 48C23 50 23 54 26 55C24 58 27 62 31 60C34 58 34 52 33 48C33 45 32 43 30 42Z" fill="#d2cad6"/>
+    <path d="M66 42C70 42 72 46 70 48C73 50 73 54 70 55C72 58 69 62 65 60C62 58 62 52 63 48C63 45 64 43 66 42Z" fill="#d2cad6"/>
+    <ellipse cx="48" cy="45" rx="20" ry="16" fill="#d2cad6"/>
+  </g>
+  <path d="M32 32L27 18L40 29Z" fill="#b8aec0"/>
+  <path d="M64 32L69 18L56 29Z" fill="#b8aec0"/>
+  <path d="M22 10L26 21L34 19Z" fill="#8a9aa8" stroke="#463a52" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M74 10L70 21L62 19Z" fill="#8a9aa8" stroke="#463a52" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M38 66C40 62 44 65 48 63C52 65 56 62 58 66" fill="none" stroke="#b8aec0" stroke-width="2.200" stroke-linecap="round"/>
+  <path d="M40 52C40 48 44 46 48 46C52 46 56 48 56 52C56 57 52 59 48 59C44 59 40 57 40 52Z" fill="#c2bac8"/>
+  <!-- 얼룩 -->
+  <g fill="#7a6488">
+    <path d="M36 72C40 67 48 69 47 75C50 79 45 84 40 82C36 83 33 77 36 72Z"/>
+    <path d="M54 64C57 60 63 62 62 67C61 71 55 72 53 69C51 67 52 65 54 64Z"/>
+    <path d="M30 40C34 36 40 38 39 43C36 46 32 44 30 40Z" fill="#5f4d70"/>
+    <circle cx="61" cy="37" r="2.600"/>
+    <ellipse cx="78" cy="70" rx="3.500" ry="2.500" fill="#8a7468"/>
+    <path d="M66 22C69 20 72 22 71 25C69 27 66 26 66 22Z" fill="#5f4d70"/>
+    <circle cx="26" cy="54" r="2" fill="#8a7468"/>
+  </g>
+  <g transform="translate(48 34)" fill="none" stroke="#8a9aa8" stroke-width="1.600" stroke-linecap="round">
+    <path d="M0-4V4M-3.500-2L3.500 2M-3.500 2L3.500-2"/>
+  </g>
+  <!-- 놀란 얼굴 -->
+  <g stroke="#463a52" stroke-width="1.800">
+    <circle cx="41" cy="45" r="6" fill="#fff"/>
+    <circle cx="55" cy="45" r="6" fill="#fff"/>
+  </g>
+  <circle cx="41" cy="45.500" r="2.300" fill="#3a2f45"/>
+  <circle cx="55" cy="45.500" r="2.300" fill="#3a2f45"/>
+  <path d="M35 36l5-2M61 36l-5-2" fill="none" stroke="#463a52" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45.500 52L50.500 52L48 55Z" fill="#463a52"/>
+  <ellipse cx="48" cy="58.500" rx="2.400" ry="2.600" fill="#3a2f45"/>
+  <!-- 땀방울과 떨림 -->
+  <path d="M80 48C83 52 84 54 84 56A4 4 0 0 1 76 56C76 54 78 52 80 48Z" fill="#a8e0ff" stroke="#4f9fe8" stroke-width="1.200"/>
+  <path d="M12 54q-3 3 0 6M8 64q-3 3 0 6" fill="none" stroke="#463a52" stroke-width="1.800" stroke-linecap="round" opacity=".7"/>
+</svg>

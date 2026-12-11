@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 눈 덮인 시든 덩굴 싹: sprout-wilted와 같은 모양에 눈이 얹혔다. 전나무 벽에 붙어 고개를 숙였다. 기준점: 아래쪽 가운데 (32, 60) -->
+  <ellipse cx="32" cy="58" rx="18" ry="4" fill="#2b2233" opacity=".2"/>
+  <path d="M16 58C16 50 24 46 32 46C40 46 48 50 48 58Z" fill="#dce7f3" stroke="#4a5a70" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M20 52Q26 48 34 48" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M32 52C30 38 26 24 36 16C44 10 52 16 50 26" stroke="#4a5a34" stroke-width="8"/>
+    <path d="M32 52C30 38 26 24 36 16C44 10 52 16 50 26" stroke="#a8b86a" stroke-width="4"/>
+  </g>
+  <g stroke="#4a5a34" stroke-width="2.200" stroke-linejoin="round">
+    <path d="M50 26C56 30 58 38 54 44C48 40 46 32 50 26Z" fill="#c9cf7a"/>
+    <path d="M50 26C44 30 42 38 44 43C50 40 52 32 50 26Z" fill="#b5c26e"/>
+    <path d="M30 36C22 36 16 40 14 47C21 49 28 44 30 36Z" fill="#b5c26e"/>
+    <path d="M31 28C24 24 17 25 13 30C19 35 27 34 31 28Z" fill="#c9cf7a"/>
+  </g>
+  <path d="M17 44Q22 42 26 39M17 30Q22 31 27 29.500" fill="none" stroke="#4a5a34" stroke-width="1.400" stroke-linecap="round"/>
+  <!-- 얹힌 눈 -->
+  <g fill="#f4f8ff" stroke="#9fb8cc" stroke-width="1.600" stroke-linejoin="round">
+    <path d="M33 16C36 10 44 9 48 13C47 17 41 19 36 18C34 18 33 17 33 16Z"/>
+    <path d="M14 29C17 24 24 24 28 27C26 30 20 31 16 30Z"/>
+    <path d="M48 28C52 28 55 31 55 35C52 35 49 33 48 30Z"/>
+  </g>
+  <path d="M36 13q4-1.500 8 0" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round"/>
+  <!-- 떨어지는 마른 잎 -->
+  <path d="M54 52C57 49 61 50 62 53C59 56 56 55 54 52Z" fill="#d9c98a" stroke="#4a5a34" stroke-width="1.500" stroke-linejoin="round"/>
+  <circle cx="10" cy="40" r="1.200" fill="#fff"/><circle cx="58" cy="20" r="1" fill="#fff"/>
+</svg>

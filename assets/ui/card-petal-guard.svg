@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "꽃잎 방패" (방패 묶음): 분홍 꽃잎 넷이 봉오리처럼 하트를 감싸 지킨다. 밖에서 날아온 작은 얼룩이 꽃잎에 톡 튕긴다. 틀: 방패 묶음 주황 테 + 방패 배지. 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#f59a3c" stroke="#6a3f1e" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#fff1dc" stroke="#6a3f1e" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 지키는 빛 -->
+  <circle cx="62" cy="64" r="36" fill="#fff" opacity=".7"/>
+  <!-- 뒤 꽃잎 둘 -->
+  <g fill="#ffb8d4" stroke="#c7527f" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M62 96C40 96 26 80 30 52C38 50 50 56 56 66Z"/>
+    <path d="M62 96C84 96 98 80 94 52C86 50 74 56 68 66Z"/>
+  </g>
+  <!-- 하트 -->
+  <path d="M62 84C48 74 42 66 42 57C42 48 54 44 62 54C70 44 82 48 82 57C82 66 76 74 62 84Z" fill="#ff7a8a" stroke="#8a2f3f" stroke-width="2.800" stroke-linejoin="round"/>
+  <path d="M48 56C48 52 51 50 54 51" fill="none" stroke="#ffd0d6" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 앞 꽃잎 둘 (하트 아래를 감싼다) -->
+  <g fill="#ff9ec4" stroke="#c7527f" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M62 98C46 98 34 90 34 74C46 72 58 80 64 92Z"/>
+    <path d="M62 98C78 98 90 90 90 74C78 72 66 80 60 92Z"/>
+  </g>
+  <path d="M40 80Q46 86 54 89M84 80Q78 86 70 89" fill="none" stroke="#fff0f6" stroke-width="2" stroke-linecap="round"/>
+  <!-- 위 꽃잎 하나 (머리 위를 덮는다) -->
+  <path d="M62 24C72 28 76 38 70 46C66 42 58 42 54 46C48 38 52 28 62 24Z" fill="#ff9ec4" stroke="#c7527f" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M58 32Q61 29 65 29" fill="none" stroke="#fff0f6" stroke-width="2" stroke-linecap="round"/>
+  <!-- 튕겨 나는 얼룩과 톡 -->
+  <path d="M98 30C96 27 99 23 103 24C106 22 110 25 108 29C110 32 107 35 104 34C101 36 97 34 98 30Z" fill="#a894b8" stroke="#3d3558" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="none" stroke="#f59a3c" stroke-width="2.500" stroke-linecap="round">
+    <path d="M88 40L92 37M86 34L88 30M92 45L96 45"/>
+  </g>
+  <!-- 방패 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#f59a3c" stroke="#6a3f1e" stroke-width="2.500"/>
+  <path d="M64 109.500C66.500 111 68.500 111.500 70 111.400C70 117.500 67.800 122 64 124.500C60.200 122 58 117.500 58 111.400C59.500 111.500 61.500 111 64 109.500Z" fill="#fff" stroke="#6a3f1e" stroke-width="1.400" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "메아리" (잎 묶음): 닦을 때 나는 반짝이 셋 다음 넷째에서 작은 물결 둘이 양옆으로 퍼진다. 위의 점 넷(셋은 작고 넷째가 크다)이 "넷째마다"를 말한다. 틀: 잎 묶음. 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#6abf4b" stroke="#2f5a3a" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#eef9e2" stroke="#2f5a3a" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 세는 점: 작은 셋, 큰 넷째 -->
+  <g fill="#c9f5e3" stroke="#2f5a3a" stroke-width="2">
+    <circle cx="40" cy="28" r="4"/><circle cx="54" cy="28" r="4"/><circle cx="68" cy="28" r="4"/>
+  </g>
+  <circle cx="84" cy="28" r="6.500" fill="#ffd34d" stroke="#2f5a3a" stroke-width="2.200"/>
+  <circle cx="82.500" cy="26.500" r="1.800" fill="#fff"/>
+  <!-- 작은 물결 둘 (양옆으로 두 겹씩) -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M40 44A26 26 0 0 0 40 90M88 44A26 26 0 0 1 88 90" stroke="#2f5a3a" stroke-width="9"/>
+    <path d="M40 44A26 26 0 0 0 40 90M88 44A26 26 0 0 1 88 90" stroke="#6fdcae" stroke-width="4.500"/>
+    <path d="M27 38A36 36 0 0 0 27 96M101 38A36 36 0 0 1 101 96" stroke="#2f5a3a" stroke-width="7" opacity=".6"/>
+    <path d="M27 38A36 36 0 0 0 27 96M101 38A36 36 0 0 1 101 96" stroke="#c9f5e3" stroke-width="3.500"/>
+  </g>
+  <!-- 가운데 닦기 반짝임 -->
+  <circle cx="64" cy="67" r="17" fill="#c9f5e3" stroke="#2f5a3a" stroke-width="2.500"/>
+  <path d="M64 52Q65.500 65.500 79 67Q65.500 68.500 64 82Q62.500 68.500 49 67Q62.500 65.500 64 52Z" fill="#fff" stroke="#2f5a3a" stroke-width="2.200" stroke-linejoin="round"/>
+  <circle cx="64" cy="67" r="2.500" fill="#ffd34d"/>
+  <path d="M51 60A14 14 0 0 1 57 54" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- 잎 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#6abf4b" stroke="#2f5a3a" stroke-width="2.500"/>
+  <path d="M58 122C57 115 62 110 71 110C71 119 66 124 58 122Z" fill="#fff" stroke="#2f5a3a" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M58 122L66 114" fill="none" stroke="#2f5a3a" stroke-width="1.300" stroke-linecap="round"/>
+</svg>

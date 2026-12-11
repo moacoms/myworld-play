@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "발자국 꽃길" (바람 묶음): 아래 왼쪽에서 위 오른쪽으로 걸어간 발자국 넷, 발자국마다 작은 꽃이 피었다. (flower-1의 생각을 카드 틀로 다시 그림) 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#f27aad" stroke="#7a2f55" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#ffeaf3" stroke="#7a2f55" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 꽃길 바닥 -->
+  <path d="M22 100Q50 80 64 62Q80 42 104 30" fill="none" stroke="#d9f2c8" stroke-width="18" stroke-linecap="round"/>
+  <!-- 발자국 넷 (발바닥 + 발가락 셋) -->
+  <defs>
+    <g id="trailCardPrint">
+      <path d="M0 -6C5 -6 7 -1 6 4C5 9 3 11 0 11C-3 11 -5 9 -6 4C-7 -1 -5 -6 0 -6Z" fill="#e3bd82" stroke="#7a2f55" stroke-width="2"/>
+      <circle cx="-5.500" cy="-10.500" r="2.800" fill="#e3bd82" stroke="#7a2f55" stroke-width="1.600"/>
+      <circle cx="0" cy="-13" r="2.800" fill="#e3bd82" stroke="#7a2f55" stroke-width="1.600"/>
+      <circle cx="5.500" cy="-10.500" r="2.800" fill="#e3bd82" stroke="#7a2f55" stroke-width="1.600"/>
+    </g>
+    <g id="trailCardFlower">
+      <g fill="#ff9ec4" stroke="#c7527f" stroke-width="1.800">
+        <circle cx="-5" cy="0" r="4.500"/><circle cx="5" cy="0" r="4.500"/><circle cx="0" cy="-5" r="4.500"/><circle cx="0" cy="5" r="4.500"/>
+      </g>
+      <circle cx="0" cy="0" r="3.300" fill="#ffd34d" stroke="#c7527f" stroke-width="1.400"/>
+    </g>
+  </defs>
+  <use href="#trailCardPrint" transform="translate(30 88) rotate(53)"/>
+  <use href="#trailCardPrint" transform="translate(56 82) rotate(53)"/>
+  <use href="#trailCardPrint" transform="translate(56 50) rotate(53)"/>
+  <use href="#trailCardPrint" transform="translate(82 44) rotate(53)"/>
+  <!-- 지나온 발자국 자리에 핀 꽃 (오래된 자리일수록 크게 피었다) -->
+  <use href="#trailCardFlower" transform="translate(38 104) scale(1.150)"/>
+  <use href="#trailCardFlower" transform="translate(40 66)"/>
+  <use href="#trailCardFlower" transform="translate(76 66) scale(.9)"/>
+  <use href="#trailCardFlower" transform="translate(100 26) scale(.75)"/>
+  <!-- 새 잎 -->
+  <g fill="#7dbb4f" stroke="#2f5a3a" stroke-width="1.600" stroke-linejoin="round">
+    <path d="M38 76C32 76 28 72 28 68C34 67 38 71 38 76Z"/>
+    <path d="M94 76C100 76 104 72 104 68C98 67 94 71 94 76Z"/>
+  </g>
+  <!-- 바람 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#f27aad" stroke="#7a2f55" stroke-width="2.500"/>
+  <path d="M56 114H66C69 114 69.500 109.500 66.500 109.500C65 109.500 64.300 111 65 112M57 120H67C70 120 70.500 124.500 67.500 124.500C66.300 124.500 65.700 123.300 66 122.500" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

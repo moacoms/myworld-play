@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "튼튼" (방패 묶음): 큰 하트가 잎 갑옷(양 어깨의 잎 두 장과 가운데 잎 띠)을 입었다. 오른쪽 위에 하트 한 칸 더하기. (icon-gear-armor를 카드 틀로 다시 그림) 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#f59a3c" stroke="#6a3f1e" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#fff1dc" stroke="#6a3f1e" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 하트 -->
+  <path d="M60 98C36 82 24 70 24 54C24 38 46 30 60 46C74 30 96 38 96 54C96 70 84 82 60 98Z" fill="#ff7a8a" stroke="#6a3f1e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 52C32 45 37 41 43 42" fill="none" stroke="#ffd0d6" stroke-width="3" stroke-linecap="round"/>
+  <!-- 잎 갑옷 -->
+  <g stroke="#2f5a3a" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M24 56C22 42 32 34 46 36C46 48 38 56 24 56Z" fill="#7dbb4f"/>
+    <path d="M96 56C98 42 88 34 74 36C74 48 82 56 96 56Z" fill="#7dbb4f"/>
+    <path d="M40 66C48 72 72 72 80 66L78 76C70 82 50 82 42 76Z" fill="#9bd65f"/>
+  </g>
+  <path d="M28 52L42 39M92 52L78 39M48 73H72" fill="none" stroke="#2f5a3a" stroke-width="1.600" stroke-linecap="round"/>
+  <circle cx="60" cy="74" r="4" fill="#ffd34d" stroke="#6a3f1e" stroke-width="1.800"/>
+  <!-- 더하기 -->
+  <circle cx="98" cy="28" r="11" fill="#7dbb4f" stroke="#2f5a3a" stroke-width="2.500"/>
+  <path d="M98 22V34M92 28H104" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/>
+  <!-- 방패 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#f59a3c" stroke="#6a3f1e" stroke-width="2.500"/>
+  <path d="M64 109.500C66.500 111 68.500 111.500 70 111.400C70 117.500 67.800 122 64 124.500C60.200 122 58 117.500 58 111.400C59.500 111.500 61.500 111 64 109.500Z" fill="#fff" stroke="#6a3f1e" stroke-width="1.400" stroke-linejoin="round"/>
+</svg>

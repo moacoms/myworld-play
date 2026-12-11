@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 서리 졸개의 눈 모자: 꼬마 마쿨라(minion-dirty, 96×96) 위에 같은 자리로 겹친다.
+       네모 얼굴 윗변(y 26, x 22~74)을 덮는 눈 더미와 머리 꼭지에 얹힌 작은 눈뭉치, 왼쪽 귀퉁이에 고드름 하나.
+       졸개 몸은 코드가 색을 입힌다. 바탕 투명. 기준점: 발밑 가운데 (48, 88) — 졸개와 같다 -->
+  <g stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 머리 꼭지의 눈뭉치 -->
+    <path d="M44 18C42 12 48 8 55 10C58 13 57 19 53 21C49 22 45 21 44 18Z" fill="#f4f8ff"/>
+    <!-- 얼굴 윗변의 눈 더미: 아래쪽은 처마처럼 울퉁불퉁 -->
+    <path d="M20 30C19 23 26 19 33 20C38 15 50 14 56 19C64 17 72 20 76 26C77 29 76 32 74 33C71 35 69 30 66 32C62 35 60 30 57 32C54 35 51 30 48 32C45 35 42 30 39 32C36 35 32 31 29 33C26 35 23 33 20 30Z" fill="#f4f8ff"/>
+    <!-- 왼쪽 귀퉁이 고드름 (끝이 둥글다) -->
+    <path d="M26 33C26 38 25 43 26.500 48C28 43 29.500 38 30 33Z" fill="#dff3fc" stroke-width="2"/>
+  </g>
+  <!-- 눈 결과 반짝 -->
+  <path d="M27 24Q36 20 46 21M52 20Q62 19 70 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/>
+  <path d="M47 12.500q3-1.500 6 0" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/>
+  <g fill="#fff"><circle cx="62" cy="27" r="1.400"/><circle cx="36" cy="27" r="1.100"/></g>
+  <path d="M68 22l0-3M66.500 20.500l3 0" stroke="#fff" stroke-width="1.200" stroke-linecap="round"/>
+  <!-- 머리 둘레에 도는 작은 눈송이 (서리 느낌) -->
+  <g fill="none" stroke="#a8e0ff" stroke-width="1.600" stroke-linecap="round">
+    <path d="M14 20V26M11 23H17M12 20.500L16 25.500M12 25.500L16 20.500" transform="scale(.9) translate(1 1)"/>
+    <path d="M82 14V20M79 17H85M80 14.500L84 19.500M80 19.500L84 14.500" transform="scale(.85) translate(14 2)"/>
+  </g>
+</svg>

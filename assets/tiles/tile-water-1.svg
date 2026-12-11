@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 호수 물 1: 짙은 파랑에 잔물결. tile-water-2와 번갈아 바꾸면 물결이 흔들린다 (두 장은 바탕이 같고 물결 자리만 다르다).
+       가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#4f86c9"/>
+  <ellipse cx="22" cy="22" rx="14" ry="8" fill="#5a92d2"/>
+  <ellipse cx="44" cy="46" rx="13" ry="7" fill="#5a92d2"/>
+  <ellipse cx="46" cy="16" rx="8" ry="4" fill="#4578b8"/>
+  <!-- 잔물결 -->
+  <g fill="none" stroke="#9cc4ea" stroke-width="2.500" stroke-linecap="round">
+    <path d="M12 30q6-4 12 0q6 4 12 0"/>
+    <path d="M30 50q5-3.500 10 0q5 3.500 10 0"/>
+    <path d="M38 14q4-3 8 0"/>
+  </g>
+  <path d="M14 46q4-3 8 0" fill="none" stroke="#7fb0e0" stroke-width="2" stroke-linecap="round"/>
+  <!-- 햇빛 반짝 -->
+  <g fill="#dff0ff">
+    <circle cx="18" cy="26" r="1.300"/><circle cx="50" cy="42" r="1.100"/>
+  </g>
+</svg>

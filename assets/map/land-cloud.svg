@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <!-- 틈새 지도의 땅 조각: 구름에 가린 세 번째 땅. 큰 구름 덩어리 틈으로 붉은 빛이 살짝 샌다. 자물쇠나 물음표 없음. 기준점: 가운데 (110, 110). 200px로 줄여 쓴다 -->
+  <defs>
+    <radialGradient id="landCloudGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff9a6a" stop-opacity=".95"/><stop offset=".5" stop-color="#ff8a5a" stop-opacity=".5"/><stop offset="1" stop-color="#ff8a5a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="110" cy="196" rx="66" ry="12" fill="#2b2233" opacity=".12"/>
+  <!-- 안쪽 붉은 빛 -->
+  <circle cx="110" cy="116" r="54" fill="url(#landCloudGlow)"/>
+  <!-- 구름 뒤 겹 -->
+  <g fill="#dde6ff">
+    <circle cx="60" cy="118" r="34"/><circle cx="160" cy="112" r="36"/><circle cx="110" cy="76" r="38"/><ellipse cx="110" cy="150" rx="70" ry="30"/>
+  </g>
+  <!-- 구름 앞 겹 (틈을 남긴다) -->
+  <g fill="#f4f7ff" stroke="#b9c6e8" stroke-width="3.500" stroke-linejoin="round">
+    <path d="M44 150C26 150 20 128 36 118C30 100 50 88 64 98C68 78 96 72 106 90C118 72 150 80 148 102C170 96 186 120 170 136C186 148 174 168 156 162C150 178 120 180 110 166C96 182 66 176 64 160C54 166 42 162 44 150Z"/>
+  </g>
+  <!-- 구름 틈 (붉은 빛이 비치는 곳) -->
+  <g fill="#ffb088" stroke="#b9c6e8" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M92 126C98 118 112 118 118 126C112 132 98 132 92 126Z"/>
+    <path d="M130 112C134 106 142 106 146 112C142 116 134 116 130 112Z"/>
+    <path d="M74 142C78 138 86 138 88 142C86 146 78 146 74 142Z"/>
+  </g>
+  <path d="M100 126q5-3 10 0M134 112q4-2 8 0" fill="none" stroke="#ff8a5a" stroke-width="2" stroke-linecap="round"/>
+  <!-- 구름 볼록함 -->
+  <g fill="#fff">
+    <circle cx="80" cy="104" r="14"/><circle cx="126" cy="94" r="16"/><circle cx="162" cy="128" r="12"/><circle cx="58" cy="140" r="10"/>
+  </g>
+  <!-- 둘레에 새어 나온 붉은 빛 점 -->
+  <g fill="#ffb088" opacity=".8">
+    <circle cx="36" cy="106" r="3"/><circle cx="188" cy="122" r="2.500"/><circle cx="110" cy="190" r="2.500"/><circle cx="150" cy="178" r="2"/>
+  </g>
+</svg>

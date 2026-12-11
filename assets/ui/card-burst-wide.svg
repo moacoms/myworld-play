@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "큰 물결" (물결 묶음): 큰 정화의 노란 반짝임에서 물결 세 겹이 넓게 퍼진다. 바깥 겹으로 갈수록 크고 옅다. 틀: 물결 묶음 파란 테 + 물결 배지. 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#e3f2ff" stroke="#2a3a5c" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 물결 세 겹 -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="64" cy="60" r="44" stroke="#2a3a5c" stroke-width="7" stroke-dasharray="20 9" opacity=".55"/>
+    <circle cx="64" cy="60" r="44" stroke="#bfe3ff" stroke-width="3.500" stroke-dasharray="20 9"/>
+    <circle cx="64" cy="60" r="32" stroke="#2a3a5c" stroke-width="8.500"/>
+    <circle cx="64" cy="60" r="32" stroke="#8fd0ff" stroke-width="4.500"/>
+    <circle cx="64" cy="60" r="20" fill="#fff3a8" stroke="#2a3a5c" stroke-width="9"/>
+    <circle cx="64" cy="60" r="20" stroke="#fff" stroke-width="4.500"/>
+  </g>
+  <!-- 바깥으로 퍼지는 작은 화살 -->
+  <g fill="none" stroke="#2a3a5c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 26L107 19M101 19H107V25"/>
+    <path d="M28 26L21 19M27 19H21V25"/>
+    <path d="M100 94L107 101M101 101H107V95"/>
+    <path d="M28 94L21 101M27 101H21V95"/>
+  </g>
+  <!-- 가운데 큰 정화 반짝임 -->
+  <path d="M64 44Q66 58 80 60Q66 62 64 76Q62 62 48 60Q62 58 64 44Z" fill="#ffd34d" stroke="#a86a10" stroke-width="2.200" stroke-linejoin="round"/>
+  <circle cx="64" cy="60" r="3" fill="#fff"/>
+  <!-- 물결 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="2.500"/>
+  <path d="M56 118C58 113 62 113 64 118C66 123 70 123 72 118" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

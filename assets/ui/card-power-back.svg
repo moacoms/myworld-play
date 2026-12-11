@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "되돌아오는 힘" (물결 묶음): 큰 정화 버튼을 한 바퀴 감아 돌아오는 굵은 노란 화살, 화살 끝에 정화 힘 칸 둘이 버튼으로 돌아온다. (skill-wind-4의 생각을 카드 틀로 다시 그림) 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#e3f2ff" stroke="#2a3a5c" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 큰 정화 버튼 -->
+  <circle cx="64" cy="62" r="24" fill="#ffd34d" stroke="#2a3a5c" stroke-width="3"/>
+  <circle cx="64" cy="62" r="17" fill="#fff3a8" stroke="#2a3a5c" stroke-width="2.200"/>
+  <path d="M64 49Q65.200 60.800 77 62Q65.200 63.200 64 75Q62.800 63.200 51 62Q62.800 60.800 64 49Z" fill="#fff" stroke="#e89a1e" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 감아 도는 화살 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 76A36 36 0 1 1 52 96M52 96L40 98M52 96L48 85" stroke="#2a3a5c" stroke-width="11"/>
+    <path d="M30 76A36 36 0 1 1 52 96M52 96L40 98M52 96L48 85" stroke="#ffd34d" stroke-width="6"/>
+  </g>
+  <!-- 돌아오는 정화 힘 칸 둘 -->
+  <g stroke="#2a3a5c" stroke-width="2.200">
+    <circle cx="26" cy="96" r="7" fill="#fff3a8"/>
+    <circle cx="22" cy="80" r="5.500" fill="#fff3a8" opacity=".75"/>
+  </g>
+  <path d="M23.500 93.500L25 92" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- 물결 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="2.500"/>
+  <path d="M56 118C58 113 62 113 64 118C66 123 70 123 72 118" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

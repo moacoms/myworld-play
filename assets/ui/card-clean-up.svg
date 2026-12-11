@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "빠른 손" (잎 묶음): 기운차게 기울어진 솔이 쓱쓱, 뒤에 빠르기 줄, 위로 반짝 셋과 물방울. (icon-stat-clean을 카드 틀로 다시 그림) 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#6abf4b" stroke="#2f5a3a" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#eef9e2" stroke="#2f5a3a" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 빠르기 줄 -->
+  <g fill="none" stroke="#6abf4b" stroke-width="4" stroke-linecap="round">
+    <path d="M20 66H34M22 78H38M26 90H40"/>
+  </g>
+  <!-- 닦인 바닥 빛 -->
+  <ellipse cx="66" cy="96" rx="34" ry="6" fill="#c9f5e3" stroke="#2f5a3a" stroke-width="2"/>
+  <!-- 솔 -->
+  <g transform="rotate(-24 64 72)" stroke="#2f5a3a" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="38" y="52" width="52" height="20" rx="9" fill="#c98a55" stroke-width="2.800"/>
+    <path d="M44 58H84" fill="none" stroke="#e8b07a" stroke-width="3"/>
+    <rect x="58" y="40" width="12" height="14" rx="4" fill="#e0a870" stroke-width="2.500"/>
+    <path d="M44 72V88M52 72V90M60 72V90M68 72V90M76 72V90M84 72V88" fill="none" stroke="#2f5a3a" stroke-width="7"/>
+    <path d="M44 72V88M52 72V90M60 72V90M68 72V90M76 72V90M84 72V88" fill="none" stroke="#fff3cf" stroke-width="3.500"/>
+  </g>
+  <!-- 물방울 -->
+  <path d="M96 22C96 22 86 33 86 39A10 10 0 0 0 106 39C106 33 96 22 96 22Z" fill="#8fe0f2" stroke="#2f5a3a" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M91 39C91 36 92.500 33.500 94 31.500" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/>
+  <!-- 반짝 셋 -->
+  <g fill="#fff" stroke="#2f5a3a" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M36 24Q37.500 31 44 32.500Q37.500 34 36 41Q34.500 34 28 32.500Q34.500 31 36 24Z"/>
+    <path d="M102 56Q103 61 108 62Q103 63 102 68Q101 63 96 62Q101 61 102 56Z"/>
+    <path d="M62 18Q63 22 67 23Q63 24 62 28Q61 24 57 23Q61 22 62 18Z"/>
+  </g>
+  <!-- 잎 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#6abf4b" stroke="#2f5a3a" stroke-width="2.500"/>
+  <path d="M58 122C57 115 62 110 71 110C71 119 66 124 58 122Z" fill="#fff" stroke="#2f5a3a" stroke-width="1.500" stroke-linejoin="round"/>
+  <path d="M58 122L66 114" fill="none" stroke="#2f5a3a" stroke-width="1.300" stroke-linecap="round"/>
+</svg>

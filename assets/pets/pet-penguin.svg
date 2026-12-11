@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 꼬마펭귄(별 1) 서 있는 모습. 달걀 모양 아기 펭귄, 흰 얼굴과 배, 산호색 목도리(크림 줄무늬), 머리 위 솜털 셋. 기준점: 발밑 가운데 (48, 88) -->
+  <ellipse cx="48" cy="89" rx="20" ry="4" fill="#2b2233" opacity=".2"/>
+  <!-- 물갈퀴 발 -->
+  <g stroke="#2f3f5c" stroke-width="2.500" stroke-linejoin="round">
+    <ellipse cx="39" cy="86" rx="7.500" ry="3.500" fill="#f5a142"/>
+    <ellipse cx="57" cy="86" rx="7.500" ry="3.500" fill="#f5a142"/>
+  </g>
+  <path d="M36 85.500l-2.500 2M39 85.500v2.500M42 85.500l2.500 2M54 85.500l-2.500 2M57 85.500v2.500M60 85.500l2.500 2" fill="none" stroke="#2f3f5c" stroke-width="1.400" stroke-linecap="round"/>
+  <g stroke="#2f3f5c" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 머리 솜털 -->
+    <path d="M44 27C42 22 42 18 44 15M48 26C48 21 49 17 51 14M52 27C53 22 55 18 58 16" fill="none" stroke-width="4"/>
+    <path d="M44 27C42 22 42 18 44 15M48 26C48 21 49 17 51 14M52 27C53 22 55 18 58 16" fill="none" stroke="#8fb3d1" stroke-width="1.600"/>
+    <!-- 달걀 몸 -->
+    <path d="M48 24C64 24 74 42 74 61C74 78 62 86 48 86C34 86 22 78 22 61C22 42 32 24 48 24Z" fill="#8fb3d1"/>
+    <!-- 날개 -->
+    <path d="M24 56C14 60 12 70 18 76C25 74 28 66 28 59Z" fill="#7aa2c4"/>
+    <path d="M72 56C82 60 84 70 78 76C71 74 68 66 68 59Z" fill="#7aa2c4"/>
+  </g>
+  <!-- 흰 배와 얼굴 -->
+  <path d="M48 44C58 44 66 54 66 67C66 78 58 84 48 84C38 84 30 78 30 67C30 54 38 44 48 44Z" fill="#fff"/>
+  <path d="M34 42C34 32 40 28 48 28C56 28 62 32 62 42C62 50 56 54 48 54C40 54 34 50 34 42Z" fill="#fff"/>
+  <path d="M38 44C38 48 42 52 48 52C54 52 58 48 58 44" fill="none" stroke="#e4eef9" stroke-width="1.800" stroke-linecap="round"/>
+  <!-- 목도리 -->
+  <g stroke="#2f3f5c" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 58C68 62 72 70 70 78C64 74 60 68 58 62Z" fill="#f07a5a"/>
+    <path d="M26 52C32 60 64 60 70 52C71 58 62 64 48 64C34 64 25 58 26 52Z" fill="#f07a5a"/>
+  </g>
+  <path d="M31 58Q48 65 65 58" fill="none" stroke="#ffe2b8" stroke-width="2.200" stroke-linecap="round"/>
+  <path d="M62 64Q66 68 67 74" fill="none" stroke="#ffe2b8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M64 77l1 4M67 77l2 3.500M69.500 75l2.500 2.500" fill="none" stroke="#2f3f5c" stroke-width="1.600" stroke-linecap="round"/>
+  <!-- 부리 -->
+  <path d="M44 47L52 47L48 53Z" fill="#f5a142" stroke="#2f3f5c" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 얼굴 -->
+  <ellipse cx="36" cy="46" rx="3.500" ry="2.200" fill="#ff8f8f" opacity=".6"/>
+  <ellipse cx="60" cy="46" rx="3.500" ry="2.200" fill="#ff8f8f" opacity=".6"/>
+  <ellipse cx="41" cy="40" rx="3.400" ry="4.400" fill="#2a3350"/>
+  <ellipse cx="55" cy="40" rx="3.400" ry="4.400" fill="#2a3350"/>
+  <circle cx="42.200" cy="38.300" r="1.400" fill="#fff"/><circle cx="56.200" cy="38.300" r="1.400" fill="#fff"/>
+  <circle cx="40" cy="42.200" r=".7" fill="#fff"/><circle cx="54" cy="42.200" r=".7" fill="#fff"/>
+  <!-- 눈가루 -->
+  <circle cx="18" cy="84" r="1.600" fill="#fff"/><circle cx="80" cy="86" r="1.300" fill="#fff"/><circle cx="14" cy="78" r="1" fill="#fff"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- "모두의 방어" 버튼 그림: icon-home과 같은 둥근 틀 안에 꽃이 그려진 둥근 방패. 둘레에서 작은 얼룩이 빛에 씻겨 반짝인다. 96px로 줄여 쓴다. 기준점: 가운데 (64, 64) -->
+  <circle cx="64" cy="68" r="56" fill="#2b2233" opacity=".2"/>
+  <circle cx="64" cy="64" r="56" fill="#e4f6d8" stroke="#3d3558" stroke-width="4.500"/>
+  <path d="M17 64A47 47 0 0 1 64 17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <!-- 방패 둘레의 빛 -->
+  <circle cx="64" cy="66" r="40" fill="#fff3a8" opacity=".55"/>
+  <!-- 씻기는 작은 얼룩 셋 (얼룩 색, 반쯤 빛) -->
+  <g stroke="#3d3558" stroke-width="2" stroke-linejoin="round">
+    <path d="M20 92C17 88 20 83 25 84C28 81 33 83 32 88C35 91 31 96 27 94C24 97 19 96 20 92Z" fill="#a894b8"/>
+    <path d="M100 30C98 27 101 23 105 24C108 22 112 25 110 29C112 32 109 35 106 34C103 36 99 34 100 30Z" fill="#a894b8"/>
+  </g>
+  <path d="M23 88Q25 86 27 87M103 27Q105 26 106 27" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round"/>
+  <!-- 방패 -->
+  <g stroke="#3d3558" stroke-width="3.500" stroke-linejoin="round">
+    <path d="M64 24C76 31 88 33 96 32C97 62 87 88 64 102C41 88 31 62 32 32C40 33 52 31 64 24Z" fill="#ffd34d"/>
+    <path d="M64 33C74 38 83 40 88 40C88 63 80 82 64 93C48 82 40 63 40 40C45 40 54 38 64 33Z" fill="#fffaf0" stroke-width="2.500"/>
+  </g>
+  <path d="M38 38C46 38 55 35 63 30" fill="none" stroke="#fff6c8" stroke-width="3" stroke-linecap="round"/>
+  <!-- 방패의 꽃 (분홍 꽃잎 다섯, 노란 가운데) -->
+  <g fill="#ff9ec4" stroke="#c7527f" stroke-width="2.200" stroke-linejoin="round">
+    <ellipse cx="64" cy="51" rx="7.500" ry="9.500"/>
+    <ellipse cx="64" cy="51" rx="7.500" ry="9.500" transform="rotate(72 64 63)"/>
+    <ellipse cx="64" cy="51" rx="7.500" ry="9.500" transform="rotate(144 64 63)"/>
+    <ellipse cx="64" cy="51" rx="7.500" ry="9.500" transform="rotate(216 64 63)"/>
+    <ellipse cx="64" cy="51" rx="7.500" ry="9.500" transform="rotate(288 64 63)"/>
+  </g>
+  <circle cx="64" cy="63" r="6.500" fill="#ffd34d" stroke="#c7527f" stroke-width="2.200"/>
+  <circle cx="62" cy="61" r="2" fill="#fff"/>
+  <!-- 꽃 아래 잎 둘 -->
+  <g fill="#7dbb4f" stroke="#2f5a3a" stroke-width="2" stroke-linejoin="round">
+    <path d="M62 80C55 82 49 79 47 73C54 71 60 74 62 80Z"/>
+    <path d="M66 80C73 82 79 79 81 73C74 71 68 74 66 80Z"/>
+  </g>
+  <!-- 반짝 -->
+  <g fill="#fff" stroke="#ffc23d" stroke-width="1.200" stroke-linejoin="round">
+    <path d="M27 40Q28 45 33 46Q28 47 27 52Q26 47 21 46Q26 45 27 40Z"/>
+    <path d="M102 82Q103 86 107 87Q103 88 102 92Q101 88 97 87Q101 86 102 82Z"/>
+    <path d="M36 102Q36.600 105 39 105.500Q36.600 106 36 109Q35.400 106 33 105.500Q35.400 105 36 102Z"/>
+  </g>
+</svg>

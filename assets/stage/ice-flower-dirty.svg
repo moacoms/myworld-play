@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 얼음꽃(얼룩진 모습): 물가에 핀 큰 얼음 결정 꽃이 탁한 얼룩에 덮여 고개를 숙였다.
+       꽃잎 여섯 장은 ice-flower-clean과 같은 자리(같은 실루엣). 기준점: 아래쪽 가운데 (64, 118) -->
+  <defs>
+    <path id="iceFlowerDirtyPetal" d="M0 0C-9-10-11-24-6-34C-2-40 2-40 6-34C11-24 9-10 0 0Z"/>
+  </defs>
+  <ellipse cx="64" cy="117" rx="34" ry="7" fill="#2b2233" opacity=".2"/>
+  <!-- 얼음 받침 -->
+  <path d="M34 112C30 100 42 92 64 92C86 92 98 100 94 112C84 118 44 118 34 112Z" fill="#9cc9dd" stroke="#4a5a70" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 104Q52 98 64 98" fill="none" stroke="#c9e3ee" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 줄기 -->
+  <path d="M64 96V72" stroke="#4a5a70" stroke-width="9" stroke-linecap="round"/>
+  <path d="M64 96V72" stroke="#8ea8ba" stroke-width="5" stroke-linecap="round"/>
+  <!-- 꽃잎 여섯 장 (탁한 얼음빛) -->
+  <g transform="translate(64 66)" stroke="#4a5a70" stroke-width="3" stroke-linejoin="round" fill="#aab8cc">
+    <use href="#iceFlowerDirtyPetal" transform="rotate(0)"/>
+    <use href="#iceFlowerDirtyPetal" transform="rotate(60)"/>
+    <use href="#iceFlowerDirtyPetal" transform="rotate(120)"/>
+    <use href="#iceFlowerDirtyPetal" transform="rotate(180)"/>
+    <use href="#iceFlowerDirtyPetal" transform="rotate(240)"/>
+    <use href="#iceFlowerDirtyPetal" transform="rotate(300)"/>
+  </g>
+  <g transform="translate(64 66)" fill="none" stroke="#c4d0dc" stroke-width="1.800" stroke-linecap="round">
+    <path d="M0-8V-30" transform="rotate(0)"/><path d="M0-8V-30" transform="rotate(60)"/><path d="M0-8V-30" transform="rotate(120)"/>
+    <path d="M0-8V-30" transform="rotate(180)"/><path d="M0-8V-30" transform="rotate(240)"/><path d="M0-8V-30" transform="rotate(300)"/>
+  </g>
+  <!-- 꽃 가운데 -->
+  <circle cx="64" cy="66" r="11" fill="#8f9bb0" stroke="#4a5a70" stroke-width="3"/>
+  <circle cx="64" cy="66" r="5" fill="#6f7c94"/>
+  <!-- 얼룩 (탁한 보라와 흙탕) -->
+  <g stroke="#463a52" stroke-width="2.200" stroke-linejoin="round">
+    <path d="M40 36C44 26 58 24 66 30C76 26 88 32 86 44C92 52 84 60 76 58C70 64 56 62 54 56C44 58 36 48 40 36Z" fill="#7a6488"/>
+    <circle cx="30" cy="70" r="5" fill="#7a6488" stroke-width="2"/>
+    <circle cx="98" cy="78" r="4" fill="#7a6488" stroke-width="2"/>
+    <path d="M80 88C84 82 94 84 94 92C92 98 82 98 80 92Z" fill="#7a6488" stroke-width="2"/>
+  </g>
+  <path d="M50 40C52 32 62 30 68 34C74 31 82 36 80 44C76 48 70 46 66 44C60 50 50 48 50 40Z" fill="#5f4d70"/>
+  <ellipse cx="60" cy="54" rx="8" ry="4" fill="#8a7468"/>
+  <ellipse cx="82" cy="46" rx="5" ry="3" fill="#8a7468"/>
+  <path d="M44 34Q50 26 60 26" fill="none" stroke="#a894b8" stroke-width="2.500" stroke-linecap="round"/>
+  <circle cx="72" cy="40" r="3.500" fill="#7a6488" stroke="#a894b8" stroke-width="1.500"/>
+  <!-- 흘러내리는 얼룩 방울 -->
+  <path d="M46 56C46 62 44 66 46 70C48 66 48 62 46 56Z" fill="#7a6488"/>
+  <path d="M84 60C84 65 83 68 84 72C86 68 86 65 84 60Z" fill="#7a6488"/>
+  <!-- 받침에 번진 얼룩 -->
+  <path d="M70 108C74 104 82 106 82 110C80 114 72 114 70 108Z" fill="#8a7a94" opacity=".8"/>
+</svg>

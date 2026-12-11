@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- 눈꽃 호수 지도 배경: 위에서 본 눈밭과 호수. forest-map-bg와 같은 자리 — 동그라미 (300,380) (600,380) (900,380), 봉인석 (1110,300), 얼어붙은 웅덩이 자리 (1110,540)는 비워 둔다.
+       둘레는 눈 덮인 전나무 숲, 가운데를 호수가 가로지르고 눈길이 잇는다 -->
+  <defs>
+    <g id="snowMapTree">
+      <circle cx="3" cy="5" r="30" fill="#1f4458"/>
+      <circle r="30" fill="#2f6e7a"/>
+      <circle cx="-4" cy="-4" r="22" fill="#3b8a8c"/>
+      <path d="M-12-16C-7-24 7-24 12-16C13-8 7-2 0-1C-7-2-13-8-12-16Z" fill="#dce9f5"/>
+      <path d="M-8-14C-5-19 5-19 8-14C8-9 4-6 0-6C-4-6-8-9-8-14Z" fill="#f4f8ff"/>
+      <circle cx="12" cy="14" r="3.500" fill="#dce9f5"/>
+    </g>
+    <pattern id="snowMapForest" width="128" height="128" patternUnits="userSpaceOnUse">
+      <rect width="128" height="128" fill="#244c5e"/>
+      <use href="#snowMapTree" transform="translate(34 34)"/><use href="#snowMapTree" transform="translate(94 92) scale(.950)"/>
+      <use href="#snowMapTree" transform="translate(92 30) scale(.800)"/><use href="#snowMapTree" transform="translate(34 94) scale(.800)"/>
+      <use href="#snowMapTree" transform="translate(64 64) scale(.700)"/>
+      <use href="#snowMapTree" transform="translate(0 66) scale(.750)"/><use href="#snowMapTree" transform="translate(128 66) scale(.750)"/>
+      <use href="#snowMapTree" transform="translate(64 0) scale(.750)"/><use href="#snowMapTree" transform="translate(64 128) scale(.750)"/>
+      <use href="#snowMapTree" transform="scale(.600)"/><use href="#snowMapTree" transform="translate(128 0) scale(.600)"/>
+      <use href="#snowMapTree" transform="translate(0 128) scale(.600)"/><use href="#snowMapTree" transform="translate(128 128) scale(.600)"/>
+    </pattern>
+    <radialGradient id="snowMapShade" cx=".5" cy=".5" r=".75">
+      <stop offset=".55" stop-color="#16303e" stop-opacity="0"/><stop offset="1" stop-color="#16303e" stop-opacity=".5"/>
+    </radialGradient>
+    <path id="snowMapRoad" d="M-40 404C80 420 190 350 300 380C420 412 480 330 600 380C720 430 800 340 900 380C1000 416 1040 330 1110 300"/>
+    <path id="snowMapStar" d="M0-6Q.8-.8 6 0Q.8 .8 0 6Q-.8 .8-6 0Q-.8-.8 0-6Z"/>
+    <g id="snowMapCrystal">
+      <path d="M-8 14L-10-4L0-18L10-4L8 14Z" fill="#9ad8f2" stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round"/>
+      <path d="M0-18L10-4L8 14L0 12Z" fill="#c3b0f5" stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round"/>
+      <path d="M-4 6L-3-8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="1280" height="720" fill="url(#snowMapForest)"/>
+  <!-- 숲 사이 눈밭 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#snowMapRoad" stroke="#1f4458" stroke-width="236"/>
+    <circle cx="1110" cy="300" r="158" fill="#1f4458"/>
+    <use href="#snowMapRoad" stroke="#e8eff9" stroke-width="220"/>
+    <use href="#snowMapRoad" stroke="#f4f8ff" stroke-width="150"/>
+  </g>
+  <circle cx="1110" cy="300" r="150" fill="#e8eff9"/>
+  <circle cx="1110" cy="300" r="118" fill="#fff"/>
+  <g fill="#fff"><circle cx="300" cy="380" r="104"/><circle cx="600" cy="380" r="104"/><circle cx="900" cy="380" r="104"/></g>
+  <!-- 호수: 2번과 3번 사이 아래쪽에서 올라와 길 아래를 지난다 -->
+  <path d="M520 560C560 500 640 470 720 476C800 482 860 520 900 560C930 600 900 650 840 660C760 672 620 668 560 640C520 620 500 590 520 560Z" fill="#dce9f5" stroke="#1f4458" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M536 560C572 512 644 486 720 492C792 498 846 530 880 564C904 598 880 636 830 644C760 654 630 650 574 626C540 610 518 588 536 560Z" fill="#4f86c9"/>
+  <path d="M560 548C600 516 660 504 720 508" fill="none" stroke="#5a92d2" stroke-width="30" stroke-linecap="round"/>
+  <g fill="none" stroke="#9cc4ea" stroke-width="5" stroke-linecap="round">
+    <path d="M600 580q14-8 28 0q14 8 28 0M700 620q14-8 28 0q14 8 28 0M780 560q12-7 24 0"/>
+  </g>
+  <!-- 호수를 가로지르는 얼음꽃 다리: 위 물가에서 아래 물가까지 -->
+  <path d="M704 480L746 660" fill="none" stroke="#1f4458" stroke-width="32" stroke-linecap="butt"/>
+  <path d="M704 480L746 660" fill="none" stroke="#bfe8f7" stroke-width="24" stroke-linecap="butt"/>
+  <path d="M710 498L740 640" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <!-- 물가의 얼음꽃 (2번 동그라미 아래 숨은 길 표시 자리 (600,470)와 겹치지 않게 오른쪽에) -->
+  <g transform="translate(694 472)" fill="#bfe8f7" stroke="#2a3a5c" stroke-width="2" stroke-linejoin="round">
+    <path d="M0 0L-5-9L0-20L5-9Z"/><path d="M0 0L-5-9L0-20L5-9Z" transform="rotate(60)"/><path d="M0 0L-5-9L0-20L5-9Z" transform="rotate(120)"/>
+    <path d="M0 0L-5-9L0-20L5-9Z" transform="rotate(180)"/><path d="M0 0L-5-9L0-20L5-9Z" transform="rotate(240)"/><path d="M0 0L-5-9L0-20L5-9Z" transform="rotate(300)"/>
+    <circle r="5" fill="#c3b0f5"/>
+  </g>
+  <!-- 얼어붙은 웅덩이 자리(빈 채로 둠): 어둑한 빈터와 끊긴 길 -->
+  <path d="M1110 420V470" fill="none" stroke="#8fb3d1" stroke-width="16" stroke-linecap="round" stroke-dasharray="2 26"/>
+  <circle cx="1110" cy="540" r="62" fill="#8fb3d1" stroke="#1f4458" stroke-width="6"/>
+  <!-- 눈길 -->
+  <g fill="none" stroke-linecap="round">
+    <use href="#snowMapRoad" stroke="#b8c9de" stroke-width="40"/>
+    <use href="#snowMapRoad" stroke="#e4ecf7" stroke-width="30"/>
+    <use href="#snowMapRoad" stroke="#cdd9ea" stroke-width="10" stroke-dasharray="8 30"/>
+  </g>
+  <!-- 숲 문(왼쪽): 눈 쌓인 지붕 -->
+  <g stroke="#4a3526" stroke-width="5" stroke-linejoin="round">
+    <path d="M22 440V372C22 340 44 326 66 326C88 326 110 340 110 372V440H86V374C86 358 78 350 66 350C54 350 46 358 46 374V440Z" fill="#a86c3e"/>
+  </g>
+  <path d="M46 440V374C46 358 54 350 66 350C78 350 86 358 86 374V440Z" fill="#fff3a8"/>
+  <path d="M18 344C30 328 50 320 66 320C82 320 102 328 114 344C100 338 84 340 66 336C48 340 32 338 18 344Z" fill="#f4f8ff" stroke="#8fa8c0" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 눈밭 가장자리의 전나무 -->
+  <use href="#snowMapTree" transform="translate(196 262) scale(.700)"/><use href="#snowMapTree" transform="translate(430 268) scale(.600)"/>
+  <use href="#snowMapTree" transform="translate(716 270) scale(.650)"/><use href="#snowMapTree" transform="translate(440 500) scale(.700)"/>
+  <use href="#snowMapTree" transform="translate(168 490) scale(.600)"/><use href="#snowMapTree" transform="translate(986 250) scale(.550)"/>
+  <use href="#snowMapTree" transform="translate(1010 470) scale(.600)"/><use href="#snowMapTree" transform="translate(1244 300) scale(.650)"/>
+  <!-- 눈 더미, 수정, 눈꽃 -->
+  <g fill="#fff" stroke="#d6e4f5" stroke-width="3">
+    <path d="M160 440C166 422 200 420 206 440C196 448 170 448 160 440Z"/>
+    <path d="M740 300C746 284 776 284 782 300C772 308 750 308 740 300Z"/>
+    <path d="M1180 390C1186 374 1214 374 1220 390C1210 398 1190 398 1180 390Z"/>
+  </g>
+  <use href="#snowMapCrystal" transform="translate(452 448)"/>
+  <use href="#snowMapCrystal" transform="translate(1030 392) scale(.800)"/>
+  <use href="#snowMapCrystal" transform="translate(372 300) scale(.700)"/>
+  <g fill="#fff" stroke="#9ad8f2" stroke-width="1.500">
+    <use href="#snowMapStar" transform="translate(240 330) scale(1.300)"/><use href="#snowMapStar" transform="translate(660 300)"/><use href="#snowMapStar" transform="translate(1180 230) scale(1.200)"/>
+    <use href="#snowMapStar" transform="translate(820 470)"/><use href="#snowMapStar" transform="translate(1040 220) scale(.900)"/><use href="#snowMapStar" transform="translate(360 470) scale(.800)"/>
+  </g>
+  <!-- 눈 위 발자국 -->
+  <g fill="#cdd9ea">
+    <ellipse cx="236" cy="452" rx="4" ry="6"/><ellipse cx="250" cy="446" rx="4" ry="6"/><ellipse cx="264" cy="452" rx="4" ry="6"/>
+    <ellipse cx="846" cy="462" rx="4" ry="6"/><ellipse cx="860" cy="456" rx="4" ry="6"/>
+  </g>
+  <rect width="1280" height="720" fill="url(#snowMapShade)"/>
+</svg>

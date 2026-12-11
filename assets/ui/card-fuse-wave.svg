@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 합쳐지는 카드 "끝없는 물결" (큰 물결 + 빛나는 버튼): 번개 박힌 큰 정화 반짝임에서 굵은 물결과 뒤따르는 반 크기 물결이 겹쳐 퍼지고 위에 금별. 틀: 금빛 두 겹 테 + 네 모서리 별 + 물결 묶음 배지(금빛 고리). 기준점: 가운데 (64, 64) -->
+  <defs>
+    <radialGradient id="fuseWaveGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- 금빛 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".18"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#ffc93c" stroke="#7a5410" stroke-width="3"/>
+  <rect x="9.500" y="9.500" width="109" height="109" rx="24.500" fill="none" stroke="#fff3b0" stroke-width="1.800"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#fff7d6" stroke="#7a5410" stroke-width="1.500"/>
+  <circle cx="64" cy="62" r="46" fill="url(#fuseWaveGlow)"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+  <!-- 큰 물결 (바깥) -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="64" cy="64" r="40" stroke="#2a3a5c" stroke-width="9"/>
+    <circle cx="64" cy="64" r="40" stroke="#4f9fe8" stroke-width="5"/>
+    <path d="M30 52A36 36 0 0 1 48 31" stroke="#bfe3ff" stroke-width="2.200"/>
+    <!-- 뒤따르는 반 크기 물결 -->
+    <circle cx="64" cy="64" r="24" stroke="#2a3a5c" stroke-width="8"/>
+    <circle cx="64" cy="64" r="24" stroke="#8fd0ff" stroke-width="4"/>
+  </g>
+  <!-- 가운데 반짝임과 번개 -->
+  <circle cx="64" cy="64" r="15" fill="#fff3a8" stroke="#a86a10" stroke-width="2.200"/>
+  <path d="M67 52L57 66H64L60 77L71 61H64Z" fill="#ffd34d" stroke="#a86a10" stroke-width="2.200" stroke-linejoin="round"/>
+  <!-- 금별 -->
+  <path d="M96 16L99.400 23L107 24L101.400 29.300L102.800 37L96 33.300L89.200 37L90.600 29.300L85 24L92.600 23Z" fill="#ffd34d" stroke="#7a5410" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="94.500" cy="24.500" r="1.500" fill="#fff"/>
+  <!-- 네 모서리 별 -->
+  <g fill="#fff" stroke="#7a5410" stroke-width="1.300" stroke-linejoin="round">
+    <path d="M14 8Q15 12.500 19 13.500Q15 14.500 14 19Q13 14.500 9 13.500Q13 12.500 14 8Z"/>
+    <path d="M114 8Q115 12.500 119 13.500Q115 14.500 114 19Q113 14.500 109 13.500Q113 12.500 114 8Z"/>
+    <path d="M14 109Q15 113.500 19 114.500Q15 115.500 14 120Q13 115.500 9 114.500Q13 113.500 14 109Z"/>
+    <path d="M114 109Q115 113.500 119 114.500Q115 115.500 114 120Q113 115.500 109 114.500Q113 113.500 114 109Z"/>
+  </g>
+  <!-- 물결 묶음 배지 (금빛 고리) -->
+  <circle cx="64" cy="117" r="12.500" fill="#ffc93c" stroke="#7a5410" stroke-width="2"/>
+  <circle cx="64" cy="117" r="9" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="1.800"/>
+  <path d="M57.500 118C59.200 113.800 62.300 113.800 64 118C65.700 122.200 68.800 122.200 70.500 118" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "빛나는 버튼" (물결 묶음): 큰 정화 버튼(button-burst-ready와 같은 노란 반짝 버튼)에 번개가 꽂혀 빨리 찬다. 둘레 빛살. (icon-stat-recharge를 카드 틀로 다시 그림) 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#e3f2ff" stroke="#2a3a5c" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 빛살 -->
+  <g fill="none" stroke="#ffc23d" stroke-width="4" stroke-linecap="round">
+    <path d="M56 20V27M30 36L35 41M22 62H29M30 88L35 83"/>
+  </g>
+  <!-- 큰 정화 버튼 -->
+  <circle cx="58" cy="62" r="31" fill="#ffd34d" stroke="#2a3a5c" stroke-width="3"/>
+  <circle cx="58" cy="62" r="23" fill="#fff3a8" stroke="#2a3a5c" stroke-width="2.500"/>
+  <path d="M32 58A27 27 0 0 1 52 35" fill="none" stroke="#fff8d0" stroke-width="3.500" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#2a3a5c" stroke-width="1.800">
+    <circle cx="58" cy="31" r="3.500"/><circle cx="27" cy="62" r="3.500"/><circle cx="58" cy="93" r="3.500"/>
+  </g>
+  <path d="M58 45Q59.500 60.500 75 62Q59.500 63.500 58 79Q56.500 63.500 41 62Q56.500 60.500 58 45Z" fill="#fff" stroke="#e89a1e" stroke-width="2.200" stroke-linejoin="round"/>
+  <!-- 번개 -->
+  <path d="M98 22L78 56H90L80 96L108 50H95L104 22Z" fill="#ffd34d" stroke="#2a3a5c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M97 27L85 51" fill="none" stroke="#fff8d0" stroke-width="2.500" stroke-linecap="round"/>
+  <!-- 물결 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="2.500"/>
+  <path d="M56 118C58 113 62 113 64 118C66 123 70 123 72 118" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 미끄러운 얼음 1: 맑은 하늘색, 비스듬히 흐르는 흰 빛줄기와 갇힌 공기 방울. 눈(흰색)과 한눈에 다르다.
+       가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#bfe8f7"/>
+  <!-- 깊은 곳 -->
+  <ellipse cx="20" cy="44" rx="14" ry="8" fill="#aee0f3"/>
+  <ellipse cx="46" cy="18" rx="12" ry="7" fill="#aee0f3"/>
+  <!-- 빛줄기 (왼쪽 아래 → 오른쪽 위) -->
+  <path d="M10 46L30 12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M22 54L38 26" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".6"/>
+  <path d="M40 52L52 32" fill="none" stroke="#e6f7fd" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <!-- 얼음 속 금과 방울 -->
+  <path d="M44 10l4 6l-2 6" fill="none" stroke="#dcf3fb" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#e6f7fd">
+    <circle cx="14" cy="22" r="1.600"/><circle cx="48" cy="46" r="1.300"/><circle cx="30" cy="40" r="1.100"/><circle cx="54" cy="12" r="1"/>
+  </g>
+  <path d="M12 56l0-3M10.500 54.500l3 0" stroke="#fff" stroke-width="1.200" stroke-linecap="round"/>
+</svg>

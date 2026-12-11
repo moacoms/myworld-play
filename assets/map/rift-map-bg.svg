@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- 틈새 지도 배경: 틈새 하늘과 구름 바다. 땅 조각(land-*.svg)은 코드가 (190,430) (500,300) (840,440) (1110,230)에 올린다. 그 자리는 비워 둔다.
+       멀리 작은 땅 조각이 떠 있고, 아래는 구름 바다. 글자 없음 -->
+  <defs>
+    <linearGradient id="riftBgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9bff5"/><stop offset=".45" stop-color="#cfdcff"/><stop offset="1" stop-color="#e6edff"/>
+    </linearGradient>
+    <linearGradient id="riftBgSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6edff"/><stop offset="1" stop-color="#f4f7ff"/>
+    </linearGradient>
+    <g id="riftBgCloud">
+      <ellipse rx="70" ry="22"/><circle cx="-30" cy="-12" r="24"/><circle cx="8" cy="-20" r="30"/><circle cx="40" cy="-8" r="22"/>
+    </g>
+    <g id="riftBgIslet">
+      <path d="M-18 0L-10 14L4 18L16 10L20 0Z" fill="#a892b8"/>
+      <path d="M-10 14L4 18L16 10L2 8Z" fill="#8f7aa0"/>
+      <path d="M-22 0Q0-10 22 0Q0 8-22 0Z" fill="#86d16c"/>
+    </g>
+    <path id="riftBgStar" d="M0-6Q.8-.8 6 0Q.8 .8 0 6Q-.8 .8-6 0Q-.8-.8 0-6Z"/>
+  </defs>
+  <rect width="1280" height="720" fill="url(#riftBgSky)"/>
+  <!-- 먼 별과 빛 -->
+  <g fill="#fff" opacity=".85">
+    <use href="#riftBgStar" transform="translate(120 80)"/><use href="#riftBgStar" transform="translate(330 60) scale(.7)"/><use href="#riftBgStar" transform="translate(700 50) scale(.9)"/>
+    <use href="#riftBgStar" transform="translate(980 90) scale(.6)"/><use href="#riftBgStar" transform="translate(1200 70) scale(.8)"/><use href="#riftBgStar" transform="translate(560 130) scale(.5)"/>
+    <circle cx="240" cy="140" r="2.500"/><circle cx="860" cy="120" r="2"/><circle cx="1060" cy="160" r="2.500"/><circle cx="420" cy="110" r="1.800"/><circle cx="640" cy="190" r="1.800"/>
+  </g>
+  <!-- 먼 구름 띠 -->
+  <g fill="#dde6ff">
+    <use href="#riftBgCloud" transform="translate(140 250) scale(1.100)"/><use href="#riftBgCloud" transform="translate(700 230) scale(.900)"/>
+    <use href="#riftBgCloud" transform="translate(1000 330) scale(1.000)"/><use href="#riftBgCloud" transform="translate(400 420) scale(.800)"/>
+    <use href="#riftBgCloud" transform="translate(1240 420) scale(.900)"/>
+  </g>
+  <!-- 멀리 떠 있는 작은 땅 조각 -->
+  <use href="#riftBgIslet" transform="translate(300 170) scale(1.200)"/>
+  <use href="#riftBgIslet" transform="translate(1180 140) scale(.900)"/>
+  <use href="#riftBgIslet" transform="translate(760 150) scale(.700)"/>
+  <use href="#riftBgIslet" transform="translate(60 300) scale(.800)"/>
+  <use href="#riftBgIslet" transform="translate(660 300) scale(.600)"/>
+  <!-- 구름 바다 -->
+  <path d="M0 560C120 520 220 580 340 548C460 516 560 590 680 556C800 522 900 580 1020 548C1140 516 1220 560 1280 540V720H0Z" fill="url(#riftBgSea)"/>
+  <g fill="#f4f7ff">
+    <use href="#riftBgCloud" transform="translate(90 600) scale(1.400)"/><use href="#riftBgCloud" transform="translate(330 640) scale(1.200)"/>
+    <use href="#riftBgCloud" transform="translate(560 610) scale(1.500)"/><use href="#riftBgCloud" transform="translate(800 650) scale(1.300)"/>
+    <use href="#riftBgCloud" transform="translate(1020 600) scale(1.400)"/><use href="#riftBgCloud" transform="translate(1230 640) scale(1.200)"/>
+    <use href="#riftBgCloud" transform="translate(200 690) scale(1.600)"/><use href="#riftBgCloud" transform="translate(680 700) scale(1.600)"/><use href="#riftBgCloud" transform="translate(1130 700) scale(1.500)"/>
+  </g>
+  <g fill="#fff">
+    <use href="#riftBgCloud" transform="translate(140 650) scale(.900)"/><use href="#riftBgCloud" transform="translate(460 680) scale(1.000)"/>
+    <use href="#riftBgCloud" transform="translate(900 690) scale(.900)"/><use href="#riftBgCloud" transform="translate(1250 690) scale(.800)"/>
+  </g>
+  <!-- 구름 바다 위 반짝임 -->
+  <g fill="#fff">
+    <use href="#riftBgStar" transform="translate(260 580) scale(.8)"/><use href="#riftBgStar" transform="translate(720 575) scale(.6)"/><use href="#riftBgStar" transform="translate(1180 570) scale(.7)"/>
+  </g>
+</svg>

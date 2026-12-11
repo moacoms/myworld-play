@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 눈길: 발자국이 다져진 눈. 눈밭보다 살짝 푸르고 평평하다. 가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#e4ecf7"/>
+  <ellipse cx="22" cy="22" rx="12" ry="6" fill="#ecf2fa"/>
+  <ellipse cx="42" cy="46" rx="13" ry="6" fill="#ecf2fa"/>
+  <!-- 발자국 (타원 발바닥과 발가락 셋) -->
+  <g fill="#cdd9ea">
+    <ellipse cx="24" cy="36" rx="4.200" ry="5.500" transform="rotate(-12 24 36)"/>
+    <circle cx="21.500" cy="29.500" r="1.400"/><circle cx="24.500" cy="28.800" r="1.400"/><circle cx="27.300" cy="30" r="1.300"/>
+    <ellipse cx="40" cy="20" rx="4.200" ry="5.500" transform="rotate(10 40 20)"/>
+    <circle cx="37.300" cy="13.800" r="1.300"/><circle cx="40.300" cy="12.900" r="1.400"/><circle cx="43.200" cy="13.600" r="1.400"/>
+    <ellipse cx="44" cy="52" rx="3.800" ry="5" transform="rotate(-10 44 52)"/>
+    <circle cx="42" cy="46" r="1.200"/><circle cx="44.600" cy="45.300" r="1.300"/><circle cx="47" cy="46.300" r="1.200"/>
+  </g>
+  <!-- 발자국 가장자리에 밀린 눈 -->
+  <path d="M19 40.500q5 3 10-1M35 25q5 3 10-1" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round"/>
+  <!-- 눈에 묻힌 조약돌 -->
+  <ellipse cx="14" cy="52" rx="3" ry="1.800" fill="#c6d6ea"/>
+  <ellipse cx="54" cy="34" rx="2.500" ry="1.500" fill="#c6d6ea"/>
+  <g fill="#fff"><circle cx="52" cy="12" r="1.200"/><circle cx="12" cy="14" r="1"/><circle cx="30" cy="56" r="1.100"/></g>
+</svg>

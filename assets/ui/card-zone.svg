@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "불빛 자리" (물결 묶음): 바닥에 남은 따뜻한 빛 동그라미에서 빛 방울이 오르고, 빛 안의 작은 얼룩이 녹듯 씻긴다. (skill-fire-1의 생각을 카드 틀로 다시 그림. 불꽃 대신 빛 기둥) 기준점: 가운데 (64, 64) -->
+  <defs>
+    <linearGradient id="zoneCardBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3a8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffd34d" stop-opacity=".85"/>
+    </linearGradient>
+  </defs>
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#e3f2ff" stroke="#2a3a5c" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 빛 기둥 -->
+  <path d="M26 80V34Q64 22 102 34V80Z" fill="url(#zoneCardBeam)"/>
+  <!-- 바닥 빛 동그라미 -->
+  <ellipse cx="64" cy="82" rx="42" ry="15" fill="#ffd34d" stroke="#2a3a5c" stroke-width="3"/>
+  <ellipse cx="64" cy="82" rx="30" ry="9.500" fill="#fff3a8"/>
+  <ellipse cx="64" cy="82" rx="15" ry="4.500" fill="#fff"/>
+  <!-- 녹듯 씻기는 얼룩 -->
+  <path d="M74 82C72 77 76 73 81 74C84 70 90 72 90 76C94 78 93 83 89 84C85 86 77 86 74 82Z" fill="#c9b8d6" stroke="#3d3558" stroke-width="2" stroke-linejoin="round" opacity=".85"/>
+  <circle cx="80" cy="79" r="1.500" fill="#3a2f45"/><circle cx="86" cy="79" r="1.500" fill="#3a2f45"/>
+  <path d="M81 82.500Q83 84 85 82.500" fill="none" stroke="#3a2f45" stroke-width="1.300" stroke-linecap="round"/>
+  <!-- 오르는 빛 방울 -->
+  <g fill="#fff" stroke="#e89a1e" stroke-width="2">
+    <circle cx="44" cy="58" r="5"/><circle cx="62" cy="42" r="6"/><circle cx="84" cy="54" r="4"/><circle cx="52" cy="30" r="3.500"/><circle cx="78" cy="30" r="3"/>
+  </g>
+  <!-- 물결 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#4f9fe8" stroke="#2a3a5c" stroke-width="2.500"/>
+  <path d="M56 118C58 113 62 113 64 118C66 123 70 123 72 118" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 재료 자리: 눈꽃 수정. 눈 더미에서 하늘색~연보라 결정이 셋 솟아 있다. 기준점: 가운데 (32, 36) -->
+  <ellipse cx="32" cy="55" rx="26" ry="5" fill="#2b2233" opacity=".2"/>
+  <!-- 눈 더미 -->
+  <path d="M8 52C8 42 18 38 32 38C46 38 56 42 56 52C48 56 16 56 8 52Z" fill="#f4f8ff" stroke="#9fb8cc" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M14 48Q24 43 34 44" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/>
+  <!-- 결정 셋 -->
+  <g stroke="#2a3a5c" stroke-width="2.200" stroke-linejoin="round">
+    <path d="M14 46L10 30L17 16L24 28L22 46Z" fill="#9ad8f2"/>
+    <path d="M17 16L24 28L22 46L17 44Z" fill="#7cc4ff"/>
+    <path d="M44 46L40 26L50 20L58 32L54 46Z" fill="#c3b0f5"/>
+    <path d="M50 20L58 32L54 46L48 44Z" fill="#a98fe8"/>
+    <path d="M24 46L22 22L32 6L42 22L40 46Z" fill="#bfe8f7"/>
+    <path d="M32 6L42 22L40 46L32 44Z" fill="#9ad8f2"/>
+  </g>
+  <!-- 결정 속 빛 -->
+  <g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+    <path d="M27 36L28 18M14 38L14.500 28M44 40L45 30"/>
+  </g>
+  <path d="M30 12l0-3M28.500 10.500l3 0" stroke="#fff" stroke-width="1.400" stroke-linecap="round"/>
+  <path d="M55 16Q55.500 19 58 19.500Q55.500 20 55 23Q54.500 20 52 19.500Q54.500 19 55 16Z" fill="#fff" stroke="#c3b0f5" stroke-width=".8" stroke-linejoin="round"/>
+</svg>

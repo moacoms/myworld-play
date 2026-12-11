@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- 루비: 위가 넓고 아래가 뾰족한 깎은 보석 (분홍빛 #ff6b9d). 물방울 모양의 노란 빛 조각(icon-shard)과 색·모양 모두 다르다. 가게에서는 96px로 키워 쓴다. 기준점: 가운데 (20, 20) -->
+  <!-- 보석 전체 -->
+  <path d="M11 6H29L37 15L20 36L3 15Z" fill="#ff6b9d" stroke="#8a2450" stroke-width="2.200" stroke-linejoin="round"/>
+  <!-- 윗면(크라운) -->
+  <path d="M11 6L15 15H25L29 6Z" fill="#ffb3cc"/>
+  <path d="M3 15L11 6L15 15Z" fill="#ff8fb5"/>
+  <path d="M37 15L29 6L25 15Z" fill="#ff85ad"/>
+  <!-- 아랫면(파빌리온) -->
+  <path d="M3 15H15L20 36Z" fill="#ff7aa6"/>
+  <path d="M25 15H37L20 36Z" fill="#e8467f"/>
+  <path d="M15 15H25L20 36Z" fill="#f45a90"/>
+  <!-- 면을 가르는 선 -->
+  <path d="M3 15H37M11 6L15 15L20 36L25 15L29 6" fill="none" stroke="#8a2450" stroke-width="1.300" stroke-linejoin="round"/>
+  <path d="M11 6H29L37 15L20 36L3 15Z" fill="none" stroke="#8a2450" stroke-width="2.200" stroke-linejoin="round"/>
+  <!-- 빛 -->
+  <path d="M14 8.500L17 13" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M8 17L14 25" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round" opacity=".7"/>
+  <path d="M33 2Q33.700 4.300 36 5Q33.700 5.700 33 8Q32.300 5.700 30 5Q32.300 4.300 33 2Z" fill="#fff" stroke="#ff6b9d" stroke-width=".8"/>
+</svg>

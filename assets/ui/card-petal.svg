@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "꽃잎 바람" (별 묶음, 저절로): 분홍 꽃잎 셋이 점선 길을 따라 날아가 오른쪽 아래 얼룩에 닿고, 닿은 곳이 반짝 씻긴다. (fx-petal을 카드 틀로 크게 다시 그림) 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#9b7fe0" stroke="#3d3558" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#f1ebff" stroke="#3d3558" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 날아가는 점선 길 -->
+  <path d="M24 36Q52 26 62 52Q70 74 88 80" fill="none" stroke="#9b7fe0" stroke-width="3" stroke-dasharray="5 6" stroke-linecap="round"/>
+  <!-- 씻기는 얼룩 -->
+  <path d="M84 96C80 92 82 84 89 84C92 78 102 80 102 86C108 88 108 96 102 99C98 102 88 101 84 96Z" fill="#c9b8d6" stroke="#3d3558" stroke-width="2.500" stroke-linejoin="round"/>
+  <circle cx="90" cy="91" r="1.800" fill="#3a2f45"/><circle cx="98" cy="91" r="1.800" fill="#3a2f45"/>
+  <path d="M91 96Q94 98.500 97 96" fill="none" stroke="#3a2f45" stroke-width="1.600" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#3d3558" stroke-width="1.600" stroke-linejoin="round">
+    <path d="M106 70Q107 74.500 111 75.500Q107 76.500 106 81Q105 76.500 101 75.500Q105 74.500 106 70Z"/>
+    <path d="M78 74Q78.700 77 81.500 77.700Q78.700 78.400 78 81.400Q77.300 78.400 74.500 77.700Q77.300 77 78 74Z"/>
+  </g>
+  <!-- 꽃잎 셋 (뒤로 갈수록 작다) -->
+  <g fill="#ff9ec4" stroke="#c7527f" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M18 44C16 36 21 28 31 26C32 29 32 31 31 33C34 33 36 34 38 36C36 43 26 47 18 44Z"/>
+    <path d="M42 46C38 34 45 22 60 20C62 24 62 27 61 30C65 30 68 31 71 34C68 45 54 51 42 46Z"/>
+    <path d="M58 76C54 62 62 48 80 46C82 50 83 54 81 58C86 57 90 59 93 62C90 76 72 82 58 76Z"/>
+  </g>
+  <g fill="none" stroke="#fff0f6" stroke-width="2.200" stroke-linecap="round">
+    <path d="M47 43Q53 35 60 31M63 72Q70 62 79 57"/>
+  </g>
+  <!-- 별 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#9b7fe0" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M64 109.500L66 114.500L71 114.800L67.100 118L68.400 123L64 120.300L59.600 123L60.900 118L57 114.800L62 114.500Z" fill="#fff" stroke="#3d3558" stroke-width="1.200" stroke-linejoin="round"/>
+</svg>

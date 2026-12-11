@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 미끄러운 얼음 2 (가끔): 굵은 빛줄기 하나와 눈송이 무늬가 얼어 있다 -->
+  <rect width="64" height="64" fill="#bfe8f7"/>
+  <ellipse cx="44" cy="44" rx="13" ry="8" fill="#aee0f3"/>
+  <ellipse cx="18" cy="18" rx="11" ry="7" fill="#aee0f3"/>
+  <!-- 굵은 빛줄기 -->
+  <path d="M14 52L50 10" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <path d="M8 40L26 18" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".55"/>
+  <path d="M36 56L56 32" fill="none" stroke="#e6f7fd" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <!-- 얼어 있는 눈송이 -->
+  <g fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round" transform="translate(44 22)">
+    <path d="M0-7V7M-6-3.500L6 3.500M-6 3.500L6-3.500"/>
+    <path d="M-2-5L0-7L2-5M-2 5L0 7L2 5M-6.500-1L-6-3.500L-3.500-4M3.500 4L6 3.500L6.500 1M-6.500 1L-6 3.500L-3.500 4M3.500-4L6-3.500L6.500-1" stroke-width="1.200"/>
+  </g>
+  <g fill="#e6f7fd">
+    <circle cx="14" cy="30" r="1.600"/><circle cx="54" cy="52" r="1.300"/><circle cx="22" cy="48" r="1.100"/>
+  </g>
+  <path d="M20 10l0-3M18.500 8.500l3 0" stroke="#fff" stroke-width="1.200" stroke-linecap="round"/>
+</svg>

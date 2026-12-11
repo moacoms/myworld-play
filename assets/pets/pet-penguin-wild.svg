@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 꼬마펭귄 얼룩진 모습: pet-penguin과 같은 실루엣에 탁한 얼룩이 묻고 놀란 표정. 목도리도 빛이 바랬다. 기준점: 발밑 가운데 (48, 88) -->
+  <ellipse cx="48" cy="89" rx="20" ry="4" fill="#2b2233" opacity=".2"/>
+  <g stroke="#463a52" stroke-width="2.500" stroke-linejoin="round">
+    <ellipse cx="39" cy="86" rx="7.500" ry="3.500" fill="#b08a6a"/>
+    <ellipse cx="57" cy="86" rx="7.500" ry="3.500" fill="#b08a6a"/>
+  </g>
+  <path d="M36 85.500l-2.500 2M39 85.500v2.500M42 85.500l2.500 2M54 85.500l-2.500 2M57 85.500v2.500M60 85.500l2.500 2" fill="none" stroke="#463a52" stroke-width="1.400" stroke-linecap="round"/>
+  <g stroke="#463a52" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M44 27C42 22 42 18 44 15M48 26C48 21 49 17 51 14M52 27C53 22 55 18 58 16" fill="none" stroke-width="4"/>
+    <path d="M44 27C42 22 42 18 44 15M48 26C48 21 49 17 51 14M52 27C53 22 55 18 58 16" fill="none" stroke="#8a8ea0" stroke-width="1.600"/>
+    <path d="M48 24C64 24 74 42 74 61C74 78 62 86 48 86C34 86 22 78 22 61C22 42 32 24 48 24Z" fill="#8a8ea0"/>
+    <path d="M24 56C14 60 12 70 18 76C25 74 28 66 28 59Z" fill="#767a90"/>
+    <path d="M72 56C82 60 84 70 78 76C71 74 68 66 68 59Z" fill="#767a90"/>
+  </g>
+  <path d="M48 44C58 44 66 54 66 67C66 78 58 84 48 84C38 84 30 78 30 67C30 54 38 44 48 44Z" fill="#d2cad6"/>
+  <path d="M34 42C34 32 40 28 48 28C56 28 62 32 62 42C62 50 56 54 48 54C40 54 34 50 34 42Z" fill="#d2cad6"/>
+  <g stroke="#463a52" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 58C68 62 72 70 70 78C64 74 60 68 58 62Z" fill="#b07a6a"/>
+    <path d="M26 52C32 60 64 60 70 52C71 58 62 64 48 64C34 64 25 58 26 52Z" fill="#b07a6a"/>
+  </g>
+  <path d="M31 58Q48 65 65 58" fill="none" stroke="#d6c2a8" stroke-width="2.200" stroke-linecap="round"/>
+  <path d="M64 77l1 4M67 77l2 3.500M69.500 75l2.500 2.500" fill="none" stroke="#463a52" stroke-width="1.600" stroke-linecap="round"/>
+  <!-- 얼룩 -->
+  <g fill="#7a6488">
+    <path d="M34 68C38 63 46 65 45 71C48 75 43 80 38 78C34 79 31 73 34 68Z"/>
+    <path d="M56 74C59 70 65 72 64 77C63 81 57 82 55 79C53 77 54 75 56 74Z"/>
+    <circle cx="32" cy="34" r="2.400"/>
+    <path d="M58 30C62 26 68 28 67 33C64 36 60 34 58 30Z" fill="#5f4d70"/>
+    <circle cx="48" cy="60" r="2" fill="#8a7468"/>
+    <ellipse cx="68" cy="66" rx="3.500" ry="2.500" fill="#8a7468"/>
+    <path d="M22 62C25 60 29 62 28 65C26 67 23 66 22 62Z" fill="#5f4d70"/>
+  </g>
+  <!-- 놀란 얼굴 -->
+  <g stroke="#463a52" stroke-width="1.800">
+    <circle cx="41" cy="40" r="6" fill="#fff"/>
+    <circle cx="55" cy="40" r="6" fill="#fff"/>
+  </g>
+  <circle cx="41" cy="40.500" r="2.300" fill="#3a2f45"/>
+  <circle cx="55" cy="40.500" r="2.300" fill="#3a2f45"/>
+  <path d="M35 31l5-2M61 31l-5-2" fill="none" stroke="#463a52" stroke-width="2" stroke-linecap="round"/>
+  <path d="M44 47L52 47L48 51Z" fill="#b08a6a" stroke="#463a52" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M45 48L51 48L48 54Z" fill="#8a6a50" stroke="#463a52" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 땀방울과 떨림 -->
+  <path d="M80 30C83 34 84 36 84 38A4 4 0 0 1 76 38C76 36 78 34 80 30Z" fill="#a8e0ff" stroke="#4f9fe8" stroke-width="1.200"/>
+  <path d="M12 48q-3 3 0 6M8 58q-3 3 0 6" fill="none" stroke="#463a52" stroke-width="1.800" stroke-linecap="round" opacity=".7"/>
+</svg>

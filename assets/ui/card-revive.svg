@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "되살리는 꽃" (방패 묶음): 활짝 핀 분홍 꽃 가운데에 작은 노란 하트, 둘레에 따뜻한 빛과 반짝. 한 번 지켜 주는 꽃. (flower-3을 카드 틀로 다시 그림) 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#f59a3c" stroke="#6a3f1e" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#fff1dc" stroke="#6a3f1e" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 빛 -->
+  <circle cx="64" cy="54" r="38" fill="#fff3a8" opacity=".6"/>
+  <!-- 줄기와 잎 -->
+  <path d="M64 70V100" fill="none" stroke="#2f5a3a" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#7dbb4f" stroke="#2f5a3a" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M62 94C52 98 40 94 36 84C48 80 58 86 62 94Z"/>
+    <path d="M66 88C76 92 88 88 92 78C80 74 70 80 66 88Z"/>
+  </g>
+  <!-- 꽃잎 여섯 -->
+  <g fill="#ff9ec4" stroke="#c7527f" stroke-width="2.500" stroke-linejoin="round">
+    <ellipse cx="64" cy="34" rx="11" ry="14"/>
+    <ellipse cx="64" cy="34" rx="11" ry="14" transform="rotate(60 64 52)"/>
+    <ellipse cx="64" cy="34" rx="11" ry="14" transform="rotate(120 64 52)"/>
+    <ellipse cx="64" cy="34" rx="11" ry="14" transform="rotate(180 64 52)"/>
+    <ellipse cx="64" cy="34" rx="11" ry="14" transform="rotate(240 64 52)"/>
+    <ellipse cx="64" cy="34" rx="11" ry="14" transform="rotate(300 64 52)"/>
+  </g>
+  <!-- 가운데 하트 -->
+  <circle cx="64" cy="52" r="12" fill="#ffd34d" stroke="#c7527f" stroke-width="2.500"/>
+  <path d="M64 59C58.500 55 56 52.500 56 49.500C56 46.500 60 45 64 48.500C68 45 72 46.500 72 49.500C72 52.500 69.500 55 64 59Z" fill="#ff7a8a" stroke="#8a2f3f" stroke-width="1.600" stroke-linejoin="round"/>
+  <!-- 반짝 -->
+  <g fill="#fff" stroke="#e89a1e" stroke-width="1.600" stroke-linejoin="round">
+    <path d="M26 30Q27 35 32 36Q27 37 26 42Q25 37 20 36Q25 35 26 30Z"/>
+    <path d="M102 54Q103 58 107 59Q103 60 102 64Q101 60 97 59Q101 58 102 54Z"/>
+  </g>
+  <!-- 방패 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#f59a3c" stroke="#6a3f1e" stroke-width="2.500"/>
+  <path d="M64 109.500C66.500 111 68.500 111.500 70 111.400C70 117.500 67.800 122 64 124.500C60.200 122 58 117.500 58 111.400C59.500 111.500 61.500 111 64 109.500Z" fill="#fff" stroke="#6a3f1e" stroke-width="1.400" stroke-linejoin="round"/>
+</svg>

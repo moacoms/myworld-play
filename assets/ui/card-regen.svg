@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 카드 "맑은 숨" (방패 묶음): 하트 위로 맑은 숨결 소용돌이가 오르고, 하트 옆에 위로 가는 초록 화살. 기운이 더 빨리 다시 찬다. (icon-stat-guard를 카드 틀로 다시 그림) 기준점: 가운데 (64, 64) -->
+  <!-- 틀 -->
+  <rect x="6" y="9" width="116" height="116" rx="28" fill="#2b2233" opacity=".16"/>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#f59a3c" stroke="#6a3f1e" stroke-width="3"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" fill="#fff1dc" stroke="#6a3f1e" stroke-width="1.500"/>
+  <path d="M19 46V36Q19 19 36 19H46" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 숨결 소용돌이 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M40 46C32 40 34 28 44 28C52 28 54 38 46 40M60 40C56 30 62 20 72 22C80 24 80 34 72 34" stroke="#6a3f1e" stroke-width="7"/>
+    <path d="M40 46C32 40 34 28 44 28C52 28 54 38 46 40M60 40C56 30 62 20 72 22C80 24 80 34 72 34" stroke="#c9f5e3" stroke-width="3.500"/>
+  </g>
+  <!-- 하트 -->
+  <path d="M54 98C34 85 24 75 24 62C24 49 42 42 54 55C66 42 84 49 84 62C84 75 74 85 54 98Z" fill="#ff7a8a" stroke="#6a3f1e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 60C32 54 36 51 41 51" fill="none" stroke="#ffd0d6" stroke-width="3" stroke-linecap="round"/>
+  <!-- 웃는 하트 얼굴 -->
+  <circle cx="46" cy="66" r="2.300" fill="#6a3f1e"/><circle cx="62" cy="66" r="2.300" fill="#6a3f1e"/>
+  <path d="M50 72Q54 76 58 72" fill="none" stroke="#6a3f1e" stroke-width="2" stroke-linecap="round"/>
+  <!-- 위로 가는 화살 -->
+  <path d="M98 96V54M86 66L98 52L110 66" fill="none" stroke="#2f5a3a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 96V54M86 66L98 52L110 66" fill="none" stroke="#7dbb4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 방패 배지 -->
+  <circle cx="64" cy="117" r="10.500" fill="#f59a3c" stroke="#6a3f1e" stroke-width="2.500"/>
+  <path d="M64 109.500C66.500 111 68.500 111.500 70 111.400C70 117.500 67.800 122 64 124.500C60.200 122 58 117.500 58 111.400C59.500 111.500 61.500 111 64 109.500Z" fill="#fff" stroke="#6a3f1e" stroke-width="1.400" stroke-linejoin="round"/>
+</svg>

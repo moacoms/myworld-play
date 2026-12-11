@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 숨은 길 표시(아직 못 열었음): 회색 눈꽃, 점선 테. icon-sprout-off와 같은 틀. 기준점: 가운데 (24, 24) -->
+  <circle cx="24" cy="24" r="21" fill="#e4e6e0" stroke="#6b7570" stroke-width="2.500" stroke-dasharray="5 4"/>
+  <g fill="#c8cfc8" stroke="#6b7570" stroke-width="1.800" stroke-linejoin="round">
+    <path d="M24 8L27.500 17L24 22L20.500 17Z"/>
+    <path d="M24 8L27.500 17L24 22L20.500 17Z" transform="rotate(60 24 22)"/>
+    <path d="M24 8L27.500 17L24 22L20.500 17Z" transform="rotate(120 24 22)"/>
+    <path d="M24 8L27.500 17L24 22L20.500 17Z" transform="rotate(180 24 22)"/>
+    <path d="M24 8L27.500 17L24 22L20.500 17Z" transform="rotate(240 24 22)"/>
+    <path d="M24 8L27.500 17L24 22L20.500 17Z" transform="rotate(300 24 22)"/>
+  </g>
+  <circle cx="24" cy="22" r="4" fill="#b4bcb4" stroke="#6b7570" stroke-width="1.500"/>
+  <path d="M24 38V33" fill="none" stroke="#6b7570" stroke-width="2.500" stroke-linecap="round"/>
+  <path d="M24 37C19 37 16 34 15 31C19 30 23 33 24 37Z" fill="#b4bcb4" stroke="#6b7570" stroke-width="1.600" stroke-linejoin="round"/>
+</svg>

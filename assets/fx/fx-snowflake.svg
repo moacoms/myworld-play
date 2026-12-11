@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- 눈가루, 얼음 응원, 얼음 능력자의 효과 조각: 여섯 가지 눈송이. 기준점: 가운데 (12, 12) -->
+  <g fill="none" stroke="#4f9fe8" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3V21M4.200 7.500L19.800 16.500M4.200 16.500L19.800 7.500"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3V21M4.200 7.500L19.800 16.500M4.200 16.500L19.800 7.500"/>
+    <path d="M9.500 5.500L12 3L14.500 5.500M9.500 18.500L12 21L14.500 18.500M4 10.500L4.200 7.500L7.200 7.300M16.800 16.700L19.800 16.500L20 13.500M4 13.500L4.200 16.500L7.200 16.700M16.800 7.300L19.800 7.500L20 10.500"/>
+  </g>
+  <circle cx="12" cy="12" r="1.600" fill="#fff"/>
+</svg>

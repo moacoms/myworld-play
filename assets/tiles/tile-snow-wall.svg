@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 눈꽃 호수 벽: 위에서 본 눈 덮인 전나무 숲. 네 방향 모두 이어진다.
+       tile-forest-wall과 같은 자리에 나무를 두고, 가장자리를 넘는 나무는 반대편에 같은 것을 둔다 -->
+  <defs>
+    <g id="snowWallTree">
+      <circle cx="2" cy="3" r="15" fill="#1f4458"/>
+      <circle r="15" fill="#2f6e7a"/>
+      <circle cx="-2" cy="-2" r="11" fill="#3b8a8c"/>
+      <!-- 눈 덮인 꼭대기 -->
+      <path d="M-7-9C-4-14 4-14 7-9C8-4 4 0 0 1C-4 0-8-4-7-9Z" fill="#f4f8ff"/>
+      <path d="M-5-8C-3-11 3-11 5-8C5-5 2-3 0-3C-2-3-5-5-5-8Z" fill="#fff"/>
+      <circle cx="6" cy="7" r="2.200" fill="#f4f8ff"/><circle cx="-8" cy="6" r="1.700" fill="#f4f8ff"/>
+      <circle cx="8" cy="-2" r="1.600" fill="#dce9f5"/>
+    </g>
+  </defs>
+  <rect width="64" height="64" fill="#244c5e"/>
+  <!-- 안쪽 나무 -->
+  <use href="#snowWallTree" transform="translate(17 17)"/>
+  <use href="#snowWallTree" transform="translate(47 46) scale(.950)"/>
+  <use href="#snowWallTree" transform="translate(46 15) scale(.800)"/>
+  <use href="#snowWallTree" transform="translate(17 47) scale(.800)"/>
+  <use href="#snowWallTree" transform="translate(32 32) scale(.700)"/>
+  <!-- 가장자리를 넘는 나무(좌우, 위아래 짝) -->
+  <use href="#snowWallTree" transform="translate(0 33) scale(.750)"/>
+  <use href="#snowWallTree" transform="translate(64 33) scale(.750)"/>
+  <use href="#snowWallTree" transform="translate(32 0) scale(.750)"/>
+  <use href="#snowWallTree" transform="translate(32 64) scale(.750)"/>
+  <use href="#snowWallTree" transform="translate(0 0) scale(.600)"/>
+  <use href="#snowWallTree" transform="translate(64 0) scale(.600)"/>
+  <use href="#snowWallTree" transform="translate(0 64) scale(.600)"/>
+  <use href="#snowWallTree" transform="translate(64 64) scale(.600)"/>
+</svg>

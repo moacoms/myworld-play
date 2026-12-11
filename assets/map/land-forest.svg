@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <!-- 틈새 지도의 땅 조각: 큰 숲. 초록 섬 위에 둥근 나무들과 숲 문. 봉인석 빛과 왕관은 코드가 위에 올린다. 기준점: 가운데 (110, 110) -->
+  <defs>
+    <g id="landForestTree">
+      <path d="M0 14V0" stroke="#5a3a26" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="2" cy="-4" r="16" fill="#245c44"/>
+      <circle cy="-6" r="16" fill="#3a8a58" stroke="#245c44" stroke-width="3"/>
+      <circle cx="-4" cy="-10" r="10" fill="#469a62"/>
+      <circle cx="-7" cy="-13" r="5" fill="#57ab6e"/>
+    </g>
+  </defs>
+  <ellipse cx="110" cy="198" rx="70" ry="13" fill="#2b2233" opacity=".15"/>
+  <!-- 섬 바위 아랫면 -->
+  <g stroke="#5c4a6a" stroke-width="4" stroke-linejoin="round">
+    <path d="M26 118L44 164L80 188L110 196L142 186L178 162L194 118Z" fill="#b79a86"/>
+    <path d="M44 164L80 188L110 196L142 186L178 162L134 152L92 156Z" fill="#9a80a6"/>
+  </g>
+  <path d="M60 144Q86 156 110 152M134 166Q156 156 170 140" fill="none" stroke="#d2b8a6" stroke-width="3" stroke-linecap="round"/>
+  <!-- 숲 윗면 -->
+  <path d="M20 116Q110 72 200 116Q110 160 20 116Z" fill="#5aa860" stroke="#245c44" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M50 114Q110 90 170 114Q110 138 50 114Z" fill="#63b268"/>
+  <!-- 길 -->
+  <path d="M80 130Q110 118 140 126" fill="none" stroke="#c9a274" stroke-width="9" stroke-linecap="round"/>
+  <!-- 나무들 -->
+  <use href="#landForestTree" transform="translate(50 118)"/>
+  <use href="#landForestTree" transform="translate(170 116) scale(.950)"/>
+  <use href="#landForestTree" transform="translate(84 100) scale(1.100)"/>
+  <use href="#landForestTree" transform="translate(138 98) scale(1.050)"/>
+  <use href="#landForestTree" transform="translate(110 84) scale(1.250)"/>
+  <use href="#landForestTree" transform="translate(70 134) scale(.800)"/>
+  <use href="#landForestTree" transform="translate(154 136) scale(.800)"/>
+  <!-- 숲 문 -->
+  <g stroke="#4a3526" stroke-width="3" stroke-linejoin="round">
+    <path d="M100 136V120C100 112 104 108 110 108C116 108 120 112 120 120V136H114V121C114 117 112 115 110 115C108 115 106 117 106 121V136Z" fill="#a86c3e"/>
+  </g>
+  <path d="M106 136V121C106 117 108 115 110 115C112 115 114 117 114 121V136Z" fill="#fff3a8"/>
+  <!-- 꽃 -->
+  <g stroke="#c7527f" stroke-width="1.500">
+    <circle cx="92" cy="138" r="3.500" fill="#ff9ec4"/><circle cx="132" cy="140" r="3.500" fill="#fff"/>
+  </g>
+  <circle cx="92" cy="138" r="1.300" fill="#ffd34d"/><circle cx="132" cy="140" r="1.300" fill="#ffd34d"/>
+  <!-- 둘레 구름 -->
+  <g fill="#fff" opacity=".9">
+    <ellipse cx="38" cy="156" rx="22" ry="8"/><circle cx="32" cy="152" r="8"/><circle cx="44" cy="150" r="9"/>
+    <ellipse cx="184" cy="166" rx="20" ry="7"/><circle cx="180" cy="162" r="7"/><circle cx="190" cy="161" r="8"/>
+  </g>
+</svg>

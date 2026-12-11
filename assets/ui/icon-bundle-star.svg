@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- 카드 묶음 표시 "별" (저절로, 도우미). 연보라 동그라미에 흰 별. 기준점: 가운데 (16, 16) -->
+  <circle cx="16" cy="17.200" r="13.500" fill="#2b2233" opacity=".18"/>
+  <circle cx="16" cy="16" r="13.500" fill="#9b7fe0" stroke="#3d3558" stroke-width="2.500"/>
+  <path d="M5.500 14A11 11 0 0 1 12 5.500" fill="none" stroke="#ddd0ff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 5.500L19 12L26 12.500L20.700 17L22.400 24L16 20.300L9.600 24L11.300 17L6 12.500L13 12Z" fill="#fff" stroke="#3d3558" stroke-width="1.800" stroke-linejoin="round"/>
+  <circle cx="16" cy="16" r="2" fill="#ffd34d"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- 눈꽃 호수 지도의 대장 칸: 얼어붙은 얼룩 웅덩이. 탁한 보라 얼음의 구멍에서 마쿨라의 네모 눈 두 개가 내다본다.
+       node-boss와 같은 틀(눈 테두리). 기준점: 가운데 (80, 80) -->
+  <defs>
+    <radialGradient id="nodeBossSnowPool" cx=".45" cy=".4" r=".65">
+      <stop offset="0" stop-color="#a99bc8"/><stop offset=".7" stop-color="#8676ac"/><stop offset="1" stop-color="#6b5a90"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="80" cy="84" rx="70" ry="70" fill="#2b2233" opacity=".18"/>
+  <!-- 울퉁불퉁한 눈 테 -->
+  <path d="M80 10C96 10 104 18 116 20C134 24 146 40 146 56C152 70 152 90 146 104C142 124 126 140 108 144C96 152 64 152 52 144C32 140 18 124 14 104C8 90 8 70 14 56C14 40 28 24 46 20C58 18 64 10 80 10Z" fill="#e8eff9" stroke="#463a52" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="80" cy="80" r="56" fill="url(#nodeBossSnowPool)" stroke="#463a52" stroke-width="3.500"/>
+  <!-- 서리 빛과 금 -->
+  <path d="M38 64Q46 42 70 34" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 44L110 36L122 40M40 100L32 108M118 112L128 108" stroke="#463a52" stroke-width="4" opacity=".7"/>
+    <path d="M100 44L110 36L122 40M40 100L32 108M118 112L128 108" stroke="#e6ecfb" stroke-width="1.600"/>
+  </g>
+  <!-- 얼음 구멍 -->
+  <ellipse cx="80" cy="86" rx="44" ry="30" fill="#e6ecfb" stroke="#463a52" stroke-width="3.500"/>
+  <ellipse cx="80" cy="88" rx="37" ry="24" fill="#55406a" stroke="#463a52" stroke-width="3"/>
+  <!-- 내다보는 네모 눈과 심술 눈썹 -->
+  <g stroke="#463a52" stroke-width="3.500" stroke-linejoin="round">
+    <rect x="50" y="76" width="26" height="24" rx="5" fill="#f6efd6"/>
+    <rect x="84" y="76" width="26" height="24" rx="5" fill="#f6efd6"/>
+  </g>
+  <rect x="63" y="85" width="12" height="12" rx="3" fill="#3a2f45"/>
+  <rect x="85" y="85" width="12" height="12" rx="3" fill="#3a2f45"/>
+  <rect x="65" y="87" width="3.500" height="3.500" rx="1" fill="#fff"/>
+  <rect x="87" y="87" width="3.500" height="3.500" rx="1" fill="#fff"/>
+  <path d="M46 68L74 76M114 68L86 76" fill="none" stroke="#463a52" stroke-width="6" stroke-linecap="round"/>
+  <!-- 눈 더미와 얼룩 방울 -->
+  <g fill="#f4f8ff" stroke="#9fb8cc" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M24 60C24 50 40 49 42 60Z"/><path d="M108 136C108 128 124 127 126 136Z"/>
+  </g>
+  <g fill="#8676ac" stroke="#b79ad0" stroke-width="2">
+    <circle cx="120" cy="60" r="5"/><circle cx="50" cy="128" r="4"/><circle cx="130" cy="92" r="3.500"/>
+  </g>
+</svg>

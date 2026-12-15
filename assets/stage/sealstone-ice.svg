@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- 봉인석을 덮은 얼룩 얼음 한 겹. sealstone-vine과 같은 방식으로 쓴다:
+       (96, 96)을 중심으로 0도, 120도, 240도 돌려 봉인석 위에 세 겹 겹친다. 한 겹씩 걷어 내면 봉인석이 점점 또렷해진다.
+       속이 비치는 탁한 얼음이라 한 겹만으로는 옅고 세 겹이 겹치면 짙다. 모든 점이 중심에서 94 안쪽이라 돌려도 잘리지 않는다 -->
+  <!-- 얼음 덩이 (비침) -->
+  <path d="M174 96L154 134L124 176L72 162L26 136L30 84L42 32L96 28L150 32L162 70Z" fill="#aab4d8" opacity=".4" stroke="#463a52" stroke-width="3.500" stroke-linejoin="round" stroke-opacity=".9"/>
+  <!-- 깎인 면 -->
+  <path d="M174 96L154 134L124 176L110 120L134 82L162 70Z" fill="#8690bc" opacity=".32"/>
+  <path d="M42 32L96 28L150 32L134 82L84 62Z" fill="#e6ecfb" opacity=".3"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 면의 모서리 -->
+    <path d="M84 62L134 82L110 120L60 116L84 62M42 32L84 62M150 32L134 82M162 70L134 82M110 120L124 176M60 116L26 136M60 116L72 162M30 84L60 116" stroke="#e6ecfb" stroke-width="2" opacity=".75"/>
+    <!-- 빛 -->
+    <path d="M40 124L43 86L50 50" stroke="#fff" stroke-width="5" opacity=".7"/>
+    <path d="M62 38L90 36" stroke="#fff" stroke-width="4" opacity=".7"/>
+    <path d="M140 138L128 160" stroke="#fff" stroke-width="3" opacity=".5"/>
+  </g>
+  <!-- 얼음에 갇힌 얼룩 -->
+  <g fill="#7a6488" stroke="#463a52" stroke-width="2" stroke-linejoin="round" opacity=".9">
+    <path d="M136 98C136 90 148 88 152 94C160 96 158 108 150 108C146 114 134 108 136 98Z"/>
+    <path d="M62 136C62 130 72 128 75 133C81 134 80 143 74 143C70 147 61 143 62 136Z"/>
+    <circle cx="112" cy="46" r="5"/><circle cx="52" cy="70" r="3.500"/><circle cx="104" cy="150" r="3"/>
+  </g>
+  <g fill="#fff" opacity=".6">
+    <circle cx="142" cy="95" r="1.800"/><circle cx="110.500" cy="44.500" r="1.500"/>
+  </g>
+</svg>

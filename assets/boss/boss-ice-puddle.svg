@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" width="320" height="192">
+  <!-- 설원 대장 방의 얼어붙은 얼룩 웅덩이 (밟아도 괜찮다). boss-puddle과 같은 자리·같은 테두리 모양.
+       탁한 보라 얼음에 서리 빛과 금, 가운데에 얼룩이 뽀글대는 얼음 구멍. 기준점: 가운데 (160, 96). 바탕 투명 -->
+  <defs>
+    <radialGradient id="bossIcePuddleIn" cx=".45" cy=".4" r=".65">
+      <stop offset="0" stop-color="#a99bc8"/><stop offset=".7" stop-color="#8676ac"/><stop offset="1" stop-color="#6b5a90"/>
+    </radialGradient>
+  </defs>
+  <!-- 눈 가장자리 -->
+  <path d="M30 98C14 70 44 28 98 20C130 6 182 6 214 18C272 22 310 58 300 96C314 132 270 176 206 176C176 190 130 190 104 178C46 176 6 136 30 98Z" fill="#d6e4f5" stroke="#9fb8cc" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 얼어붙은 얼룩 -->
+  <path d="M42 98C30 74 58 38 104 32C134 20 180 20 208 30C258 34 290 64 284 96C294 126 258 162 204 162C176 174 134 174 108 164C60 162 22 130 42 98Z" fill="url(#bossIcePuddleIn)" stroke="#463a52" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 얼음 속 탁한 무늬 -->
+  <ellipse cx="236" cy="112" rx="20" ry="10" fill="#5b4a6b" opacity=".6"/>
+  <ellipse cx="92" cy="126" rx="22" ry="9" fill="#5b4a6b" opacity=".5"/>
+  <ellipse cx="110" cy="62" rx="18" ry="8" fill="#b7aad6" opacity=".6"/>
+  <!-- 서리 빛줄기 -->
+  <g fill="none" stroke="#fff" stroke-linecap="round">
+    <path d="M70 76Q86 52 118 44M200 44Q224 46 240 58" stroke-width="5" opacity=".75"/>
+    <path d="M64 118L84 92M226 140L246 116M252 92L262 80" stroke-width="4" opacity=".5"/>
+  </g>
+  <!-- 금 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 96L96 90L80 100M200 100L224 92L236 78M150 122L140 142L122 148M176 74L184 54" stroke="#463a52" stroke-width="4.500" opacity=".7"/>
+    <path d="M120 96L96 90L80 100M200 100L224 92L236 78M150 122L140 142L122 148M176 74L184 54" stroke="#e6ecfb" stroke-width="1.800"/>
+  </g>
+  <!-- 가운데 얼음 구멍 -->
+  <ellipse cx="160" cy="98" rx="46" ry="24" fill="#e6ecfb" stroke="#463a52" stroke-width="3.500"/>
+  <ellipse cx="160" cy="100" rx="38" ry="18" fill="#55406a" stroke="#463a52" stroke-width="3"/>
+  <ellipse cx="156" cy="104" rx="24" ry="9" fill="#6b4f7d"/>
+  <path d="M132 96Q146 86 168 86" fill="none" stroke="#b79ad0" stroke-width="3.500" stroke-linecap="round" opacity=".8"/>
+  <!-- 뽀글 방울 -->
+  <g fill="#8a6aa0" stroke="#b79ad0" stroke-width="2.500">
+    <circle cx="148" cy="102" r="6"/><circle cx="174" cy="106" r="4.500"/><circle cx="164" cy="94" r="3.500"/>
+  </g>
+  <circle cx="146" cy="100" r="1.800" fill="#fff" opacity=".7"/>
+  <!-- 가장자리 눈 더미와 얼어붙은 얼룩 방울 -->
+  <g fill="#f4f8ff" stroke="#9fb8cc" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M22 76C22 66 40 64 42 76Z"/><path d="M270 150C270 140 292 138 294 150Z"/><path d="M236 28C236 20 254 19 256 28Z"/>
+  </g>
+  <g fill="#8676ac" stroke="#463a52" stroke-width="2.500">
+    <circle cx="20" cy="110" r="6"/><circle cx="304" cy="118" r="6"/><circle cx="62" cy="166" r="4"/><circle cx="288" cy="46" r="4"/>
+  </g>
+</svg>

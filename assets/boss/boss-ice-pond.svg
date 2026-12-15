@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" width="320" height="192">
+  <!-- 이긴 뒤 맑은 얼음 연못. boss-ice-puddle과 같은 자리·모양. 맑은 하늘빛 얼음에 빛줄기, 가운데 맑은 물 구멍, 둘레에 눈꽃과 수정.
+       기준점: 가운데 (160, 96). 바탕 투명 -->
+  <defs>
+    <radialGradient id="bossIcePondIn" cx=".45" cy=".4" r=".65">
+      <stop offset="0" stop-color="#f2fcff"/><stop offset=".6" stop-color="#bfe8f7"/><stop offset="1" stop-color="#8fd0ee"/>
+    </radialGradient>
+    <g id="bossIcePondFlower">
+      <path d="M0 0L-3-5L0-10L3-5ZM0 0L5.600-2.400L8.700-5L7.300 1ZM0 0L-5.600-2.400L-8.700-5L-7.300 1ZM0 0L3 5L0 10L-3 5ZM0 0L5.600 2.400L8.700 5L7.300-1ZM0 0L-5.600 2.400L-8.700 5L-7.300-1Z" fill="#fff" stroke="#6f9ac4" stroke-width="1.400" stroke-linejoin="round"/>
+      <circle r="2.600" fill="#c3b0f5"/>
+    </g>
+  </defs>
+  <!-- 눈 가장자리 -->
+  <path d="M30 98C14 70 44 28 98 20C130 6 182 6 214 18C272 22 310 58 300 96C314 132 270 176 206 176C176 190 130 190 104 178C46 176 6 136 30 98Z" fill="#f4f8ff" stroke="#9fb8cc" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 맑은 얼음 -->
+  <path d="M42 98C30 74 58 38 104 32C134 20 180 20 208 30C258 34 290 64 284 96C294 126 258 162 204 162C176 174 134 174 108 164C60 162 22 130 42 98Z" fill="url(#bossIcePondIn)" stroke="#3d6a78" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 빛줄기 -->
+  <g fill="none" stroke="#fff" stroke-linecap="round">
+    <path d="M70 76Q86 52 118 44M200 44Q224 46 240 58" stroke-width="5" opacity=".9"/>
+    <path d="M64 124L92 88M222 144L250 108M104 148L116 132M252 90L262 78" stroke-width="5" opacity=".7"/>
+    <path d="M78 132L98 106M238 144L258 118" stroke-width="2.500" opacity=".7"/>
+  </g>
+  <!-- 가운데 맑은 물 구멍 -->
+  <ellipse cx="160" cy="98" rx="46" ry="24" fill="#fff" stroke="#3d6a78" stroke-width="3.500"/>
+  <ellipse cx="160" cy="100" rx="38" ry="18" fill="#5fb4e6" stroke="#3d6a78" stroke-width="3"/>
+  <g fill="none" stroke="#dff4fc" stroke-width="2.500" stroke-linecap="round">
+    <path d="M138 98q6-4 12 0q6 4 12 0"/><path d="M158 108q5-3.500 10 0q5 3.500 10 0"/>
+  </g>
+  <circle cx="176" cy="94" r="2" fill="#fff"/>
+  <!-- 얼음 속 눈송이 -->
+  <g fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" transform="translate(224 84)">
+    <path d="M0-9V9M-8-4.500L8 4.500M-8 4.500L8-4.500"/>
+  </g>
+  <!-- 둘레의 수정 -->
+  <g stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M24 84L22 68L30 58L38 68L36 84Z" fill="#9ad8f2"/><path d="M30 58L38 68L36 84L30 82Z" fill="#7cc4ff"/>
+    <path d="M276 152L275 138L283 130L290 138L289 152Z" fill="#c3b0f5"/><path d="M283 130L290 138L289 152L283 150Z" fill="#a98fe8"/>
+  </g>
+  <!-- 가장자리 눈꽃 -->
+  <use href="#bossIcePondFlower" transform="translate(44 150)"/>
+  <use href="#bossIcePondFlower" transform="translate(292 60) scale(.9)"/>
+  <use href="#bossIcePondFlower" transform="translate(150 12) scale(.8)"/>
+  <use href="#bossIcePondFlower" transform="translate(246 28) scale(.8)"/>
+  <use href="#bossIcePondFlower" transform="translate(100 178) scale(.7)"/>
+  <!-- 반짝임 -->
+  <path d="M120 60Q121.500 68.500 130 70Q121.500 71.500 120 80Q118.500 71.500 110 70Q118.500 68.500 120 60Z" fill="#fff" stroke="#9ad8f2" stroke-width="1.200"/>
+  <path d="M206 128Q207 133.500 212 134.500Q207 135.500 206 141Q205 135.500 200 134.500Q205 133.500 206 128Z" fill="#fff" stroke="#c3b0f5" stroke-width="1"/>
+</svg>

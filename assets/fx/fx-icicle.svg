@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 96" width="64" height="96">
+  <!-- 얼룩 고드름: 위에서 톡 떨어지는 말랑한 보라 고드름. 끝이 둥글고 얼굴이 없다 (얼룩 덩이 fx-stain-ball과 한 벌).
+       위쪽에 눈 모자, 아래 끝은 물방울처럼 둥글다. 기준점: 가운데 (32, 48). 떨어지는 방향은 아래 -->
+  <defs>
+    <linearGradient id="icicleFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b79ad0"/><stop offset=".5" stop-color="#8d6fa8"/><stop offset="1" stop-color="#6b4f85"/>
+    </linearGradient>
+  </defs>
+  <!-- 옅은 테 (어느 바닥에서도 보이게) -->
+  <path d="M32 2C50 2 60 12 58 26C56 48 46 68 42 82C40 94 24 94 22 82C18 68 8 48 6 26C4 12 14 2 32 2Z" fill="#e6d6f7" opacity=".4"/>
+  <!-- 몸 -->
+  <path d="M32 8C46 8 54 16 52 28C50 46 42 64 38 80C36 89 28 89 26 80C22 64 14 46 12 28C10 16 18 8 32 8Z" fill="url(#icicleFill)" stroke="#463a52" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 얼음 결 -->
+  <path d="M38 30C38 44 34 60 32 74" fill="none" stroke="#5b4a6b" stroke-width="2.500" stroke-linecap="round" opacity=".7"/>
+  <ellipse cx="36" cy="46" rx="5" ry="7" fill="#5b4a6b" opacity=".55"/>
+  <circle cx="27" cy="62" r="2.500" fill="#8a7468"/>
+  <!-- 번들거림 -->
+  <path d="M20 30C21 40 24 50 26 58" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" opacity=".6"/>
+  <circle cx="30" cy="78" r="2" fill="#fff" opacity=".6"/>
+  <!-- 눈 모자 -->
+  <path d="M10 24C6 12 16 4 32 4C48 4 58 12 54 24C50 30 46 24 42 28C38 32 34 25 30 28C26 31 22 25 18 28C14 30 12 28 10 24Z" fill="#f4f8ff" stroke="#463a52" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M16 16Q22 9 32 9" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/>
+  <path d="M40 18Q46 16 49 20" fill="none" stroke="#d6e4f5" stroke-width="2" stroke-linecap="round"/>
+</svg>

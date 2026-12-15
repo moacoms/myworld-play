@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 살얼음 2 (금 조금): tile-ice-thin-1과 바탕이 같고 가운데에서 금이 세 갈래로 번졌다.
+       금은 짙은 물빛 선 위에 흰 선을 얹어 또렷하다. 가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#93c6ec"/>
+  <ellipse cx="21" cy="24" rx="13" ry="8" fill="#7fb6e4"/>
+  <ellipse cx="44" cy="44" rx="12" ry="7" fill="#7fb6e4"/>
+  <g fill="none" stroke="#e6f7fd" stroke-linecap="round">
+    <path d="M9 30C9 19 17 13 27 14" stroke-width="2.200" opacity=".8"/>
+    <path d="M36 52C46 54 55 49 55 40" stroke-width="2.200" opacity=".8"/>
+    <path d="M40 12Q49 12 52 20" stroke-width="1.800" opacity=".6"/>
+    <path d="M12 44Q14 52 23 53" stroke-width="1.800" opacity=".6"/>
+  </g>
+  <path d="M16 42L28 22" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+  <!-- 금: 가운데에서 세 갈래 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M33 33L27 25L29 17M33 33L43 30L49 34M33 33L31 42L36 49" stroke="#4f86c9" stroke-width="4" opacity=".75"/>
+    <path d="M33 33L27 25L29 17M33 33L43 30L49 34M33 33L31 42L36 49" stroke="#fff" stroke-width="1.600"/>
+  </g>
+  <g fill="#dff4fc">
+    <circle cx="38" cy="22" r="1.500"/><circle cx="22" cy="46" r="1.200"/><circle cx="50" cy="26" r="1.100"/>
+  </g>
+</svg>

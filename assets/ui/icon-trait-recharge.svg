@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- 특성: 채우기 돕기 (오로라물범). 물범이 코로 빛 구슬을 굴려 올린다. 구슬 둘레에 오로라빛 고리가 차오른다.
+       icon-trait-shard/swift/care와 같은 틀. 기준점: 가운데 (20, 20) -->
+  <defs>
+    <linearGradient id="traitRechargeAurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fe8c0"/><stop offset=".4" stop-color="#7fcfff"/><stop offset=".75" stop-color="#b9a4f5"/><stop offset="1" stop-color="#ff9fd6"/>
+    </linearGradient>
+    <clipPath id="traitRechargeHead"><ellipse cx="15" cy="27" rx="10.500" ry="9"/></clipPath>
+  </defs>
+  <circle cx="20" cy="21.200" r="17.500" fill="#2b2233" opacity=".18"/>
+  <circle cx="20" cy="20" r="17.500" fill="#eaf6ff" stroke="#3d3558" stroke-width="2.200"/>
+  <path d="M6.500 18A13.500 13.500 0 0 1 16.500 7" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" opacity=".8"/>
+  <!-- 차오르는 오로라 고리 -->
+  <path d="M19.500 12.500A8 8 0 1 1 30.500 21" fill="none" stroke="#3d4a66" stroke-width="5" stroke-linecap="round"/>
+  <path d="M19.500 12.500A8 8 0 1 1 30.500 21" fill="none" stroke="url(#traitRechargeAurora)" stroke-width="2.600" stroke-linecap="round"/>
+  <!-- 빛 구슬 -->
+  <circle cx="26" cy="13" r="5" fill="#fff6b8" stroke="#c9961e" stroke-width="1.600"/>
+  <circle cx="24.500" cy="11.500" r="1.500" fill="#fff"/>
+  <!-- 물범 머리 (오로라 무늬) -->
+  <ellipse cx="15" cy="27" rx="10.500" ry="9" fill="#f6f6ff" stroke="#3d4a66" stroke-width="2"/>
+  <g clip-path="url(#traitRechargeHead)">
+    <path d="M3 26C7 22 10 26 14 23C18 20 22 24 27 21V14H3Z" fill="url(#traitRechargeAurora)"/>
+  </g>
+  <ellipse cx="15" cy="27" rx="10.500" ry="9" fill="none" stroke="#3d4a66" stroke-width="2"/>
+  <ellipse cx="11" cy="27" rx="1.700" ry="2.200" fill="#2a3350"/><ellipse cx="19.500" cy="26" rx="1.700" ry="2.200" fill="#2a3350"/>
+  <circle cx="11.600" cy="26.200" r=".7" fill="#fff"/><circle cx="20.100" cy="25.200" r=".7" fill="#fff"/>
+  <ellipse cx="16" cy="30.500" rx="3.400" ry="2.300" fill="#fff" stroke="#c9d3ee" stroke-width=".8"/>
+  <path d="M14.800 29Q16 28.500 17.200 29Q17.200 30.300 16 30.800Q14.800 30.300 14.800 29Z" fill="#3d4a66"/>
+  <ellipse cx="8" cy="30.500" rx="1.700" ry="1.100" fill="#ff8fb5" opacity=".6"/>
+  <!-- 반짝 -->
+  <path d="M33 26Q33.400 28.600 35.500 29Q33.400 29.400 33 32Q32.600 29.400 30.500 29Q32.600 28.600 33 26Z" fill="#fff" stroke="#b9a4f5" stroke-width=".8" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 살얼음 3 (금 많이): 곧 깨질 듯 금이 온통 번졌고, 금 사이 조각 둘이 살짝 내려앉아 물이 보인다.
+       tile-ice-thin-1, -2와 바탕이 같다. 가장자리 6px 안쪽에만 무늬를 둔다 -->
+  <rect width="64" height="64" fill="#93c6ec"/>
+  <ellipse cx="21" cy="24" rx="13" ry="8" fill="#7fb6e4"/>
+  <ellipse cx="44" cy="44" rx="12" ry="7" fill="#7fb6e4"/>
+  <g fill="none" stroke="#e6f7fd" stroke-linecap="round">
+    <path d="M9 30C9 19 17 13 27 14" stroke-width="2.200" opacity=".7"/>
+    <path d="M36 52C46 54 55 49 55 40" stroke-width="2.200" opacity=".7"/>
+  </g>
+  <!-- 내려앉은 조각 (물이 비친다) -->
+  <path d="M33 33L43 30L41 20L29 17L27 25Z" fill="#6ea6dc"/>
+  <path d="M33 33L31 42L20 45L17 35L27 25Z" fill="#79b0e2"/>
+  <!-- 금: 가운데에서 여섯 갈래, 가지까지 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M33 33L27 25L29 17L25 9M33 33L43 30L49 34L56 31M33 33L31 42L36 49L34 56M27 25L17 35L9 36M43 30L41 20L48 12M31 42L20 45L15 52M49 34L50 44M29 17L41 20M17 35L20 45M36 49L46 51" stroke="#4f86c9" stroke-width="4" opacity=".8"/>
+    <path d="M33 33L27 25L29 17L25 9M33 33L43 30L49 34L56 31M33 33L31 42L36 49L34 56M27 25L17 35L9 36M43 30L41 20L48 12M31 42L20 45L15 52M49 34L50 44M29 17L41 20M17 35L20 45M36 49L46 51" stroke="#fff" stroke-width="1.600"/>
+  </g>
+  <!-- 금에서 새는 물방울 -->
+  <g fill="#dff4fc">
+    <circle cx="33" cy="33" r="2.200"/><circle cx="52" cy="22" r="1.200"/><circle cx="12" cy="24" r="1.200"/><circle cx="26" cy="52" r="1.100"/>
+  </g>
+</svg>

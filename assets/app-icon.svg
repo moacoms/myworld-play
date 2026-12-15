@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 홈 화면 아이콘 원본: 파비콘과 같은 그림(구름 바다 위에 떠 있는 땅 조각과 새싹)을 꽉 찬 정사각형으로 다시 그렸다.
+       바탕은 투명하지 않고 모서리도 둥글리지 않는다 (기기가 깎는다). 중요한 그림은 가장자리 10% 안쪽(52~460)에만 있고,
+       가운데 80% 동그라미 안에 들어가 안드로이드의 둥근 아이콘으로 깎여도 잘리지 않는다. 글자 없음.
+       PNG: public/icons/icon-192.png, icon-512.png, apple-touch-icon.png(180) -->
+  <defs>
+    <linearGradient id="appIconSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fa2ff"/><stop offset=".6" stop-color="#b4c8ff"/><stop offset="1" stop-color="#e6edff"/>
+    </linearGradient>
+    <linearGradient id="appIconRock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b79a86"/><stop offset="1" stop-color="#9a80a6"/>
+    </linearGradient>
+    <radialGradient id="appIconGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fffbe0" stop-opacity=".9"/><stop offset="1" stop-color="#fffbe0" stop-opacity="0"/>
+    </radialGradient>
+    <path id="appIconStar" d="M0-20Q2.500-2.500 20 0Q2.500 2.500 0 20Q-2.500 2.500-20 0Q-2.500-2.500 0-20Z"/>
+  </defs>
+  <rect width="512" height="512" fill="url(#appIconSky)"/>
+  <!-- 새싹 뒤의 빛 -->
+  <circle cx="256" cy="170" r="170" fill="url(#appIconGlow)"/>
+  <!-- 먼 구름 -->
+  <g fill="#fff" opacity=".55">
+    <circle cx="60" cy="372" r="56"/><circle cx="140" cy="392" r="50"/><circle cx="380" cy="388" r="54"/><circle cx="462" cy="368" r="58"/><circle cx="256" cy="420" r="60"/>
+  </g>
+  <!-- 땅 조각과 새싹 (가운데를 기준으로 1.14배: 가로 80~432, 세로 89~428) -->
+  <g transform="translate(256 262) scale(1.140) translate(-256 -262)">
+  <!-- 땅 조각의 바위 -->
+  <path d="M110 262L170 350L256 408L342 350L402 262Z" fill="url(#appIconRock)" stroke="#4a3558" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M256 290L300 356L256 402L342 350L402 262Z" fill="#4a3558" opacity=".16"/>
+  <g fill="none" stroke="#4a3558" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".55">
+    <path d="M178 300L206 340M300 310L286 356M236 330L256 372"/>
+  </g>
+  <path d="M150 296L176 334" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".4"/>
+  <!-- 풀밭 -->
+  <ellipse cx="256" cy="256" rx="154" ry="52" fill="#86d16c" stroke="#3f7a3c" stroke-width="12"/>
+  <ellipse cx="236" cy="246" rx="104" ry="26" fill="#9bdc7c"/>
+  <path d="M130 250Q170 222 236 218" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+  <!-- 풀밭의 꽃 -->
+  <g stroke="#c7527f" stroke-width="3">
+    <g fill="#ff9ec4"><circle cx="160" cy="258" r="8"/><circle cx="170" cy="266" r="8"/><circle cx="150" cy="266" r="8"/><circle cx="160" cy="274" r="8"/></g>
+    <g fill="#fff" stroke="#b0a0c0"><circle cx="350" cy="250" r="7"/><circle cx="359" cy="257" r="7"/><circle cx="341" cy="257" r="7"/><circle cx="350" cy="264" r="7"/></g>
+  </g>
+  <circle cx="160" cy="266" r="5" fill="#ffd34d"/><circle cx="350" cy="257" r="4.500" fill="#ffd34d"/>
+  <!-- 새싹 -->
+  <g stroke="#3f7a3c" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M256 262V182" fill="none"/>
+    <path d="M256 190C208 196 176 164 176 116C224 110 256 142 256 190Z" fill="#7dbb4f"/>
+    <path d="M256 190C304 196 336 164 336 116C288 110 256 142 256 190Z" fill="#9bd65f"/>
+  </g>
+  <path d="M196 132Q214 138 236 164M316 132Q298 138 276 164" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <!-- 새싹 밑 흙 둔덕 -->
+  <ellipse cx="256" cy="264" rx="26" ry="9" fill="#3f7a3c"/>
+  </g>
+  <!-- 앞 구름 (구름 바다) -->
+  <g fill="#fff">
+    <circle cx="36" cy="462" r="74"/><circle cx="150" cy="486" r="72"/><circle cx="270" cy="478" r="64"/><circle cx="380" cy="486" r="74"/><circle cx="486" cy="460" r="76"/>
+    <rect y="480" width="512" height="32"/>
+  </g>
+  <g fill="none" stroke="#d6e0fa" stroke-width="7" stroke-linecap="round">
+    <path d="M96 462Q150 430 204 462M330 462Q380 430 430 462"/>
+  </g>
+  <!-- 반짝임 -->
+  <use href="#appIconStar" transform="translate(410 100) scale(1.600)" fill="#fff"/>
+  <use href="#appIconStar" transform="translate(96 150)" fill="#fff"/>
+  <use href="#appIconStar" transform="translate(440 196) scale(.6)" fill="#fff" opacity=".9"/>
+  <use href="#appIconStar" transform="translate(142 88) scale(.5)" fill="#fff" opacity=".9"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 수정 고치(닫힘, 빛만): 내가 물을 골랐을 때. 큰 얼음 수정 안에 사람 모습 없이 은은한 빛과 눈꽃 문양만 있다.
+       cocoon-ice-closed와 수정 모양이 같다. 기준점: 아래쪽 가운데 (64, 122) -->
+  <defs>
+    <linearGradient id="cocoonIceLightBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff6ff"/><stop offset=".55" stop-color="#bfe8f7"/><stop offset="1" stop-color="#c3b0f5"/>
+    </linearGradient>
+    <radialGradient id="cocoonIceLightGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fffbe0" stop-opacity=".85"/><stop offset="1" stop-color="#eafaff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cocoonIceLightClip"><path d="M64 6L98 32L104 94L88 118H40L24 94L30 32Z"/></clipPath>
+  </defs>
+  <ellipse cx="64" cy="121" rx="46" ry="6" fill="#2b2233" opacity=".2"/>
+  <g stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M12 118L10 96L19 82L27 96L26 118Z" fill="#c3b0f5"/>
+    <path d="M19 82L27 96L26 118L19 116Z" fill="#a98fe8"/>
+    <path d="M102 118L101 100L110 88L118 100L117 118Z" fill="#9ad8f2"/>
+    <path d="M110 88L118 100L117 118L110 116Z" fill="#7cc4ff"/>
+  </g>
+  <path d="M64 6L98 32L104 94L88 118H40L24 94L30 32Z" fill="url(#cocoonIceLightBody)" stroke="#2a3a5c" stroke-width="3.500" stroke-linejoin="round"/>
+  <g clip-path="url(#cocoonIceLightClip)">
+    <path d="M64 6L98 32L104 94L88 118L80 96L82 34Z" fill="#9ad8f2" opacity=".22"/>
+    <!-- 안의 빛 -->
+    <circle cx="64" cy="64" r="40" fill="url(#cocoonIceLightGlow)"/>
+    <!-- 눈꽃 문양 (얼음 능력자의 가슴 문양) -->
+    <g transform="translate(64 64)" fill="none" stroke="#4f9fe8" stroke-linecap="round" stroke-linejoin="round">
+      <circle r="13" fill="#fff" stroke-width="2"/>
+      <path d="M0-9V9M-7.800-4.500L7.800 4.500M-7.800 4.500L7.800-4.500" stroke-width="2.400"/>
+      <path d="M-2.500-6.500L0-4L2.500-6.500M-2.500 6.500L0 4L2.500 6.500" stroke-width="1.500"/>
+    </g>
+    <!-- 빛살 -->
+    <g fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".8">
+      <path d="M64 44V36M64 84V92M47 54L40 50M81 54L88 50M47 74L40 78M81 74L88 78"/>
+    </g>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 6L46 34L44 96L40 118M64 6L82 34L80 96L88 118M30 32L46 34M98 32L82 34M24 94L44 96M104 94L80 96" stroke="#fff" stroke-width="1.800" opacity=".75"/>
+    <path d="M36 84L38 44" stroke="#fff" stroke-width="4.500" opacity=".85"/>
+    <path d="M52 24L60 14" stroke="#fff" stroke-width="3.500" opacity=".85"/>
+  </g>
+  <path d="M30 122C30 114 44 112 64 112C84 112 98 114 98 122Z" fill="#f4f8ff" stroke="#9fb8cc" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M108 30Q109 36.500 115 38Q109 39.500 108 46Q107 39.500 101 38Q107 36.500 108 30Z" fill="#fff" stroke="#9ad8f2" stroke-width="1"/>
+  <path d="M16 54Q16.600 58 20 59Q16.600 60 16 64Q15.400 60 12 59Q15.400 58 16 54Z" fill="#fff" stroke="#c3b0f5" stroke-width=".8"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- 얼룩 얼음기둥: 얼룩이 스며 탁해진 얼음 기둥 셋. 끝은 둥글다 (뾰족하지 않게).
+       큰 숲의 얼룩 뿌리(root-dirty)와 같은 크기·같은 기준점: 가운데 (80, 90) -->
+  <ellipse cx="80" cy="136" rx="64" ry="11" fill="#2b2233" opacity=".22"/>
+  <!-- 바닥에 얼어붙은 얼룩 -->
+  <path d="M16 128C10 116 26 106 42 110C58 100 104 100 120 110C138 106 152 118 144 130C148 144 126 150 110 144C94 152 62 152 48 144C30 150 10 142 16 128Z" fill="#7a6488" stroke="#463a52" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="42" cy="134" rx="13" ry="5" fill="#9a90b8"/><ellipse cx="120" cy="132" rx="10" ry="4.500" fill="#5f4d70"/>
+  <g stroke="#463a52" stroke-width="3.500" stroke-linejoin="round">
+    <!-- 왼쪽 기둥 (조금 기울었다) -->
+    <path d="M30 128L24 74Q24 56 38 54Q52 56 54 72L58 128Z" fill="#9aa6cc"/>
+    <!-- 오른쪽 기둥 -->
+    <path d="M102 128L106 82Q108 64 122 64Q136 66 136 82L132 128Z" fill="#9aa6cc"/>
+    <!-- 가운데 큰 기둥 -->
+    <path d="M52 132L50 44Q50 18 80 16Q110 18 110 44L108 132Z" fill="#aab4d8"/>
+  </g>
+  <!-- 기둥의 어두운 면 -->
+  <path d="M84 18Q108 21 108 44L106 130H86Q94 80 84 18Z" fill="#8690bc"/>
+  <path d="M42 56Q52 59 52.500 72L56 126H46Q48 90 42 56Z" fill="#8690bc"/>
+  <path d="M124 66Q134 69 134 82L130 126H122Q126 96 124 66Z" fill="#8690bc"/>
+  <!-- 얼음 결과 빛 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 110L59 50Q60 34 70 28" stroke="#e6ecfb" stroke-width="5" opacity=".85"/>
+    <path d="M30 104L28 76Q29 66 34 62M110 112L112 86Q113 76 118 72" stroke="#e6ecfb" stroke-width="3.500" opacity=".8"/>
+    <path d="M70 70L80 84L74 98M90 46L84 58" stroke="#6b6a9a" stroke-width="2.500"/>
+  </g>
+  <!-- 기둥에 스민 얼룩 -->
+  <g fill="#7a6488" stroke="#463a52" stroke-width="2.200" stroke-linejoin="round">
+    <path d="M64 22C68 14 92 14 96 22C104 26 100 38 92 36C90 46 82 46 80 38C74 44 66 40 68 34C60 34 58 26 64 22Z"/>
+    <path d="M28 62C30 54 46 54 48 62C52 66 48 72 44 70C42 76 36 76 36 70C30 72 26 66 28 62Z"/>
+    <path d="M110 72C112 64 130 64 132 72C136 76 132 82 128 80C126 86 120 86 120 80C114 82 108 76 110 72Z"/>
+  </g>
+  <g fill="#5b4a6b">
+    <path d="M70 112C70 104 82 102 86 108C94 110 92 122 84 122C80 128 68 122 70 112Z"/>
+    <circle cx="96" cy="74" r="5"/><circle cx="38" cy="100" r="4"/><circle cx="122" cy="106" r="3.500"/>
+  </g>
+  <g fill="#fff" opacity=".55">
+    <ellipse cx="72" cy="22" rx="5" ry="2.500" transform="rotate(-20 72 22)"/><circle cx="33" cy="60" r="1.800"/><circle cx="116" cy="70" r="1.800"/>
+  </g>
+  <!-- 둘레에 떠도는 얼룩 방울 -->
+  <g fill="#7a6488" stroke="#463a52" stroke-width="2">
+    <circle cx="16" cy="44" r="5"/><circle cx="146" cy="46" r="4"/><circle cx="126" cy="28" r="3.500"/><circle cx="36" cy="26" r="3"/>
+  </g>
+  <circle cx="14.500" cy="42.500" r="1.500" fill="#d4c6e0"/><circle cx="145" cy="45" r="1.200" fill="#d4c6e0"/>
+</svg>

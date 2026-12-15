@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <!-- 별빛 탑: 큰 등불과 같은 크림색 돌로 쌓은 둥근 탑. 눈 덮인 하늘색 고깔 지붕, 꼭대기에 빛나는 별, 수정 창. 기준점: 아래쪽 가운데 (96, 188) -->
+  <defs>
+    <radialGradient id="starTowerGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6b8" stop-opacity=".95"/><stop offset=".5" stop-color="#fff6b8" stop-opacity=".4"/><stop offset="1" stop-color="#fff6b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="starTowerWindow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffef0"/><stop offset="1" stop-color="#9ad8f2"/>
+    </linearGradient>
+    <path id="starTowerSpark" d="M0-6Q1-1 6 0Q1 1 0 6Q-1 1-6 0Q-1-1 0-6Z"/>
+  </defs>
+  <ellipse cx="96" cy="180" rx="60" ry="9" fill="#2b2233" opacity=".2"/>
+  <circle cx="96" cy="22" r="34" fill="url(#starTowerGlow)"/>
+  <g stroke="#5a4a3e" stroke-width="3.500" stroke-linejoin="round">
+    <!-- 돌 받침 -->
+    <path d="M46 164C46 158 50 156 56 156H136C142 156 146 158 146 164V174C146 180 142 182 136 182H56C50 182 46 180 46 174Z" fill="#d4c8b4"/>
+    <!-- 탑 몸 -->
+    <path d="M62 158L68 92H124L130 158Z" fill="#e6dccb"/>
+    <!-- 난간 -->
+    <path d="M58 86C58 82 61 80 65 80H127C131 80 134 82 134 86V92C134 96 131 98 127 98H65C61 98 58 96 58 92Z" fill="#f2ecdf"/>
+    <!-- 윗방 -->
+    <path d="M72 80V56H120V80Z" fill="#e6dccb"/>
+  </g>
+  <!-- 탑의 그늘과 돌 무늬 -->
+  <path d="M106 94H122.500L128 156H112Q114 124 106 94Z" fill="#d4c8b4"/>
+  <path d="M108 58H118.500V78H108Z" fill="#d4c8b4"/>
+  <g fill="none" stroke="#b8a890" stroke-width="2.500" stroke-linecap="round">
+    <path d="M70 112H84M100 124H120M68 140H80M110 146H124M82 104V112M112 112V124M74 128V140"/>
+  </g>
+  <path d="M54 162H96M64 86H100M72 100L68 140" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <!-- 문 -->
+  <path d="M84 158V138C84 128 108 128 108 138V158Z" fill="#8a6a4e" stroke="#5a4a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M96 131V158" fill="none" stroke="#5a4a3e" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="101" cy="146" r="2" fill="#ffd34d"/>
+  <!-- 수정 창 (몸) -->
+  <path d="M96 102L104 110L96 122L88 110Z" fill="#9ad8f2" stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M96 102L104 110L96 122Z" fill="#c3b0f5"/>
+  <path d="M92 110L95 106" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/>
+  <!-- 윗방의 빛나는 창 -->
+  <path d="M86 78V68C86 60 106 60 106 68V78Z" fill="url(#starTowerWindow)" stroke="#5a4a3e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M96 62V78M86 71H106" fill="none" stroke="#5a4a3e" stroke-width="2" stroke-linecap="round"/>
+  <!-- 고깔 지붕 -->
+  <path d="M96 22C108 34 124 48 134 56C132 62 126 62 122 60H70C66 62 60 62 58 56C68 48 84 34 96 22Z" fill="#7cc4ff" stroke="#2a3a5c" stroke-width="3.500" stroke-linejoin="round"/>
+  <path d="M104 31C112 39 124 49 132 56C130 60 126 60.500 122 58.500H108Q110 44 104 31Z" fill="#4f9fe8"/>
+  <!-- 지붕의 눈 -->
+  <path d="M96 22C103 29 110 35 116 41C112 45 108 41 104 44C100 47 97 42 93 45C89 48 85 43 80 45C78 46 76 44 75 42C82 36 90 28 96 22Z" fill="#f4f8ff" stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M56 56C58 51 64 52 66 55C70 51 76 53 78 56C82 52 88 53 90 56C94 52 100 53 102 56C106 52 112 53 114 56C118 52 124 53 126 56C130 52 136 53 136 57C136 62 130 63 126 61H66C62 63 56 62 56 56Z" fill="#f4f8ff" stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round"/>
+  <!-- 받침과 난간의 눈 -->
+  <path d="M46 162C46 156 54 154 60 157C64 153 72 154 74 158H46Z" fill="#f4f8ff" stroke="#9fb8cc" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M120 158C122 154 130 153 134 157C140 154 146 157 146 162V158Z" fill="#f4f8ff" stroke="#9fb8cc" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 꼭대기 별 -->
+  <path d="M96 24V16" fill="none" stroke="#2a3a5c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M96 0L99.800 8.200L108.400 9.200L102 15.200L103.700 24L96 19.700L88.300 24L90 15.200L83.600 9.200L92.200 8.200Z" fill="#ffd34d" stroke="#8a5a1e" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M93 9L95 5.500" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round"/>
+  <!-- 받침 옆 수정과 눈 더미 -->
+  <g stroke="#2a3a5c" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M30 184L28 168L35 158L42 168L41 184Z" fill="#9ad8f2"/><path d="M35 158L42 168L41 184L35 182Z" fill="#7cc4ff"/>
+    <path d="M150 184L149 172L155 164L161 172L160 184Z" fill="#c3b0f5"/><path d="M155 164L161 172L160 184L155 182Z" fill="#a98fe8"/>
+  </g>
+  <path d="M18 186C18 178 30 177 34 182C38 178 48 180 48 186Z" fill="#f4f8ff" stroke="#9fb8cc" stroke-width="2.500" stroke-linejoin="round"/>
+  <path d="M146 186C146 180 156 179 160 183C164 180 172 182 172 186Z" fill="#f4f8ff" stroke="#9fb8cc" stroke-width="2.500" stroke-linejoin="round"/>
+  <!-- 별빛 -->
+  <g fill="#fff" stroke="#ffd34d" stroke-width=".8">
+    <use href="#starTowerSpark" transform="translate(60 22)"/><use href="#starTowerSpark" transform="translate(134 14) scale(1.200)"/><use href="#starTowerSpark" transform="translate(150 60) scale(.8)"/><use href="#starTowerSpark" transform="translate(40 70) scale(.7)"/><use href="#starTowerSpark" transform="translate(122 30) scale(.6)"/>
+  </g>
+</svg>

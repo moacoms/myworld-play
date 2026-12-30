@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 재료 아이콘: 별씨앗. 숲으로 돌아간 아이가 남긴 금빛 씨앗. 통통한 씨앗에 별 무늬, 꼭지에 작은 새싹, 둘레에 반짝임. 기준점: 가운데 (32, 32) -->
+  <defs>
+    <radialGradient id="seedGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6c0" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff6c0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="36" r="29" fill="url(#seedGlow)"/>
+  <!-- 새싹 -->
+  <g stroke="#2f5a3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M32 17V11" fill="none" stroke-width="2.600"/>
+    <path d="M32 13C26.500 13 22.500 10 21.500 5.500C27 4.500 31.500 7.500 32 13Z" fill="#7dbb4f"/>
+    <path d="M32 12C37 12.500 41.500 10 43 6C38 4 33 6.500 32 12Z" fill="#9bd65f"/>
+  </g>
+  <!-- 씨앗 -->
+  <path d="M32 15C42 15 50 27 50 39C50 50 42 57 32 57C22 57 14 50 14 39C14 27 22 15 32 15Z" fill="#ffc94d" stroke="#6a4a2a" stroke-width="2.800" stroke-linejoin="round"/>
+  <path d="M32 18.500C40 18.500 46.500 28 46.500 38C46.500 41 46 43.500 45 45.500C40 41 24 41 19 45.500C18 43.500 17.500 41 17.500 38C17.500 28 24 18.500 32 18.500Z" fill="#ffe08a"/>
+  <path d="M20 33C21 26 25 21.500 29 20" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round"/>
+  <path d="M44 47Q39 53 32 53.500" fill="none" stroke="#e0a02a" stroke-width="2" stroke-linecap="round"/>
+  <!-- 별 무늬 -->
+  <path d="M32 29L34.400 34L39.800 34.700L35.800 38.400L36.800 43.700L32 41.100L27.200 43.700L28.200 38.400L24.200 34.700L29.600 34Z" fill="#fff" stroke="#e0a02a" stroke-width="1.600" stroke-linejoin="round"/>
+  <!-- 반짝임 -->
+  <g fill="#fff" stroke="#ffd34d" stroke-width="1" stroke-linejoin="round">
+    <path d="M53 18Q53.600 21.400 57 22Q53.600 22.600 53 26Q52.400 22.600 49 22Q52.400 21.400 53 18Z"/>
+    <path d="M9 44Q9.400 46.600 12 47Q9.400 47.400 9 50Q8.600 47.400 6 47Q8.600 46.600 9 44Z"/>
+  </g>
+</svg>

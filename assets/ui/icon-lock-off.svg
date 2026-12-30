@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- 찜 하트(꺼짐): icon-lock-on과 같은 모양의 빈 틀. heart-empty와 같은 표현. 기준점: 가운데 (24, 24) -->
+  <path d="M24 43C12 34.6 4 27 4 18.2C4 11.8 8.8 7 14.6 7C18.6 7 22 9.2 24 12.6C26 9.2 29.4 7 33.4 7C39.2 7 44 11.8 44 18.2C44 27 36 34.6 24 43Z" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" opacity=".55"/>
+  <path d="M24 43C12 34.6 4 27 4 18.2C4 11.8 8.8 7 14.6 7C18.6 7 22 9.2 24 12.6C26 9.2 29.4 7 33.4 7C39.2 7 44 11.8 44 18.2C44 27 36 34.6 24 43Z" fill="#3d3558" fill-opacity=".4" stroke="#3d3558" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M24 36.600C15.200 30.200 9.600 24.400 9.600 18.400C9.600 14.800 12 12.400 14.800 12.400C17.800 12.400 20.600 14.600 24 18.600C27.400 14.600 30.200 12.400 33.200 12.400C36 12.400 38.400 14.800 38.400 18.400C38.400 24.400 32.800 30.200 24 36.600Z" fill="none" stroke="#fff" stroke-width="1.800" stroke-dasharray="4 4" stroke-linecap="round" opacity=".75"/>
+</svg>

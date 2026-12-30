@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 자라기 연출: 아이를 감싸는 빛 고치. 반투명한 달걀 모양 빛에 잎빛 띠 두 줄이 감기고 둘레에 반짝임. 안의 아이가 비쳐 보이도록 가운데는 옅다. 기준점: 가운데 (64, 64), 고치 아래 끝 (64, 116) -->
+  <defs>
+    <radialGradient id="cocoonHalo" cx=".5" cy=".5" r=".5">
+      <stop offset=".55" stop-color="#fffbd0" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fffbd0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cocoonBody" cx=".5" cy=".45" r=".55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset=".7" stop-color="#f4ffd8" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#e8f8b0" stop-opacity=".95"/>
+    </radialGradient>
+    <path id="cocoonStar" d="M0-6Q.8-.8 6 0Q.8 .8 0 6Q-.8 .8-6 0Q-.8-.8 0-6Z"/>
+  </defs>
+  <ellipse cx="64" cy="64" rx="62" ry="62" fill="url(#cocoonHalo)"/>
+  <path d="M64 10C88 10 104 36 104 66C104 96 87 116 64 116C41 116 24 96 24 66C24 36 40 10 64 10Z" fill="url(#cocoonBody)" stroke="#c8ec8a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M38 40C42 28 50 19 60 16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+  <!-- 감기는 잎빛 띠 -->
+  <path d="M27 52C48 62 82 44 102 56" fill="none" stroke="#9ad15a" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <path d="M27 52C48 62 82 44 102 56" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M26 84C48 74 82 94 102 80" fill="none" stroke="#9ad15a" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <path d="M26 84C48 74 82 94 102 80" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- 띠 끝의 작은 잎 -->
+  <g fill="#9ad15a" stroke="#4a9e4a" stroke-width="1.400" stroke-linejoin="round">
+    <path d="M102 56C106 50 112 49 115 51C112 56 107 58 102 56Z"/>
+    <path d="M26 84C21 89 15 89 12 87C15 82 21 81 26 84Z"/>
+  </g>
+  <!-- 반짝임 -->
+  <g fill="#fff" stroke="#ffd34d" stroke-width="1.200" stroke-linejoin="round">
+    <use href="#cocoonStar" transform="translate(64 6)"/>
+    <use href="#cocoonStar" transform="translate(16 34) scale(.8)"/>
+    <use href="#cocoonStar" transform="translate(112 32) scale(.9)"/>
+    <use href="#cocoonStar" transform="translate(114 98) scale(.7)"/>
+    <use href="#cocoonStar" transform="translate(14 108) scale(.6)"/>
+  </g>
+</svg>

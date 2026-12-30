@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <!-- 솔방울이 자란 모습(어린이) 걷는 그림 2 (화면 오른쪽 발을 디딤). pet-pinecone-grown과 머리·몸 위치가 같고 몸만 1px 아래. 아기와 같은 색·눈. 몸이 조금 길어지고, 머리 위 솔잎이 다섯 가닥으로 자랐다. 보이는 크기 76px. 기준점: 발밑 가운데 (48, 88) -->
+  <defs>
+    <clipPath id="pineconeGrownWalk2Body"><ellipse cx="48" cy="59" rx="25" ry="25"/></clipPath>
+  </defs>
+  <ellipse cx="48" cy="89" rx="22" ry="4" fill="#2b2233" opacity=".2"/>
+  <g stroke="#5a3a26" stroke-width="2.5" stroke-linejoin="round">
+    <ellipse cx="39" cy="83" rx="5.72" ry="3.13" fill="#9a6238"/>
+    <ellipse cx="57" cy="86.5" rx="7.56" ry="4.1" fill="#9a6238"/>
+  </g>
+  <g transform="translate(0 1)">
+  <g stroke="#5a3a26" stroke-width="2.5" stroke-linejoin="round" transform="rotate(-6 70 76)">
+    <ellipse cx="78" cy="73" rx="9.500" ry="8.500" fill="#d99a5e"/>
+    <path d="M71 72q3 3 6 0M77 68q3 3 6 0M78 76q3 2.500 6 0M73 77q2.500 2 5 0" fill="none" stroke="#ffd49a" stroke-width="1.400" stroke-linecap="round"/>
+  </g>
+  <g stroke="#2f5a3a" stroke-width="2.2" stroke-linejoin="round" transform="rotate(-3 48 35)">
+    <path d="M48 35C44 29.500 44 22 48 16C52 22 52 29.500 48 35Z" fill="#4a9e4a" transform="rotate(-62 48 35)"/>
+    <path d="M48 35C44 29.500 44 22 48 16C52 22 52 29.500 48 35Z" fill="#4a9e4a" transform="rotate(62 48 35)"/>
+    <path d="M48 35C43 28 43 18 48 10C53 18 53 28 48 35Z" fill="#7dbb4f" transform="rotate(-31 48 35)"/>
+    <path d="M48 35C43 28 43 18 48 10C53 18 53 28 48 35Z" fill="#7dbb4f" transform="rotate(31 48 35)"/>
+    <path d="M48 35C43 28 43 18 48 10C53 18 53 28 48 35Z" fill="#9bd65f"/>
+    <path d="M48 31V16" fill="none" stroke="#c9f0b0" stroke-width="1.600" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="48" cy="59" rx="27" ry="27" fill="#c48550" stroke="#5a3a26" stroke-width="2.5"/>
+  <g stroke="#5a3a26" stroke-width="2.5">
+    <g fill="#d99a5e"><circle cx="27.2" cy="71.9" r="7.8"/><circle cx="23.7" cy="62.2" r="7.8"/><circle cx="24.6" cy="51.9" r="7.8"/><circle cx="29.6" cy="42.8" r="7.8"/><circle cx="37.9" cy="36.7" r="7.8"/><circle cx="48" cy="34.5" r="7.8"/><circle cx="58.1" cy="36.7" r="7.8"/><circle cx="66.4" cy="42.8" r="7.8"/><circle cx="71.4" cy="51.9" r="7.8"/><circle cx="72.3" cy="62.2" r="7.8"/><circle cx="68.8" cy="71.9" r="7.8"/></g>
+  </g>
+  <ellipse cx="48" cy="59" rx="25" ry="25" fill="#c48550"/>
+  <g clip-path="url(#pineconeGrownWalk2Body)">
+    <path d="M22.9 55.2q5.5 6.5 11 0M26.3 44.9q5.5 6.5 11 0M32.6 37.8q5.5 6.5 11 0M42.5 34.5q5.5 6.5 11 0M52.4 37.8q5.5 6.5 11 0M58.7 44.9q5.5 6.5 11 0M62.1 55.2q5.5 6.5 11 0" fill="#d99a5e" stroke="#5a3a26" stroke-width="1.600"/>
+    <path d="M25.9 58.2q2.5 2 5 0M29.3 47.9q2.5 2 5 0M35.6 40.8q2.5 2 5 0M45.5 37.5q2.5 2 5 0M55.4 40.8q2.5 2 5 0M61.7 47.9q2.5 2 5 0M65.1 58.2q2.5 2 5 0" fill="none" stroke="#ffd49a" stroke-width="1.400" stroke-linecap="round"/>
+  </g>
+  <path d="M27.500 69C27 55 36 46 48 46C60 46 69 55 68.500 69C67 79 59 85 48 85C37 85 29 79 27.500 69Z" fill="#fff0cc" stroke="#5a3a26" stroke-width="2.5"/>
+  <g stroke="#5a3a26" stroke-width="2" fill="#d99a5e">
+    <ellipse cx="39" cy="78" rx="4.800" ry="3.700"/><ellipse cx="57" cy="78" rx="4.800" ry="3.700"/>
+  </g>
+  <!-- 얼굴 (아기와 같다) -->
+  <ellipse cx="32" cy="67" rx="3.500" ry="2.200" fill="#ff8f8f" opacity=".6"/>
+  <ellipse cx="64" cy="67" rx="3.500" ry="2.200" fill="#ff8f8f" opacity=".6"/>
+  <ellipse cx="39" cy="60.500" rx="3.600" ry="4.600" fill="#3a2a1e"/>
+  <ellipse cx="57" cy="60.500" rx="3.600" ry="4.600" fill="#3a2a1e"/>
+  <circle cx="40.300" cy="58.700" r="1.500" fill="#fff"/><circle cx="58.300" cy="58.700" r="1.500" fill="#fff"/>
+  <circle cx="38" cy="62.600" r=".7" fill="#fff"/><circle cx="56" cy="62.600" r=".7" fill="#fff"/>
+  <path d="M45 66.500q1.500 2 3 0q1.500 2 3 0" fill="none" stroke="#5a3a26" stroke-width="1.600" stroke-linecap="round"/>
+  </g>
+</svg>
